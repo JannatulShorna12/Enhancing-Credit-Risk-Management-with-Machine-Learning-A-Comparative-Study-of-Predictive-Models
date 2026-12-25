@@ -1,0 +1,673 @@
+dataset,variant,model,feature,mean,sd,min,max,n_seeds,n_selected
+india,corrected,XGB,Age,0.141488,0.219926,0.000000,0.525389,5,3
+india,corrected,XGB,Age_Group=middle-aged,0.030891,0.033682,0.004541,0.085846,5,5
+india,corrected,XGB,Age_Group=senior,0.004332,0.003846,0.000391,0.008878,5,5
+india,corrected,XGB,Age_Group=young,0.001189,0.001290,0.000000,0.003180,5,5
+india,corrected,XGB,Credit_History_Band,0.367719,0.004629,0.361969,0.372986,5,5
+india,corrected,XGB,Credit_History_Length,0.282617,0.222101,0.092930,0.594622,5,5
+india,corrected,XGB,Credit_History_Length_sq,0.292600,0.283418,0.044100,0.715412,5,5
+india,corrected,XGB,Credit_Utilization,0.099572,0.017694,0.070547,0.116486,5,5
+india,corrected,XGB,DTI_x_Utilization,0.765187,0.053654,0.716356,0.854154,5,5
+india,corrected,XGB,Debt_to_Income_Ratio,0.197599,0.031086,0.150721,0.237391,5,5
+india,corrected,XGB,Income,0.034547,0.043896,0.000000,0.093096,5,5
+india,corrected,XGB,Loan_Amount,0.204283,0.054167,0.124390,0.259207,5,5
+india,corrected,XGB,Loan_Purpose=Business Expansion,0.002946,0.001992,0.000496,0.004953,5,5
+india,corrected,XGB,Loan_Purpose=Debt Consolidation,0.005789,0.004393,0.000244,0.010467,5,5
+india,corrected,XGB,Loan_Purpose=Education,0.003045,0.005432,0.000146,0.012691,5,5
+india,corrected,XGB,Loan_Purpose=Home Renovation,0.010914,0.007294,0.000975,0.019222,5,5
+india,corrected,XGB,Loan_Purpose=Medical Emergency,0.005687,0.005227,0.000000,0.012998,5,5
+india,corrected,XGB,Loan_Purpose=Personal Expense,0.037571,0.024553,0.012674,0.066538,5,5
+india,corrected,XGB,Loan_Purpose=Vehicle Purchase,0.004775,0.004461,0.000317,0.011198,5,5
+india,corrected,XGB,Loan_Purpose=Wedding,0.006392,0.003281,0.003339,0.011151,5,5
+india,corrected,XGB,Loan_Size=large,0.000221,0.000337,0.000000,0.000761,5,5
+india,corrected,XGB,Loan_Size=medium,0.001005,0.000882,0.000000,0.002065,5,5
+india,corrected,XGB,Loan_Size=small,0.000672,0.000855,0.000000,0.002010,5,5
+india,corrected,XGB,Repayment_Status,0.526821,0.047541,0.444164,0.562275,5,5
+india,corrected,XGB,log_Income,0.108134,0.082449,0.039812,0.208372,5,5
+india,corrected,XGB,log_Income_sq,0.020915,0.027171,0.003176,0.068699,5,5
+india,corrected,XGB,log_Loan_Amount,0.046499,0.024448,0.018668,0.073560,5,5
+india,corrected,XGB,log_Utilization_to_Income,0.141861,0.033574,0.090109,0.181975,5,5
+india,corrected,LGBM,Age,0.459068,0.478703,0.000000,1.040134,5,3
+india,corrected,LGBM,Age_Group=middle-aged,0.030307,0.046055,0.000708,0.111654,5,5
+india,corrected,LGBM,Age_Group=senior,0.008445,0.008937,0.000000,0.021782,5,5
+india,corrected,LGBM,Age_Group=young,0.007918,0.011092,0.000000,0.025567,5,5
+india,corrected,LGBM,Credit_History_Band,0.512837,0.028502,0.467072,0.545863,5,5
+india,corrected,LGBM,Credit_History_Length,0.371976,0.165398,0.186934,0.551946,5,5
+india,corrected,LGBM,Credit_History_Length_sq,0.345859,0.195083,0.123693,0.569552,5,5
+india,corrected,LGBM,Credit_Utilization,0.099188,0.038792,0.052464,0.154910,5,5
+india,corrected,LGBM,DTI_x_Utilization,0.818456,0.068092,0.756422,0.935430,5,5
+india,corrected,LGBM,Debt_to_Income_Ratio,0.193830,0.031192,0.168248,0.244776,5,5
+india,corrected,LGBM,Income,0.041633,0.022862,0.013622,0.076069,5,5
+india,corrected,LGBM,Loan_Amount,0.203154,0.035388,0.155870,0.254270,5,5
+india,corrected,LGBM,Loan_Purpose=Business Expansion,0.004628,0.004308,0.000640,0.011488,5,5
+india,corrected,LGBM,Loan_Purpose=Debt Consolidation,0.004873,0.004792,0.000000,0.009884,5,5
+india,corrected,LGBM,Loan_Purpose=Education,0.005799,0.006520,0.000000,0.015701,5,5
+india,corrected,LGBM,Loan_Purpose=Home Renovation,0.007841,0.004692,0.002410,0.015062,5,5
+india,corrected,LGBM,Loan_Purpose=Medical Emergency,0.012706,0.007210,0.003495,0.021621,5,5
+india,corrected,LGBM,Loan_Purpose=Personal Expense,0.034792,0.015142,0.020740,0.051794,5,5
+india,corrected,LGBM,Loan_Purpose=Vehicle Purchase,0.006168,0.005861,0.000000,0.014475,5,5
+india,corrected,LGBM,Loan_Purpose=Wedding,0.009620,0.003959,0.004566,0.015383,5,5
+india,corrected,LGBM,Loan_Size=large,0.000706,0.000575,0.000000,0.001275,5,5
+india,corrected,LGBM,Loan_Size=medium,0.002132,0.002538,0.000000,0.006359,5,5
+india,corrected,LGBM,Loan_Size=small,0.000366,0.000546,0.000000,0.001313,5,5
+india,corrected,LGBM,Repayment_Status,0.534076,0.065005,0.430830,0.588827,5,5
+india,corrected,LGBM,log_Income,0.126246,0.060568,0.042946,0.211485,5,5
+india,corrected,LGBM,log_Income_sq,0.040443,0.022019,0.005538,0.062671,5,5
+india,corrected,LGBM,log_Loan_Amount,0.045693,0.021792,0.020398,0.067305,5,5
+india,corrected,LGBM,log_Utilization_to_Income,0.120868,0.042169,0.056173,0.172514,5,5
+india,corrected_n10000,XGB,Age_Group=middle-aged,0.021311,0.021300,0.002313,0.054991,5,5
+india,corrected_n10000,XGB,Age_Group=senior,0.023878,0.007888,0.015061,0.035140,5,5
+india,corrected_n10000,XGB,Age_Group=young,0.022391,0.022435,0.000781,0.054536,5,5
+india,corrected_n10000,XGB,Credit_History_Band,0.474059,0.046522,0.398572,0.519091,5,5
+india,corrected_n10000,XGB,Credit_History_Length,0.250612,0.167985,0.061559,0.470793,5,5
+india,corrected_n10000,XGB,Credit_History_Length_sq,0.281951,0.166116,0.077709,0.462046,5,5
+india,corrected_n10000,XGB,Credit_Utilization,0.082929,0.033026,0.040974,0.115697,5,5
+india,corrected_n10000,XGB,DTI_x_Utilization,0.786298,0.130847,0.581628,0.906886,5,5
+india,corrected_n10000,XGB,Debt_to_Income_Ratio,0.262292,0.047546,0.191912,0.309253,5,5
+india,corrected_n10000,XGB,Income,0.037650,0.019104,0.015007,0.054335,5,5
+india,corrected_n10000,XGB,Loan_Amount,0.183603,0.056756,0.133674,0.275404,5,5
+india,corrected_n10000,XGB,Loan_Purpose=Business Expansion,0.007823,0.006827,0.001404,0.018366,5,5
+india,corrected_n10000,XGB,Loan_Purpose=Debt Consolidation,0.010442,0.006040,0.001973,0.018229,5,5
+india,corrected_n10000,XGB,Loan_Purpose=Education,0.015364,0.009758,0.003448,0.025644,5,5
+india,corrected_n10000,XGB,Loan_Purpose=Home Renovation,0.017182,0.014071,0.005822,0.040933,5,5
+india,corrected_n10000,XGB,Loan_Purpose=Medical Emergency,0.015364,0.015182,0.004208,0.041831,5,5
+india,corrected_n10000,XGB,Loan_Purpose=Personal Expense,0.035363,0.042666,0.003460,0.109668,5,5
+india,corrected_n10000,XGB,Loan_Purpose=Vehicle Purchase,0.020734,0.014639,0.005068,0.041479,5,5
+india,corrected_n10000,XGB,Loan_Purpose=Wedding,0.015334,0.009217,0.001395,0.024941,5,5
+india,corrected_n10000,XGB,Loan_Size=large,0.000770,0.001181,0.000000,0.002678,5,5
+india,corrected_n10000,XGB,Loan_Size=medium,0.011582,0.008472,0.004003,0.024948,5,5
+india,corrected_n10000,XGB,Loan_Size=small,0.001095,0.002116,0.000000,0.004849,5,5
+india,corrected_n10000,XGB,Repayment_Status,0.627104,0.075441,0.517453,0.703372,5,5
+india,corrected_n10000,XGB,log_Income,0.133644,0.054007,0.086940,0.222959,5,5
+india,corrected_n10000,XGB,log_Income_sq,0.084541,0.068006,0.010817,0.175476,5,5
+india,corrected_n10000,XGB,log_Loan_Amount,0.046139,0.026460,0.023753,0.081060,5,5
+india,corrected_n10000,XGB,log_Utilization_to_Income,0.173556,0.071507,0.108539,0.294762,5,5
+india,corrected_n10000,LGBM,Age_Group=middle-aged,0.044189,0.021736,0.022985,0.080864,5,5
+india,corrected_n10000,LGBM,Age_Group=senior,0.023486,0.009935,0.013421,0.038098,5,5
+india,corrected_n10000,LGBM,Age_Group=young,0.022382,0.016033,0.004720,0.045217,5,5
+india,corrected_n10000,LGBM,Credit_History_Band,0.750185,0.069341,0.649234,0.830694,5,5
+india,corrected_n10000,LGBM,Credit_History_Length,0.362478,0.112390,0.185022,0.465807,5,5
+india,corrected_n10000,LGBM,Credit_History_Length_sq,0.293035,0.121255,0.095725,0.422113,5,5
+india,corrected_n10000,LGBM,Credit_Utilization,0.101558,0.029450,0.051622,0.125408,5,5
+india,corrected_n10000,LGBM,DTI_x_Utilization,0.833548,0.151786,0.611855,0.998152,5,5
+india,corrected_n10000,LGBM,Debt_to_Income_Ratio,0.309190,0.062247,0.248134,0.398824,5,5
+india,corrected_n10000,LGBM,Income,0.046235,0.029503,0.014051,0.073666,5,5
+india,corrected_n10000,LGBM,Loan_Amount,0.242231,0.045705,0.168094,0.289869,5,5
+india,corrected_n10000,LGBM,Loan_Purpose=Business Expansion,0.015920,0.015337,0.005944,0.042844,5,5
+india,corrected_n10000,LGBM,Loan_Purpose=Debt Consolidation,0.012209,0.004363,0.007077,0.018842,5,5
+india,corrected_n10000,LGBM,Loan_Purpose=Education,0.019284,0.012182,0.005069,0.029812,5,5
+india,corrected_n10000,LGBM,Loan_Purpose=Home Renovation,0.025998,0.008795,0.013255,0.038067,5,5
+india,corrected_n10000,LGBM,Loan_Purpose=Medical Emergency,0.018257,0.009000,0.010310,0.033660,5,5
+india,corrected_n10000,LGBM,Loan_Purpose=Personal Expense,0.036701,0.023135,0.016326,0.072584,5,5
+india,corrected_n10000,LGBM,Loan_Purpose=Vehicle Purchase,0.024349,0.018091,0.006930,0.051954,5,5
+india,corrected_n10000,LGBM,Loan_Purpose=Wedding,0.020093,0.008287,0.007773,0.030242,5,5
+india,corrected_n10000,LGBM,Loan_Size=large,0.002485,0.002111,0.000197,0.004781,5,5
+india,corrected_n10000,LGBM,Loan_Size=medium,0.013891,0.009351,0.004843,0.024179,5,5
+india,corrected_n10000,LGBM,Loan_Size=small,0.003948,0.003753,0.000000,0.009168,5,5
+india,corrected_n10000,LGBM,Repayment_Status,0.672808,0.091594,0.570225,0.766027,5,5
+india,corrected_n10000,LGBM,log_Income,0.189021,0.046732,0.137172,0.238898,5,5
+india,corrected_n10000,LGBM,log_Income_sq,0.124964,0.044552,0.052376,0.167010,5,5
+india,corrected_n10000,LGBM,log_Loan_Amount,0.070280,0.014542,0.048415,0.086328,5,5
+india,corrected_n10000,LGBM,log_Utilization_to_Income,0.158558,0.049828,0.122650,0.243545,5,5
+india,paper_literal,XGB,Age,1.456530,0.233944,1.211700,1.782707,5,5
+india,paper_literal,XGB,Age_Group=middle-aged,0.027395,0.005023,0.021200,0.033838,5,5
+india,paper_literal,XGB,Age_Group=senior,0.005444,0.002531,0.002783,0.008438,5,5
+india,paper_literal,XGB,Age_Group=young,0.003667,0.001537,0.001740,0.005558,5,5
+india,paper_literal,XGB,Credit_History_Band,0.786641,0.053696,0.737690,0.846750,5,5
+india,paper_literal,XGB,Credit_History_Length,0.867083,0.199322,0.680140,1.146788,5,5
+india,paper_literal,XGB,Credit_History_Length_sq,0.665765,0.170824,0.511071,0.905908,5,5
+india,paper_literal,XGB,Credit_Utilization,0.142960,0.029066,0.093632,0.162871,5,5
+india,paper_literal,XGB,DTI_x_Utilization,0.675331,0.029883,0.643335,0.710392,5,5
+india,paper_literal,XGB,Debt_to_Income_Ratio,0.235366,0.030353,0.205061,0.269061,5,5
+india,paper_literal,XGB,Income,0.160947,0.107627,0.062602,0.311821,5,5
+india,paper_literal,XGB,Loan_Amount,0.315403,0.080049,0.234651,0.446798,5,5
+india,paper_literal,XGB,Loan_Purpose=Business Expansion,0.014494,0.004969,0.007907,0.020127,5,5
+india,paper_literal,XGB,Loan_Purpose=Debt Consolidation,0.009954,0.002666,0.006176,0.012638,5,5
+india,paper_literal,XGB,Loan_Purpose=Education,0.010915,0.004538,0.007219,0.017192,5,5
+india,paper_literal,XGB,Loan_Purpose=Home Renovation,0.022676,0.003605,0.017625,0.026495,5,5
+india,paper_literal,XGB,Loan_Purpose=Medical Emergency,0.017277,0.004401,0.012415,0.023028,5,5
+india,paper_literal,XGB,Loan_Purpose=Personal Expense,0.048726,0.002625,0.045436,0.052754,5,5
+india,paper_literal,XGB,Loan_Purpose=Vehicle Purchase,0.017217,0.004339,0.013356,0.023263,5,5
+india,paper_literal,XGB,Loan_Purpose=Wedding,0.025363,0.007211,0.015719,0.034604,5,5
+india,paper_literal,XGB,Loan_Size=large,0.005872,0.006685,0.002008,0.017750,5,5
+india,paper_literal,XGB,Loan_Size=medium,0.016272,0.005326,0.011333,0.022504,5,5
+india,paper_literal,XGB,Loan_Size=small,0.003082,0.003679,0.000501,0.009517,5,5
+india,paper_literal,XGB,Repayment_Status,0.412244,0.015239,0.395492,0.433514,5,5
+india,paper_literal,XGB,log_Income,0.381436,0.188808,0.223424,0.641730,5,5
+india,paper_literal,XGB,log_Income_sq,0.214253,0.119063,0.111983,0.373980,5,5
+india,paper_literal,XGB,log_Loan_Amount,0.147161,0.068486,0.087532,0.258117,5,5
+india,paper_literal,XGB,log_Utilization_to_Income,0.157383,0.053927,0.112324,0.225833,5,5
+india,paper_literal,LGBM,Age,2.073326,0.492759,1.590890,2.691065,5,5
+india,paper_literal,LGBM,Age_Group=middle-aged,0.033093,0.004200,0.025778,0.036231,5,5
+india,paper_literal,LGBM,Age_Group=senior,0.018794,0.018779,0.004317,0.040112,5,5
+india,paper_literal,LGBM,Age_Group=young,0.009236,0.004729,0.004953,0.015994,5,5
+india,paper_literal,LGBM,Credit_History_Band,1.256058,0.200855,1.014438,1.500701,5,5
+india,paper_literal,LGBM,Credit_History_Length,1.126138,0.344383,0.794373,1.529595,5,5
+india,paper_literal,LGBM,Credit_History_Length_sq,0.784895,0.271333,0.519446,1.091417,5,5
+india,paper_literal,LGBM,Credit_Utilization,0.341811,0.074305,0.255488,0.454064,5,5
+india,paper_literal,LGBM,DTI_x_Utilization,0.951729,0.130992,0.763267,1.106127,5,5
+india,paper_literal,LGBM,Debt_to_Income_Ratio,0.557280,0.146003,0.378651,0.725006,5,5
+india,paper_literal,LGBM,Income,0.397763,0.167216,0.262258,0.629629,5,5
+india,paper_literal,LGBM,Loan_Amount,0.680170,0.300756,0.417341,1.038617,5,5
+india,paper_literal,LGBM,Loan_Purpose=Business Expansion,0.023831,0.009966,0.013884,0.036915,5,5
+india,paper_literal,LGBM,Loan_Purpose=Debt Consolidation,0.025829,0.010572,0.015039,0.040544,5,5
+india,paper_literal,LGBM,Loan_Purpose=Education,0.021714,0.007899,0.014005,0.033047,5,5
+india,paper_literal,LGBM,Loan_Purpose=Home Renovation,0.039091,0.010874,0.030270,0.055223,5,5
+india,paper_literal,LGBM,Loan_Purpose=Medical Emergency,0.036092,0.011066,0.024734,0.049393,5,5
+india,paper_literal,LGBM,Loan_Purpose=Personal Expense,0.059608,0.013086,0.045831,0.074787,5,5
+india,paper_literal,LGBM,Loan_Purpose=Vehicle Purchase,0.028653,0.008151,0.021365,0.040408,5,5
+india,paper_literal,LGBM,Loan_Purpose=Wedding,0.039491,0.016365,0.022652,0.058533,5,5
+india,paper_literal,LGBM,Loan_Size=large,0.013350,0.021038,0.001978,0.050780,5,5
+india,paper_literal,LGBM,Loan_Size=medium,0.028921,0.011121,0.017062,0.042738,5,5
+india,paper_literal,LGBM,Loan_Size=small,0.014037,0.020971,0.002678,0.051484,5,5
+india,paper_literal,LGBM,Repayment_Status,0.757215,0.156165,0.587920,0.918620,5,5
+india,paper_literal,LGBM,log_Income,0.899855,0.325459,0.618646,1.362994,5,5
+india,paper_literal,LGBM,log_Income_sq,0.563854,0.216916,0.372544,0.838048,5,5
+india,paper_literal,LGBM,log_Loan_Amount,0.396155,0.236809,0.197565,0.678653,5,5
+india,paper_literal,LGBM,log_Utilization_to_Income,0.349985,0.114108,0.236145,0.498775,5,5
+india,improved,XGB,Age,0.020164,0.022417,0.003483,0.059527,5,5
+india,improved,XGB,Age_Group=middle-aged,0.001701,0.002100,0.000000,0.004815,5,5
+india,improved,XGB,Age_Group=senior,0.000012,0.000026,0.000000,0.000058,5,5
+india,improved,XGB,Age_Group=young,0.000000,0.000000,0.000000,0.000000,5,5
+india,improved,XGB,Credit_History_Band,0.000042,0.000093,0.000000,0.000209,5,5
+india,improved,XGB,Credit_History_Length,0.066072,0.016017,0.042460,0.082487,5,5
+india,improved,XGB,Credit_History_Length_sq,0.005138,0.006872,0.000000,0.016703,5,5
+india,improved,XGB,Credit_Utilization,0.051396,0.038907,0.007895,0.111774,5,5
+india,improved,XGB,DTI_x_Utilization,0.162098,0.035197,0.132972,0.222732,5,5
+india,improved,XGB,Debt_to_Income_Ratio,0.291296,0.036812,0.254579,0.347673,5,5
+india,improved,XGB,Gender=Female,0.002022,0.002528,0.000000,0.006223,5,5
+india,improved,XGB,Gender=Male,0.002804,0.002259,0.000000,0.005206,5,5
+india,improved,XGB,Gender=Other,0.001509,0.001518,0.000179,0.004041,5,5
+india,improved,XGB,Income,0.115050,0.037679,0.081313,0.178513,5,5
+india,improved,XGB,Loan_Amount,0.164191,0.046346,0.109627,0.236830,5,5
+india,improved,XGB,Loan_Purpose=Business Expansion,0.002716,0.002751,0.000000,0.006798,5,5
+india,improved,XGB,Loan_Purpose=Debt Consolidation,0.001618,0.002086,0.000000,0.004972,5,5
+india,improved,XGB,Loan_Purpose=Education,0.002654,0.004461,0.000000,0.010294,5,5
+india,improved,XGB,Loan_Purpose=Home Renovation,0.003926,0.002960,0.001078,0.007379,5,5
+india,improved,XGB,Loan_Purpose=Medical Emergency,0.002715,0.003097,0.000568,0.007655,5,5
+india,improved,XGB,Loan_Purpose=Personal Expense,0.013074,0.016309,0.000948,0.041499,5,5
+india,improved,XGB,Loan_Purpose=Vehicle Purchase,0.002571,0.002960,0.000000,0.006576,5,5
+india,improved,XGB,Loan_Purpose=Wedding,0.002637,0.003478,0.000000,0.008486,5,5
+india,improved,XGB,Loan_Size=large,0.000309,0.000690,0.000000,0.001543,5,5
+india,improved,XGB,Loan_Size=medium,0.003462,0.002631,0.000516,0.006957,5,5
+india,improved,XGB,Loan_Size=small,0.000355,0.000493,0.000000,0.000998,5,5
+india,improved,XGB,Repayment_Status,0.011148,0.011462,0.000000,0.025373,5,5
+india,improved,XGB,cibil_score,0.862337,0.023384,0.825971,0.889882,5,5
+india,improved,XGB,city_tier=Tier 1,0.004682,0.006574,0.000000,0.016233,5,5
+india,improved,XGB,city_tier=Tier 2,0.014464,0.007691,0.001498,0.022055,5,5
+india,improved,XGB,city_tier=Tier 3,0.006303,0.011111,0.000000,0.025996,5,5
+india,improved,XGB,collateral_provided,0.184607,0.030111,0.144042,0.220495,5,5
+india,improved,XGB,employment_type=Business Owner,0.062279,0.018636,0.045812,0.091225,5,5
+india,improved,XGB,employment_type=Salaried - Government,0.003868,0.006011,0.000000,0.014083,5,5
+india,improved,XGB,employment_type=Salaried - PSU,0.005347,0.005991,0.000979,0.015223,5,5
+india,improved,XGB,employment_type=Salaried - Private,0.012155,0.012196,0.000724,0.031100,5,5
+india,improved,XGB,employment_type=Self-Employed Professional,0.002272,0.004573,0.000000,0.010420,5,5
+india,improved,XGB,existing_loans_count,0.011897,0.016225,0.003049,0.040841,5,5
+india,improved,XGB,interest_rate_offered_pct,0.138175,0.061329,0.096096,0.245359,5,5
+india,improved,XGB,late_payments_last_12m,0.297151,0.038214,0.240741,0.333631,5,5
+india,improved,XGB,loan_tenure_months,0.018723,0.014571,0.002657,0.031981,5,5
+india,improved,XGB,log_Income,0.010519,0.010786,0.000000,0.023962,5,5
+india,improved,XGB,log_Income_sq,0.004351,0.004185,0.000000,0.008762,5,5
+india,improved,XGB,log_Loan_Amount,0.017385,0.016728,0.000000,0.036336,5,5
+india,improved,XGB,log_Utilization_to_Income,0.045792,0.015080,0.030416,0.070842,5,5
+india,improved,XGB,marital_status=Divorced,0.003090,0.001672,0.001252,0.005724,5,5
+india,improved,XGB,marital_status=Married,0.001627,0.002754,0.000000,0.006512,5,5
+india,improved,XGB,marital_status=Single,0.003574,0.003896,0.000000,0.009291,5,5
+india,improved,XGB,marital_status=Widowed,0.000327,0.000489,0.000000,0.001096,5,5
+india,improved,XGB,num_credit_inquiries_last_6m,0.095733,0.035745,0.054503,0.130495,5,5
+india,improved,LGBM,Age,0.029443,0.011151,0.014153,0.039585,5,5
+india,improved,LGBM,Age_Group=middle-aged,0.004045,0.002772,0.001132,0.007966,5,5
+india,improved,LGBM,Age_Group=senior,0.000184,0.000293,0.000000,0.000671,5,5
+india,improved,LGBM,Age_Group=young,0.001144,0.001043,0.000000,0.002291,5,5
+india,improved,LGBM,Credit_History_Band,0.000520,0.000987,0.000000,0.002279,5,5
+india,improved,LGBM,Credit_History_Length,0.060144,0.026996,0.040689,0.105539,5,5
+india,improved,LGBM,Credit_History_Length_sq,0.008044,0.007895,0.000000,0.016592,5,5
+india,improved,LGBM,Credit_Utilization,0.049957,0.015603,0.028874,0.066244,5,5
+india,improved,LGBM,DTI_x_Utilization,0.141607,0.047789,0.094319,0.196923,5,5
+india,improved,LGBM,Debt_to_Income_Ratio,0.260195,0.025141,0.238100,0.297914,5,5
+india,improved,LGBM,Gender=Female,0.005836,0.004239,0.001875,0.012168,5,5
+india,improved,LGBM,Gender=Male,0.004343,0.004537,0.000422,0.011432,5,5
+india,improved,LGBM,Gender=Other,0.003614,0.001578,0.000884,0.004783,5,5
+india,improved,LGBM,Income,0.092077,0.020030,0.075454,0.123727,5,5
+india,improved,LGBM,Loan_Amount,0.141521,0.033697,0.099307,0.182179,5,5
+india,improved,LGBM,Loan_Purpose=Business Expansion,0.005777,0.003915,0.000484,0.009898,5,5
+india,improved,LGBM,Loan_Purpose=Debt Consolidation,0.003699,0.002560,0.000471,0.006764,5,5
+india,improved,LGBM,Loan_Purpose=Education,0.003706,0.002759,0.000703,0.008047,5,5
+india,improved,LGBM,Loan_Purpose=Home Renovation,0.003860,0.001376,0.002536,0.005511,5,5
+india,improved,LGBM,Loan_Purpose=Medical Emergency,0.003943,0.001584,0.001298,0.005578,5,5
+india,improved,LGBM,Loan_Purpose=Personal Expense,0.015460,0.011044,0.001893,0.029448,5,5
+india,improved,LGBM,Loan_Purpose=Vehicle Purchase,0.002359,0.001923,0.000000,0.004760,5,5
+india,improved,LGBM,Loan_Purpose=Wedding,0.003622,0.003657,0.000617,0.009750,5,5
+india,improved,LGBM,Loan_Size=large,0.001219,0.001754,0.000000,0.004274,5,5
+india,improved,LGBM,Loan_Size=medium,0.006038,0.003453,0.001516,0.010036,5,5
+india,improved,LGBM,Loan_Size=small,0.000382,0.000525,0.000000,0.001011,5,5
+india,improved,LGBM,Repayment_Status,0.026251,0.025164,0.000000,0.052504,5,5
+india,improved,LGBM,cibil_score,0.800584,0.037286,0.745874,0.837114,5,5
+india,improved,LGBM,city_tier=Tier 1,0.007652,0.003990,0.003881,0.012678,5,5
+india,improved,LGBM,city_tier=Tier 2,0.012495,0.007449,0.004854,0.022179,5,5
+india,improved,LGBM,city_tier=Tier 3,0.005570,0.004446,0.002091,0.012705,5,5
+india,improved,LGBM,collateral_provided,0.188404,0.035568,0.151260,0.230618,5,5
+india,improved,LGBM,employment_type=Business Owner,0.049637,0.011039,0.035703,0.064594,5,5
+india,improved,LGBM,employment_type=Salaried - Government,0.002968,0.002842,0.000511,0.007584,5,5
+india,improved,LGBM,employment_type=Salaried - PSU,0.006951,0.003166,0.004084,0.012193,5,5
+india,improved,LGBM,employment_type=Salaried - Private,0.006907,0.005024,0.000786,0.014197,5,5
+india,improved,LGBM,employment_type=Self-Employed Professional,0.002559,0.002186,0.000000,0.005454,5,5
+india,improved,LGBM,existing_loans_count,0.012784,0.004380,0.007467,0.018181,5,5
+india,improved,LGBM,interest_rate_offered_pct,0.180109,0.051821,0.126685,0.250581,5,5
+india,improved,LGBM,late_payments_last_12m,0.224370,0.029978,0.173102,0.249012,5,5
+india,improved,LGBM,loan_tenure_months,0.021481,0.012109,0.005403,0.037133,5,5
+india,improved,LGBM,log_Income,0.010814,0.010810,0.000000,0.025066,5,5
+india,improved,LGBM,log_Income_sq,0.003180,0.003286,0.000000,0.007681,5,5
+india,improved,LGBM,log_Loan_Amount,0.015397,0.014356,0.000000,0.030430,5,5
+india,improved,LGBM,log_Utilization_to_Income,0.046168,0.007826,0.037496,0.054471,5,5
+india,improved,LGBM,marital_status=Divorced,0.005433,0.003066,0.002044,0.009094,5,5
+india,improved,LGBM,marital_status=Married,0.003890,0.002432,0.000264,0.006638,5,5
+india,improved,LGBM,marital_status=Single,0.007204,0.004585,0.002270,0.012315,5,5
+india,improved,LGBM,marital_status=Widowed,0.000532,0.000451,0.000000,0.001193,5,5
+india,improved,LGBM,num_credit_inquiries_last_6m,0.091600,0.022556,0.058312,0.115723,5,5
+loan2025,corrected,XGB,Age_Group=middle-aged,0.007168,0.002953,0.003631,0.010366,5,5
+loan2025,corrected,XGB,Age_Group=senior,0.003103,0.003244,0.000471,0.008380,5,5
+loan2025,corrected,XGB,Age_Group=young,0.009977,0.006471,0.000597,0.018328,5,5
+loan2025,corrected,XGB,DTI_x_Utilization,0.100525,0.013753,0.089182,0.122499,5,5
+loan2025,corrected,XGB,Debt_to_Income_Ratio,0.497783,0.036338,0.447704,0.550109,5,5
+loan2025,corrected,XGB,Loan_Purpose=Business,0.008292,0.006553,0.000902,0.015308,5,5
+loan2025,corrected,XGB,Loan_Purpose=Car,0.003253,0.001267,0.001944,0.005096,5,5
+loan2025,corrected,XGB,Loan_Purpose=Debt consolidation,0.026485,0.012227,0.010751,0.040912,5,5
+loan2025,corrected,XGB,Loan_Purpose=Education,0.008405,0.006111,0.001867,0.017090,5,5
+loan2025,corrected,XGB,Loan_Purpose=Home,0.017288,0.009225,0.007688,0.029040,5,5
+loan2025,corrected,XGB,Loan_Purpose=Medical,0.004171,0.006021,0.000119,0.014443,5,5
+loan2025,corrected,XGB,Loan_Purpose=Other,0.003327,0.002354,0.000783,0.007150,5,5
+loan2025,corrected,XGB,Loan_Purpose=Vacation,0.001694,0.001213,0.000417,0.003445,5,5
+loan2025,corrected,XGB,Loan_Size=large,0.000675,0.000682,0.000000,0.001580,5,5
+loan2025,corrected,XGB,Loan_Size=medium,0.003078,0.002235,0.001282,0.006650,5,5
+loan2025,corrected,XGB,Loan_Size=small,0.001295,0.001862,0.000000,0.004558,5,5
+loan2025,corrected,XGB,Repayment_Status,0.060220,0.005395,0.053273,0.068231,5,5
+loan2025,corrected,XGB,log_Income,0.288000,0.240102,0.088755,0.659851,5,5
+loan2025,corrected,XGB,log_Income_sq,0.285112,0.237043,0.074819,0.649020,5,5
+loan2025,corrected,XGB,log_Loan_Amount,0.144514,0.036116,0.106428,0.204314,5,5
+loan2025,corrected,XGB,log_Utilization_to_Income,0.049769,0.026419,0.021496,0.090728,5,5
+loan2025,corrected,LGBM,Age_Group=middle-aged,0.014217,0.003948,0.008452,0.018175,5,5
+loan2025,corrected,LGBM,Age_Group=senior,0.006957,0.003202,0.001912,0.009876,5,5
+loan2025,corrected,LGBM,Age_Group=young,0.009754,0.006176,0.002274,0.019151,5,5
+loan2025,corrected,LGBM,DTI_x_Utilization,0.104190,0.005729,0.099585,0.113501,5,5
+loan2025,corrected,LGBM,Debt_to_Income_Ratio,0.542004,0.039312,0.474536,0.570820,5,5
+loan2025,corrected,LGBM,Loan_Purpose=Business,0.010146,0.007774,0.001738,0.020785,5,5
+loan2025,corrected,LGBM,Loan_Purpose=Car,0.005443,0.001849,0.003210,0.008033,5,5
+loan2025,corrected,LGBM,Loan_Purpose=Debt consolidation,0.030678,0.010387,0.017838,0.044577,5,5
+loan2025,corrected,LGBM,Loan_Purpose=Education,0.009432,0.004910,0.003349,0.016123,5,5
+loan2025,corrected,LGBM,Loan_Purpose=Home,0.021218,0.004708,0.015264,0.026122,5,5
+loan2025,corrected,LGBM,Loan_Purpose=Medical,0.004047,0.003967,0.000927,0.010675,5,5
+loan2025,corrected,LGBM,Loan_Purpose=Other,0.006365,0.004318,0.002686,0.013336,5,5
+loan2025,corrected,LGBM,Loan_Purpose=Vacation,0.004085,0.002857,0.002150,0.009062,5,5
+loan2025,corrected,LGBM,Loan_Size=large,0.000952,0.001280,0.000000,0.003013,5,5
+loan2025,corrected,LGBM,Loan_Size=medium,0.004153,0.002769,0.001838,0.008923,5,5
+loan2025,corrected,LGBM,Loan_Size=small,0.002339,0.002596,0.000063,0.005320,5,5
+loan2025,corrected,LGBM,Repayment_Status,0.063751,0.004345,0.056698,0.067470,5,5
+loan2025,corrected,LGBM,log_Income,0.265894,0.062559,0.158128,0.315640,5,5
+loan2025,corrected,LGBM,log_Income_sq,0.271714,0.070660,0.150630,0.333132,5,5
+loan2025,corrected,LGBM,log_Loan_Amount,0.162354,0.016521,0.137202,0.179160,5,5
+loan2025,corrected,LGBM,log_Utilization_to_Income,0.051819,0.011660,0.042944,0.069150,5,5
+loan2025,improved,XGB,Age,0.032067,0.017642,0.009461,0.052358,5,5
+loan2025,improved,XGB,Age_Group=middle-aged,0.002029,0.000854,0.001202,0.003210,5,5
+loan2025,improved,XGB,Age_Group=senior,0.000340,0.000466,0.000000,0.000860,5,5
+loan2025,improved,XGB,Age_Group=young,0.000061,0.000136,0.000000,0.000304,5,5
+loan2025,improved,XGB,Credit_Utilization,0.042883,0.022050,0.004701,0.057066,5,5
+loan2025,improved,XGB,DTI_x_Utilization,0.067997,0.030013,0.019142,0.093548,5,5
+loan2025,improved,XGB,Debt_to_Income_Ratio,0.873657,0.089063,0.734068,0.963430,5,5
+loan2025,improved,XGB,Gender=Female,0.002858,0.001938,0.000648,0.005216,5,5
+loan2025,improved,XGB,Gender=Male,0.004725,0.002991,0.001963,0.009244,5,5
+loan2025,improved,XGB,Gender=Other,0.000715,0.000779,0.000000,0.001848,5,5
+loan2025,improved,XGB,Income,0.043874,0.015028,0.025566,0.065244,5,5
+loan2025,improved,XGB,Loan_Amount,0.028776,0.020307,0.015089,0.064005,5,5
+loan2025,improved,XGB,Loan_Purpose=Business,0.001352,0.000777,0.000504,0.002404,5,5
+loan2025,improved,XGB,Loan_Purpose=Car,0.004897,0.002636,0.002196,0.007737,5,5
+loan2025,improved,XGB,Loan_Purpose=Debt consolidation,0.003756,0.002629,0.000969,0.007550,5,5
+loan2025,improved,XGB,Loan_Purpose=Education,0.010034,0.005089,0.002796,0.015978,5,5
+loan2025,improved,XGB,Loan_Purpose=Home,0.014124,0.008050,0.008025,0.026922,5,5
+loan2025,improved,XGB,Loan_Purpose=Medical,0.002019,0.002275,0.000000,0.005514,5,5
+loan2025,improved,XGB,Loan_Purpose=Other,0.005719,0.005691,0.001712,0.015764,5,5
+loan2025,improved,XGB,Loan_Purpose=Vacation,0.002591,0.003235,0.000000,0.007631,5,5
+loan2025,improved,XGB,Loan_Size=large,0.000000,0.000000,0.000000,0.000000,5,5
+loan2025,improved,XGB,Loan_Size=medium,0.002503,0.001222,0.001422,0.004571,5,5
+loan2025,improved,XGB,Loan_Size=small,0.000273,0.000397,0.000000,0.000870,5,5
+loan2025,improved,XGB,Repayment_Status,0.000164,0.000296,0.000000,0.000682,5,5
+loan2025,improved,XGB,credit_score,0.873903,0.079148,0.761844,0.962385,5,5
+loan2025,improved,XGB,delinquency_history,0.010447,0.005634,0.003723,0.016701,5,5
+loan2025,improved,XGB,education_level=Bachelor's,0.006627,0.005132,0.000897,0.013439,5,5
+loan2025,improved,XGB,education_level=High School,0.025579,0.007818,0.017365,0.034040,5,5
+loan2025,improved,XGB,education_level=Master's,0.002028,0.001512,0.000000,0.004059,5,5
+loan2025,improved,XGB,education_level=Other,0.001166,0.001537,0.000000,0.003398,5,5
+loan2025,improved,XGB,education_level=PhD,0.003699,0.003151,0.001247,0.008237,5,5
+loan2025,improved,XGB,employment_status=Employed,0.088752,0.096351,0.007508,0.219023,5,5
+loan2025,improved,XGB,employment_status=Retired,0.216287,0.013356,0.203100,0.238873,5,5
+loan2025,improved,XGB,employment_status=Self-employed,0.034777,0.043511,0.001056,0.094239,5,5
+loan2025,improved,XGB,employment_status=Student,0.241051,0.041244,0.180649,0.277160,5,5
+loan2025,improved,XGB,employment_status=Unemployed,1.018916,0.104886,0.857480,1.106292,5,5
+loan2025,improved,XGB,grade_subgrade=A1,0.000000,0.000000,0.000000,0.000000,5,5
+loan2025,improved,XGB,grade_subgrade=A2,0.000000,0.000000,0.000000,0.000000,5,5
+loan2025,improved,XGB,grade_subgrade=A3,0.000000,0.000000,0.000000,0.000000,5,5
+loan2025,improved,XGB,grade_subgrade=A4,0.000076,0.000170,0.000000,0.000381,5,5
+loan2025,improved,XGB,grade_subgrade=A5,0.000000,0.000000,0.000000,0.000000,5,5
+loan2025,improved,XGB,grade_subgrade=B1,0.003191,0.001966,0.000000,0.005210,5,5
+loan2025,improved,XGB,grade_subgrade=B2,0.000236,0.000262,0.000000,0.000595,5,5
+loan2025,improved,XGB,grade_subgrade=B3,0.001809,0.003228,0.000000,0.007536,5,5
+loan2025,improved,XGB,grade_subgrade=B4,0.000798,0.001518,0.000000,0.003485,5,5
+loan2025,improved,XGB,grade_subgrade=B5,0.000137,0.000306,0.000000,0.000685,5,5
+loan2025,improved,XGB,grade_subgrade=C1,0.002712,0.002737,0.000000,0.006889,5,5
+loan2025,improved,XGB,grade_subgrade=C2,0.001672,0.001303,0.000200,0.003449,5,5
+loan2025,improved,XGB,grade_subgrade=C3,0.002854,0.002209,0.000693,0.006165,5,5
+loan2025,improved,XGB,grade_subgrade=C4,0.002237,0.003573,0.000000,0.008516,5,5
+loan2025,improved,XGB,grade_subgrade=C5,0.000694,0.000630,0.000000,0.001698,5,5
+loan2025,improved,XGB,grade_subgrade=D1,0.002238,0.003391,0.000000,0.007903,5,5
+loan2025,improved,XGB,grade_subgrade=D2,0.002735,0.002307,0.000000,0.006205,5,5
+loan2025,improved,XGB,grade_subgrade=D3,0.001769,0.002561,0.000000,0.006123,5,5
+loan2025,improved,XGB,grade_subgrade=D4,0.001109,0.001522,0.000000,0.003694,5,5
+loan2025,improved,XGB,grade_subgrade=D5,0.002612,0.002394,0.000000,0.006406,5,5
+loan2025,improved,XGB,grade_subgrade=E1,0.002974,0.003827,0.000000,0.008861,5,5
+loan2025,improved,XGB,grade_subgrade=E2,0.001387,0.001628,0.000000,0.004180,5,5
+loan2025,improved,XGB,grade_subgrade=E3,0.000138,0.000183,0.000000,0.000377,5,5
+loan2025,improved,XGB,grade_subgrade=E4,0.001703,0.000778,0.000762,0.002909,5,5
+loan2025,improved,XGB,grade_subgrade=E5,0.000537,0.000790,0.000000,0.001905,5,5
+loan2025,improved,XGB,grade_subgrade=F1,0.000229,0.000317,0.000000,0.000636,5,5
+loan2025,improved,XGB,grade_subgrade=F2,0.000317,0.000300,0.000000,0.000642,5,5
+loan2025,improved,XGB,grade_subgrade=F3,0.001558,0.001245,0.000000,0.003299,5,5
+loan2025,improved,XGB,grade_subgrade=F4,0.000951,0.001390,0.000000,0.003286,5,5
+loan2025,improved,XGB,grade_subgrade=F5,0.002131,0.002539,0.000000,0.006382,5,5
+loan2025,improved,XGB,installment,0.018247,0.009508,0.008734,0.033802,5,5
+loan2025,improved,XGB,interest_rate,0.061740,0.013769,0.044979,0.075885,5,5
+loan2025,improved,XGB,loan_term,0.001607,0.001058,0.000298,0.003144,5,5
+loan2025,improved,XGB,log_Income,0.002904,0.004295,0.000000,0.009557,5,5
+loan2025,improved,XGB,log_Income_sq,0.001069,0.001759,0.000000,0.004051,5,5
+loan2025,improved,XGB,log_Loan_Amount,0.004548,0.007292,0.000000,0.016734,5,5
+loan2025,improved,XGB,log_Utilization_to_Income,0.025175,0.018473,0.007712,0.054628,5,5
+loan2025,improved,XGB,marital_status=Divorced,0.000631,0.000322,0.000299,0.001147,5,5
+loan2025,improved,XGB,marital_status=Married,0.003402,0.003433,0.001137,0.009353,5,5
+loan2025,improved,XGB,marital_status=Single,0.001316,0.001254,0.000000,0.002893,5,5
+loan2025,improved,XGB,marital_status=Widowed,0.002157,0.001673,0.000000,0.004352,5,5
+loan2025,improved,XGB,num_of_delinquencies,0.010266,0.005447,0.006174,0.018492,5,5
+loan2025,improved,XGB,num_of_open_accounts,0.010816,0.005417,0.002306,0.016730,5,5
+loan2025,improved,XGB,public_records,0.001557,0.002636,0.000000,0.006219,5,5
+loan2025,improved,LGBM,Age,0.025941,0.009478,0.016176,0.036052,5,5
+loan2025,improved,LGBM,Age_Group=middle-aged,0.001992,0.001250,0.000930,0.004007,5,5
+loan2025,improved,LGBM,Age_Group=senior,0.000705,0.000794,0.000000,0.001993,5,5
+loan2025,improved,LGBM,Age_Group=young,0.000899,0.001375,0.000000,0.003113,5,5
+loan2025,improved,LGBM,Credit_Utilization,0.044285,0.019944,0.022240,0.068378,5,5
+loan2025,improved,LGBM,DTI_x_Utilization,0.087573,0.040653,0.045177,0.147264,5,5
+loan2025,improved,LGBM,Debt_to_Income_Ratio,0.833409,0.033929,0.777948,0.859974,5,5
+loan2025,improved,LGBM,Gender=Female,0.003421,0.001787,0.001640,0.005923,5,5
+loan2025,improved,LGBM,Gender=Male,0.004353,0.003604,0.000337,0.009103,5,5
+loan2025,improved,LGBM,Gender=Other,0.001363,0.001113,0.000332,0.003098,5,5
+loan2025,improved,LGBM,Income,0.034275,0.016244,0.013882,0.049557,5,5
+loan2025,improved,LGBM,Loan_Amount,0.028474,0.012269,0.012618,0.044898,5,5
+loan2025,improved,LGBM,Loan_Purpose=Business,0.002333,0.001809,0.000887,0.005274,5,5
+loan2025,improved,LGBM,Loan_Purpose=Car,0.004532,0.001218,0.003196,0.006514,5,5
+loan2025,improved,LGBM,Loan_Purpose=Debt consolidation,0.005428,0.003834,0.000889,0.010204,5,5
+loan2025,improved,LGBM,Loan_Purpose=Education,0.007548,0.003346,0.002517,0.010404,5,5
+loan2025,improved,LGBM,Loan_Purpose=Home,0.009321,0.005051,0.003393,0.016768,5,5
+loan2025,improved,LGBM,Loan_Purpose=Medical,0.002769,0.001837,0.000269,0.004821,5,5
+loan2025,improved,LGBM,Loan_Purpose=Other,0.004631,0.001930,0.002589,0.006561,5,5
+loan2025,improved,LGBM,Loan_Purpose=Vacation,0.000551,0.000385,0.000000,0.000984,5,5
+loan2025,improved,LGBM,Loan_Size=large,0.000089,0.000110,0.000000,0.000270,5,5
+loan2025,improved,LGBM,Loan_Size=medium,0.004691,0.003424,0.000622,0.008645,5,5
+loan2025,improved,LGBM,Loan_Size=small,0.000264,0.000413,0.000000,0.000974,5,5
+loan2025,improved,LGBM,Repayment_Status,0.000375,0.000371,0.000000,0.000753,5,5
+loan2025,improved,LGBM,credit_score,0.883946,0.048171,0.811920,0.936670,5,5
+loan2025,improved,LGBM,delinquency_history,0.009298,0.004336,0.006146,0.016201,5,5
+loan2025,improved,LGBM,education_level=Bachelor's,0.005313,0.005373,0.001188,0.013121,5,5
+loan2025,improved,LGBM,education_level=High School,0.020544,0.015701,0.005063,0.045962,5,5
+loan2025,improved,LGBM,education_level=Master's,0.002489,0.002413,0.000826,0.006648,5,5
+loan2025,improved,LGBM,education_level=Other,0.000997,0.001296,0.000000,0.003032,5,5
+loan2025,improved,LGBM,education_level=PhD,0.002767,0.001967,0.000208,0.004907,5,5
+loan2025,improved,LGBM,employment_status=Employed,0.082582,0.067884,0.005003,0.151867,5,5
+loan2025,improved,LGBM,employment_status=Retired,0.275177,0.011527,0.256818,0.285734,5,5
+loan2025,improved,LGBM,employment_status=Self-employed,0.044558,0.039087,0.001915,0.079826,5,5
+loan2025,improved,LGBM,employment_status=Student,0.191590,0.019900,0.170007,0.217919,5,5
+loan2025,improved,LGBM,employment_status=Unemployed,1.056139,0.078566,0.943150,1.145721,5,5
+loan2025,improved,LGBM,grade_subgrade=A1,0.000032,0.000071,0.000000,0.000159,5,5
+loan2025,improved,LGBM,grade_subgrade=A2,0.000263,0.000589,0.000000,0.001316,5,5
+loan2025,improved,LGBM,grade_subgrade=A3,0.000179,0.000401,0.000000,0.000897,5,5
+loan2025,improved,LGBM,grade_subgrade=A4,0.000055,0.000124,0.000000,0.000277,5,5
+loan2025,improved,LGBM,grade_subgrade=A5,0.000000,0.000000,0.000000,0.000000,5,5
+loan2025,improved,LGBM,grade_subgrade=B1,0.002953,0.001997,0.000825,0.005599,5,5
+loan2025,improved,LGBM,grade_subgrade=B2,0.000511,0.000610,0.000000,0.001554,5,5
+loan2025,improved,LGBM,grade_subgrade=B3,0.002067,0.002847,0.000000,0.006045,5,5
+loan2025,improved,LGBM,grade_subgrade=B4,0.000709,0.000870,0.000000,0.002028,5,5
+loan2025,improved,LGBM,grade_subgrade=B5,0.000000,0.000000,0.000000,0.000000,5,5
+loan2025,improved,LGBM,grade_subgrade=C1,0.001853,0.002342,0.000000,0.005733,5,5
+loan2025,improved,LGBM,grade_subgrade=C2,0.000817,0.000632,0.000000,0.001601,5,5
+loan2025,improved,LGBM,grade_subgrade=C3,0.002178,0.001056,0.000958,0.003579,5,5
+loan2025,improved,LGBM,grade_subgrade=C4,0.001928,0.001812,0.000000,0.004918,5,5
+loan2025,improved,LGBM,grade_subgrade=C5,0.002119,0.003312,0.000000,0.007902,5,5
+loan2025,improved,LGBM,grade_subgrade=D1,0.000847,0.001343,0.000000,0.003211,5,5
+loan2025,improved,LGBM,grade_subgrade=D2,0.001735,0.002051,0.000210,0.004916,5,5
+loan2025,improved,LGBM,grade_subgrade=D3,0.001547,0.002952,0.000000,0.006818,5,5
+loan2025,improved,LGBM,grade_subgrade=D4,0.000350,0.000501,0.000000,0.001197,5,5
+loan2025,improved,LGBM,grade_subgrade=D5,0.001785,0.002807,0.000170,0.006766,5,5
+loan2025,improved,LGBM,grade_subgrade=E1,0.002210,0.002372,0.000000,0.005533,5,5
+loan2025,improved,LGBM,grade_subgrade=E2,0.001548,0.000812,0.000498,0.002430,5,5
+loan2025,improved,LGBM,grade_subgrade=E3,0.000605,0.000976,0.000000,0.002341,5,5
+loan2025,improved,LGBM,grade_subgrade=E4,0.001035,0.000637,0.000273,0.001615,5,5
+loan2025,improved,LGBM,grade_subgrade=E5,0.000562,0.000753,0.000000,0.001800,5,5
+loan2025,improved,LGBM,grade_subgrade=F1,0.000408,0.000565,0.000000,0.001350,5,5
+loan2025,improved,LGBM,grade_subgrade=F2,0.000412,0.000734,0.000000,0.001694,5,5
+loan2025,improved,LGBM,grade_subgrade=F3,0.001218,0.001067,0.000124,0.002671,5,5
+loan2025,improved,LGBM,grade_subgrade=F4,0.000675,0.000493,0.000000,0.001220,5,5
+loan2025,improved,LGBM,grade_subgrade=F5,0.000417,0.000658,0.000000,0.001572,5,5
+loan2025,improved,LGBM,installment,0.015763,0.007959,0.005967,0.027996,5,5
+loan2025,improved,LGBM,interest_rate,0.056657,0.014883,0.043656,0.080237,5,5
+loan2025,improved,LGBM,loan_term,0.001759,0.001969,0.000000,0.004294,5,5
+loan2025,improved,LGBM,log_Income,0.004383,0.004953,0.000000,0.010269,5,5
+loan2025,improved,LGBM,log_Income_sq,0.001979,0.002423,0.000000,0.005784,5,5
+loan2025,improved,LGBM,log_Loan_Amount,0.004506,0.004746,0.000000,0.011148,5,5
+loan2025,improved,LGBM,log_Utilization_to_Income,0.022628,0.012655,0.010419,0.039912,5,5
+loan2025,improved,LGBM,marital_status=Divorced,0.000730,0.000836,0.000000,0.002023,5,5
+loan2025,improved,LGBM,marital_status=Married,0.003790,0.002991,0.000331,0.007144,5,5
+loan2025,improved,LGBM,marital_status=Single,0.003227,0.002332,0.000173,0.006653,5,5
+loan2025,improved,LGBM,marital_status=Widowed,0.001845,0.002290,0.000000,0.005776,5,5
+loan2025,improved,LGBM,num_of_delinquencies,0.008957,0.005258,0.003518,0.017601,5,5
+loan2025,improved,LGBM,num_of_open_accounts,0.009209,0.004991,0.001778,0.014604,5,5
+loan2025,improved,LGBM,public_records,0.001131,0.001740,0.000000,0.004203,5,5
+laotse,corrected,XGB,Age,0.431309,0.029780,0.389650,0.454974,5,5
+laotse,corrected,XGB,Age_Group=middle-aged,0.009476,0.002044,0.006244,0.011847,5,5
+laotse,corrected,XGB,Age_Group=senior,0.002669,0.001477,0.001507,0.005196,5,5
+laotse,corrected,XGB,Age_Group=young,0.003636,0.001120,0.002099,0.005177,5,5
+laotse,corrected,XGB,Credit_History_Band,0.024602,0.016883,0.011939,0.052571,5,5
+laotse,corrected,XGB,Credit_History_Length,0.396527,0.105056,0.282001,0.500657,5,5
+laotse,corrected,XGB,Credit_History_Length_sq,0.447021,0.069620,0.354916,0.514495,5,5
+laotse,corrected,XGB,Debt_to_Income_Ratio,0.768596,0.035819,0.739326,0.830219,5,5
+laotse,corrected,XGB,Income,0.679434,0.230830,0.311225,0.885354,5,5
+laotse,corrected,XGB,Loan_Amount,0.600509,0.183689,0.382633,0.763688,5,5
+laotse,corrected,XGB,Loan_Purpose=DEBTCONSOLIDATION,0.126238,0.010359,0.116816,0.142095,5,5
+laotse,corrected,XGB,Loan_Purpose=EDUCATION,0.088676,0.009536,0.076795,0.099085,5,5
+laotse,corrected,XGB,Loan_Purpose=HOMEIMPROVEMENT,0.114964,0.009247,0.102715,0.126193,5,5
+laotse,corrected,XGB,Loan_Purpose=MEDICAL,0.074871,0.008860,0.062271,0.083428,5,5
+laotse,corrected,XGB,Loan_Purpose=PERSONAL,0.028609,0.004502,0.022044,0.034240,5,5
+laotse,corrected,XGB,Loan_Purpose=VENTURE,0.188160,0.011232,0.176086,0.205138,5,5
+laotse,corrected,XGB,Loan_Size=large,0.000744,0.000502,0.000000,0.001206,5,5
+laotse,corrected,XGB,Loan_Size=medium,0.012965,0.005469,0.007116,0.021459,5,5
+laotse,corrected,XGB,Loan_Size=small,0.007089,0.007005,0.000774,0.016753,5,5
+laotse,corrected,XGB,Repayment_Status,0.333866,0.013495,0.315940,0.351652,5,5
+laotse,corrected,XGB,log_Income,1.819066,0.493412,1.064118,2.224895,5,5
+laotse,corrected,XGB,log_Income_sq,0.534658,0.167291,0.311445,0.718890,5,5
+laotse,corrected,XGB,log_Loan_Amount,0.255379,0.089693,0.149259,0.349882,5,5
+laotse,corrected,LGBM,Age,0.693159,0.073976,0.628531,0.807050,5,5
+laotse,corrected,LGBM,Age_Group=middle-aged,0.007742,0.003851,0.001964,0.012506,5,5
+laotse,corrected,LGBM,Age_Group=senior,0.002797,0.000818,0.001552,0.003757,5,5
+laotse,corrected,LGBM,Age_Group=young,0.003129,0.002198,0.000262,0.006172,5,5
+laotse,corrected,LGBM,Credit_History_Band,0.022703,0.009368,0.013356,0.033532,5,5
+laotse,corrected,LGBM,Credit_History_Length,0.491211,0.098759,0.392902,0.620717,5,5
+laotse,corrected,LGBM,Credit_History_Length_sq,0.453811,0.183880,0.214241,0.672577,5,5
+laotse,corrected,LGBM,Debt_to_Income_Ratio,1.013696,0.045608,0.945091,1.071321,5,5
+laotse,corrected,LGBM,Income,0.734178,0.115821,0.591740,0.820749,5,5
+laotse,corrected,LGBM,Loan_Amount,0.671912,0.151885,0.508589,0.862815,5,5
+laotse,corrected,LGBM,Loan_Purpose=DEBTCONSOLIDATION,0.128068,0.004880,0.122707,0.135238,5,5
+laotse,corrected,LGBM,Loan_Purpose=EDUCATION,0.091821,0.006588,0.084536,0.100112,5,5
+laotse,corrected,LGBM,Loan_Purpose=HOMEIMPROVEMENT,0.146475,0.019250,0.127481,0.171512,5,5
+laotse,corrected,LGBM,Loan_Purpose=MEDICAL,0.089817,0.005166,0.084407,0.095213,5,5
+laotse,corrected,LGBM,Loan_Purpose=PERSONAL,0.025298,0.006797,0.013929,0.031907,5,5
+laotse,corrected,LGBM,Loan_Purpose=VENTURE,0.206909,0.017080,0.181737,0.229819,5,5
+laotse,corrected,LGBM,Loan_Size=large,0.001258,0.000827,0.000395,0.002367,5,5
+laotse,corrected,LGBM,Loan_Size=medium,0.014857,0.003743,0.010262,0.019847,5,5
+laotse,corrected,LGBM,Loan_Size=small,0.009978,0.015905,0.000604,0.038119,5,5
+laotse,corrected,LGBM,Repayment_Status,0.336442,0.016727,0.321465,0.363157,5,5
+laotse,corrected,LGBM,log_Income,1.732552,0.319968,1.354661,2.127828,5,5
+laotse,corrected,LGBM,log_Income_sq,0.542758,0.145857,0.362716,0.657653,5,5
+laotse,corrected,LGBM,log_Loan_Amount,0.355235,0.104388,0.224364,0.475392,5,5
+laotse,improved,XGB,Age,0.132618,0.018460,0.112439,0.157772,5,5
+laotse,improved,XGB,Age_Group=middle-aged,0.009756,0.001269,0.008376,0.011557,5,5
+laotse,improved,XGB,Age_Group=senior,0.000152,0.000198,0.000000,0.000477,5,5
+laotse,improved,XGB,Age_Group=young,0.002714,0.000800,0.001627,0.003825,5,5
+laotse,improved,XGB,Credit_History_Band,0.001533,0.000784,0.000349,0.002557,5,5
+laotse,improved,XGB,Credit_History_Length,0.051706,0.006234,0.043428,0.057562,5,5
+laotse,improved,XGB,Credit_History_Length_sq,0.014855,0.003279,0.010955,0.019283,5,5
+laotse,improved,XGB,Debt_to_Income_Ratio,0.813073,0.048323,0.763288,0.873514,5,5
+laotse,improved,XGB,Income,0.864150,0.137106,0.705722,0.984953,5,5
+laotse,improved,XGB,Loan_Amount,0.235679,0.057021,0.157415,0.306812,5,5
+laotse,improved,XGB,Loan_Purpose=DEBTCONSOLIDATION,0.182199,0.016702,0.167590,0.202853,5,5
+laotse,improved,XGB,Loan_Purpose=EDUCATION,0.060667,0.009631,0.046442,0.071590,5,5
+laotse,improved,XGB,Loan_Purpose=HOMEIMPROVEMENT,0.209131,0.020827,0.183189,0.231437,5,5
+laotse,improved,XGB,Loan_Purpose=MEDICAL,0.144862,0.014064,0.129155,0.162527,5,5
+laotse,improved,XGB,Loan_Purpose=PERSONAL,0.025357,0.009740,0.013333,0.035660,5,5
+laotse,improved,XGB,Loan_Purpose=VENTURE,0.311811,0.019272,0.291297,0.335195,5,5
+laotse,improved,XGB,Loan_Size=large,0.000773,0.001250,0.000000,0.002996,5,5
+laotse,improved,XGB,Loan_Size=medium,0.008505,0.001598,0.006768,0.010182,5,5
+laotse,improved,XGB,Loan_Size=small,0.000111,0.000119,0.000000,0.000249,5,5
+laotse,improved,XGB,Repayment_Status,0.021398,0.007061,0.012891,0.032480,5,5
+laotse,improved,XGB,loan_grade=A,0.260677,0.018167,0.239512,0.287673,5,5
+laotse,improved,XGB,loan_grade=B,0.135979,0.028347,0.095683,0.171343,5,5
+laotse,improved,XGB,loan_grade=C,0.087137,0.013999,0.074264,0.110541,5,5
+laotse,improved,XGB,loan_grade=D,0.318389,0.037967,0.277998,0.363935,5,5
+laotse,improved,XGB,loan_grade=E,0.128305,0.029300,0.100027,0.159968,5,5
+laotse,improved,XGB,loan_grade=F,0.036531,0.009497,0.027314,0.049945,5,5
+laotse,improved,XGB,loan_grade=G,0.017467,0.005005,0.012694,0.022822,5,5
+laotse,improved,XGB,loan_int_rate,0.541775,0.017244,0.522614,0.566357,5,5
+laotse,improved,XGB,log_Income,0.182442,0.033419,0.135320,0.217808,5,5
+laotse,improved,XGB,log_Income_sq,0.035832,0.013090,0.016060,0.048703,5,5
+laotse,improved,XGB,log_Loan_Amount,0.069621,0.018228,0.049382,0.090087,5,5
+laotse,improved,XGB,person_emp_length,0.198576,0.031768,0.164827,0.245232,5,5
+laotse,improved,XGB,person_home_ownership=MORTGAGE,0.114065,0.023770,0.088749,0.142515,5,5
+laotse,improved,XGB,person_home_ownership=OTHER,0.001534,0.001412,0.000000,0.003530,5,5
+laotse,improved,XGB,person_home_ownership=OWN,0.435265,0.073238,0.349897,0.528495,5,5
+laotse,improved,XGB,person_home_ownership=RENT,0.403035,0.043015,0.337668,0.449552,5,5
+laotse,improved,LGBM,Age,0.131839,0.016168,0.108693,0.149200,5,5
+laotse,improved,LGBM,Age_Group=middle-aged,0.010056,0.005427,0.004680,0.018020,5,5
+laotse,improved,LGBM,Age_Group=senior,0.000035,0.000079,0.000000,0.000176,5,5
+laotse,improved,LGBM,Age_Group=young,0.003439,0.003378,0.000848,0.009247,5,5
+laotse,improved,LGBM,Credit_History_Band,0.000375,0.000636,0.000000,0.001484,5,5
+laotse,improved,LGBM,Credit_History_Length,0.051994,0.014418,0.038841,0.075382,5,5
+laotse,improved,LGBM,Credit_History_Length_sq,0.008940,0.008403,0.000000,0.017721,5,5
+laotse,improved,LGBM,Debt_to_Income_Ratio,0.941496,0.058395,0.896300,1.037750,5,5
+laotse,improved,LGBM,Income,0.858030,0.121859,0.714986,1.002860,5,5
+laotse,improved,LGBM,Loan_Amount,0.233837,0.049486,0.188483,0.298872,5,5
+laotse,improved,LGBM,Loan_Purpose=DEBTCONSOLIDATION,0.163936,0.012679,0.142623,0.173883,5,5
+laotse,improved,LGBM,Loan_Purpose=EDUCATION,0.053082,0.015341,0.037393,0.069565,5,5
+laotse,improved,LGBM,Loan_Purpose=HOMEIMPROVEMENT,0.185958,0.005650,0.179460,0.193761,5,5
+laotse,improved,LGBM,Loan_Purpose=MEDICAL,0.124166,0.010141,0.111334,0.134667,5,5
+laotse,improved,LGBM,Loan_Purpose=PERSONAL,0.022490,0.006857,0.014209,0.029380,5,5
+laotse,improved,LGBM,Loan_Purpose=VENTURE,0.453718,0.087810,0.378892,0.605040,5,5
+laotse,improved,LGBM,Loan_Size=large,0.004213,0.007260,0.000000,0.017071,5,5
+laotse,improved,LGBM,Loan_Size=medium,0.013593,0.004167,0.009242,0.019158,5,5
+laotse,improved,LGBM,Loan_Size=small,0.001914,0.002032,0.000364,0.005062,5,5
+laotse,improved,LGBM,Repayment_Status,0.016415,0.005346,0.010952,0.022020,5,5
+laotse,improved,LGBM,loan_grade=A,0.310951,0.055484,0.238675,0.376105,5,5
+laotse,improved,LGBM,loan_grade=B,0.184540,0.038562,0.133060,0.228519,5,5
+laotse,improved,LGBM,loan_grade=C,0.127994,0.011327,0.115987,0.141033,5,5
+laotse,improved,LGBM,loan_grade=D,0.237670,0.033696,0.191071,0.278864,5,5
+laotse,improved,LGBM,loan_grade=E,0.069438,0.010559,0.056776,0.081705,5,5
+laotse,improved,LGBM,loan_grade=F,0.016480,0.003977,0.010600,0.020875,5,5
+laotse,improved,LGBM,loan_grade=G,0.010069,0.006321,0.000000,0.017541,5,5
+laotse,improved,LGBM,loan_int_rate,0.564909,0.068128,0.479490,0.657250,5,5
+laotse,improved,LGBM,log_Income,0.115185,0.107516,0.000000,0.219071,5,5
+laotse,improved,LGBM,log_Income_sq,0.017942,0.017555,0.000000,0.039266,5,5
+laotse,improved,LGBM,log_Loan_Amount,0.026363,0.025594,0.000000,0.057867,5,5
+laotse,improved,LGBM,person_emp_length,0.183628,0.033118,0.155074,0.236679,5,5
+laotse,improved,LGBM,person_home_ownership=MORTGAGE,0.103152,0.036425,0.058321,0.143281,5,5
+laotse,improved,LGBM,person_home_ownership=OTHER,0.001292,0.000846,0.000310,0.002290,5,5
+laotse,improved,LGBM,person_home_ownership=OWN,0.699781,0.140489,0.525518,0.890579,5,5
+laotse,improved,LGBM,person_home_ownership=RENT,0.386234,0.032198,0.334508,0.420440,5,5
+lendingclub,corrected,XGB,Credit_History_Band,0.152442,0.070076,0.078221,0.256173,5,5
+lendingclub,corrected,XGB,Credit_History_Length,0.133430,0.059256,0.063941,0.203402,5,5
+lendingclub,corrected,XGB,Credit_History_Length_sq,0.259041,0.137971,0.124000,0.442782,5,5
+lendingclub,corrected,XGB,Credit_Utilization,0.117714,0.032378,0.091481,0.170685,5,5
+lendingclub,corrected,XGB,DTI_x_Utilization,0.104925,0.019909,0.090124,0.139300,5,5
+lendingclub,corrected,XGB,Debt_to_Income_Ratio,0.055406,0.015143,0.041246,0.078538,5,5
+lendingclub,corrected,XGB,Loan_Purpose=all_other,0.015004,0.009661,0.005944,0.028882,5,5
+lendingclub,corrected,XGB,Loan_Purpose=credit_card,0.095794,0.015887,0.068501,0.109376,5,5
+lendingclub,corrected,XGB,Loan_Purpose=debt_consolidation,0.055825,0.014191,0.045397,0.079891,5,5
+lendingclub,corrected,XGB,Loan_Purpose=educational,0.003047,0.002335,0.000451,0.005567,5,5
+lendingclub,corrected,XGB,Loan_Purpose=home_improvement,0.014690,0.009954,0.001575,0.029216,5,5
+lendingclub,corrected,XGB,Loan_Purpose=major_purchase,0.018323,0.009318,0.003204,0.028047,5,5
+lendingclub,corrected,XGB,Loan_Purpose=small_business,0.080445,0.004477,0.075082,0.086549,5,5
+lendingclub,corrected,XGB,Repayment_Status,0.009580,0.002026,0.007103,0.011411,5,5
+lendingclub,corrected,XGB,log_Income,0.341062,0.237656,0.119080,0.738572,5,5
+lendingclub,corrected,XGB,log_Income_sq,0.291684,0.240765,0.071477,0.684929,5,5
+lendingclub,corrected,XGB,log_Utilization_to_Income,0.073866,0.026902,0.044237,0.100562,5,5
+lendingclub,corrected,LGBM,Credit_History_Band,0.153194,0.036442,0.105750,0.206972,5,5
+lendingclub,corrected,LGBM,Credit_History_Length,0.196004,0.092110,0.094080,0.322445,5,5
+lendingclub,corrected,LGBM,Credit_History_Length_sq,0.310168,0.085885,0.230851,0.423702,5,5
+lendingclub,corrected,LGBM,Credit_Utilization,0.166838,0.054396,0.118898,0.254800,5,5
+lendingclub,corrected,LGBM,DTI_x_Utilization,0.106183,0.015929,0.082515,0.125451,5,5
+lendingclub,corrected,LGBM,Debt_to_Income_Ratio,0.101634,0.048773,0.056771,0.163653,5,5
+lendingclub,corrected,LGBM,Loan_Purpose=all_other,0.032439,0.020634,0.006914,0.058074,5,5
+lendingclub,corrected,LGBM,Loan_Purpose=credit_card,0.102162,0.017960,0.082453,0.129840,5,5
+lendingclub,corrected,LGBM,Loan_Purpose=debt_consolidation,0.059890,0.015295,0.034809,0.072308,5,5
+lendingclub,corrected,LGBM,Loan_Purpose=educational,0.007016,0.003176,0.004102,0.012384,5,5
+lendingclub,corrected,LGBM,Loan_Purpose=home_improvement,0.018413,0.008154,0.008097,0.029012,5,5
+lendingclub,corrected,LGBM,Loan_Purpose=major_purchase,0.022605,0.010008,0.010574,0.033052,5,5
+lendingclub,corrected,LGBM,Loan_Purpose=small_business,0.094334,0.012452,0.084017,0.114304,5,5
+lendingclub,corrected,LGBM,Repayment_Status,0.020027,0.006807,0.014730,0.027994,5,5
+lendingclub,corrected,LGBM,log_Income,0.541156,0.264722,0.257233,0.900128,5,5
+lendingclub,corrected,LGBM,log_Income_sq,0.482425,0.285210,0.166169,0.869703,5,5
+lendingclub,corrected,LGBM,log_Utilization_to_Income,0.111989,0.054695,0.046668,0.181762,5,5
+lendingclub,improved,XGB,Credit_History_Band,0.004513,0.005597,0.000155,0.014316,5,5
+lendingclub,improved,XGB,Credit_History_Length,0.066879,0.022930,0.043411,0.095223,5,5
+lendingclub,improved,XGB,Credit_History_Length_sq,0.012514,0.010553,0.000000,0.027132,5,5
+lendingclub,improved,XGB,Credit_Utilization,0.047659,0.024895,0.012993,0.080615,5,5
+lendingclub,improved,XGB,DTI_x_Utilization,0.026620,0.012677,0.014851,0.045763,5,5
+lendingclub,improved,XGB,Debt_to_Income_Ratio,0.031201,0.018664,0.008613,0.057600,5,5
+lendingclub,improved,XGB,Income,0.124293,0.042122,0.074243,0.169785,5,5
+lendingclub,improved,XGB,Loan_Purpose=all_other,0.011949,0.014425,0.000000,0.036502,5,5
+lendingclub,improved,XGB,Loan_Purpose=credit_card,0.071514,0.021591,0.047510,0.097773,5,5
+lendingclub,improved,XGB,Loan_Purpose=debt_consolidation,0.058453,0.013953,0.042283,0.077400,5,5
+lendingclub,improved,XGB,Loan_Purpose=educational,0.001163,0.000607,0.000707,0.002186,5,5
+lendingclub,improved,XGB,Loan_Purpose=home_improvement,0.008697,0.005498,0.002292,0.016492,5,5
+lendingclub,improved,XGB,Loan_Purpose=major_purchase,0.004482,0.003292,0.000827,0.008247,5,5
+lendingclub,improved,XGB,Loan_Purpose=small_business,0.054404,0.010970,0.040794,0.065170,5,5
+lendingclub,improved,XGB,Repayment_Status,0.001387,0.001121,0.000000,0.003023,5,5
+lendingclub,improved,XGB,credit.policy,0.145218,0.016742,0.123129,0.169976,5,5
+lendingclub,improved,XGB,delinq.2yrs,0.005545,0.003067,0.002899,0.010397,5,5
+lendingclub,improved,XGB,fico,0.151699,0.053231,0.103616,0.236064,5,5
+lendingclub,improved,XGB,inq.last.6mths,0.160734,0.024552,0.132121,0.195656,5,5
+lendingclub,improved,XGB,installment,0.152446,0.039344,0.106718,0.194438,5,5
+lendingclub,improved,XGB,int.rate,0.188532,0.006881,0.182984,0.200195,5,5
+lendingclub,improved,XGB,log_Income,0.019752,0.015460,0.000000,0.041552,5,5
+lendingclub,improved,XGB,log_Income_sq,0.006587,0.004492,0.000000,0.010745,5,5
+lendingclub,improved,XGB,log_Utilization_to_Income,0.071396,0.017257,0.054667,0.099562,5,5
+lendingclub,improved,XGB,pub.rec,0.025953,0.005592,0.020963,0.032299,5,5
+lendingclub,improved,XGB,revol.bal,0.062904,0.025948,0.038537,0.102504,5,5
+lendingclub,improved,LGBM,Credit_History_Band,0.006380,0.005373,0.001757,0.013975,5,5
+lendingclub,improved,LGBM,Credit_History_Length,0.087352,0.015539,0.069561,0.101067,5,5
+lendingclub,improved,LGBM,Credit_History_Length_sq,0.015626,0.009307,0.000000,0.023806,5,5
+lendingclub,improved,LGBM,Credit_Utilization,0.058567,0.013973,0.036053,0.072630,5,5
+lendingclub,improved,LGBM,DTI_x_Utilization,0.044454,0.007418,0.037165,0.053070,5,5
+lendingclub,improved,LGBM,Debt_to_Income_Ratio,0.054238,0.014207,0.034479,0.070382,5,5
+lendingclub,improved,LGBM,Income,0.140175,0.018349,0.110063,0.154834,5,5
+lendingclub,improved,LGBM,Loan_Purpose=all_other,0.016136,0.005630,0.010420,0.023630,5,5
+lendingclub,improved,LGBM,Loan_Purpose=credit_card,0.095522,0.030291,0.050241,0.124829,5,5
+lendingclub,improved,LGBM,Loan_Purpose=debt_consolidation,0.056411,0.014661,0.044463,0.081870,5,5
+lendingclub,improved,LGBM,Loan_Purpose=educational,0.002701,0.002421,0.000000,0.006081,5,5
+lendingclub,improved,LGBM,Loan_Purpose=home_improvement,0.008855,0.005779,0.002681,0.017639,5,5
+lendingclub,improved,LGBM,Loan_Purpose=major_purchase,0.006636,0.004117,0.000977,0.010891,5,5
+lendingclub,improved,LGBM,Loan_Purpose=small_business,0.048753,0.005581,0.043022,0.057236,5,5
+lendingclub,improved,LGBM,Repayment_Status,0.001482,0.001403,0.000000,0.003310,5,5
+lendingclub,improved,LGBM,credit.policy,0.139477,0.024898,0.114891,0.176003,5,5
+lendingclub,improved,LGBM,delinq.2yrs,0.010573,0.003313,0.006839,0.014539,5,5
+lendingclub,improved,LGBM,fico,0.161034,0.031289,0.120281,0.192098,5,5
+lendingclub,improved,LGBM,inq.last.6mths,0.164931,0.018970,0.143278,0.192285,5,5
+lendingclub,improved,LGBM,installment,0.169271,0.031217,0.142971,0.222339,5,5
+lendingclub,improved,LGBM,int.rate,0.228617,0.012608,0.213258,0.244718,5,5
+lendingclub,improved,LGBM,log_Income,0.026275,0.018395,0.000000,0.046167,5,5
+lendingclub,improved,LGBM,log_Income_sq,0.006460,0.005090,0.000000,0.011357,5,5
+lendingclub,improved,LGBM,log_Utilization_to_Income,0.091502,0.017827,0.069995,0.117553,5,5
+lendingclub,improved,LGBM,pub.rec,0.023891,0.002640,0.021814,0.028386,5,5
+lendingclub,improved,LGBM,revol.bal,0.077327,0.012043,0.064109,0.093930,5,5

@@ -1,0 +1,29 @@
+{
+  "config": {
+    "kind": "run",
+    "slug": "credit-default-run-india-paper",
+    "name": "india-paper",
+    "args": [
+      "--jobs",
+      "india:corrected",
+      "--curves",
+      "--shap-rows",
+      "2000"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bootstrap": 1000,
+    "code": "160a2fe551e4"
+  },
+  "python": "Python 3.13.18",
+  "timings": {
+    "unit_tests": 40.36133050918579,
+    "runs": 10709.06444144249
+  },
+  "total_seconds": 10763.224121570587
+}

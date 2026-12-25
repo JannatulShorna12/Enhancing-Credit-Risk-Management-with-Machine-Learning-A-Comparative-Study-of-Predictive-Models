@@ -1,0 +1,101 @@
+[laotse/corrected/seed0] train 25932 test 6484 features 23 test default share 0.219
+  LR    cv AUC 0.8044  test acc 0.7554 prec 0.4613 rec 0.7066 F1 0.5582 AUC 0.8043  (0.9s)
+  DT    cv AUC 0.8221  test acc 0.8068 prec 0.5495 rec 0.6453 F1 0.5936 AUC 0.8199  (0.4s)
+  RF    cv AUC 0.8498  test acc 0.8328 prec 0.6166 rec 0.6227 F1 0.6196 AUC 0.8528  (13.3s)
+  GB    cv AUC 0.8478  test acc 0.8513 prec 0.7020 rec 0.5564 F1 0.6208 AUC 0.8514  (53.1s)
+  SVM   cv AUC 0.8105  test acc 0.7899 prec 0.5149 rec 0.6841 F1 0.5875 AUC 0.8169  (85.0s)
+  XGB   cv AUC 0.8726  test acc 0.8573 prec 0.7328 rec 0.5472 F1 0.6266 AUC 0.8779  (1.9s)
+  LGBM  cv AUC 0.8685  test acc 0.8543 prec 0.7250 rec 0.5374 F1 0.6173 AUC 0.8731  (1.3s)
+  STACK test acc 0.8371 F1 0.6571 AUC 0.8771
+done laotse_corrected_seed0 in 1448s (total 1448s)
+[laotse/corrected/seed1] train 25932 test 6484 features 23 test default share 0.219
+  LR    cv AUC 0.8034  test acc 0.7529 prec 0.4576 rec 0.7003 F1 0.5535 AUC 0.8067  (0.9s)
+  DT    cv AUC 0.8140  test acc 0.8037 prec 0.5415 rec 0.6671 F1 0.5978 AUC 0.8218  (0.5s)
+  RF    cv AUC 0.8480  test acc 0.8373 prec 0.6272 rec 0.6312 F1 0.6292 AUC 0.8525  (13.0s)
+  GB    cv AUC 0.8650  test acc 0.8533 prec 0.7172 rec 0.5437 F1 0.6185 AUC 0.8687  (48.3s)
+  SVM   cv AUC 0.8097  test acc 0.7881 prec 0.5119 rec 0.6650 F1 0.5785 AUC 0.8137  (80.3s)
+  XGB   cv AUC 0.8735  test acc 0.8566 prec 0.7276 rec 0.5501 F1 0.6265 AUC 0.8774  (2.2s)
+  LGBM  cv AUC 0.8736  test acc 0.8589 prec 0.7331 rec 0.5578 F1 0.6336 AUC 0.8755  (2.6s)
+  STACK test acc 0.8330 F1 0.6519 AUC 0.8773
+done laotse_corrected_seed1 in 1559s (total 3008s)
+[laotse/corrected/seed2] train 25932 test 6484 features 23 test default share 0.219
+  LR    cv AUC 0.8034  test acc 0.7503 prec 0.4548 rec 0.7130 F1 0.5553 AUC 0.8087  (0.9s)
+  DT    cv AUC 0.8193  test acc 0.8003 prec 0.5353 rec 0.6580 F1 0.5903 AUC 0.8187  (0.5s)
+  RF    cv AUC 0.8482  test acc 0.8322 prec 0.6140 rec 0.6269 F1 0.6204 AUC 0.8511  (28.2s)
+  GB    cv AUC 0.8543  test acc 0.8470 prec 0.6859 rec 0.5543 F1 0.6131 AUC 0.8490  (38.9s)
+  SVM   cv AUC 0.8101  test acc 0.7864 prec 0.5085 rec 0.6925 F1 0.5864 AUC 0.8190  (80.0s)
+  XGB   cv AUC 0.8724  test acc 0.8498 prec 0.7011 rec 0.5458 F1 0.6138 AUC 0.8728  (2.0s)
+  LGBM  cv AUC 0.8701  test acc 0.8516 prec 0.7092 rec 0.5451 F1 0.6164 AUC 0.8710  (2.6s)
+  STACK test acc 0.8337 F1 0.6578 AUC 0.8748
+done laotse_corrected_seed2 in 1371s (total 4379s)
+[laotse/corrected/seed3] train 25932 test 6484 features 23 test default share 0.219
+  LR    cv AUC 0.8034  test acc 0.7492 prec 0.4541 rec 0.7257 F1 0.5586 AUC 0.8096  (1.0s)
+  DT    cv AUC 0.8091  test acc 0.8012 prec 0.5358 rec 0.6812 F1 0.5998 AUC 0.8189  (0.4s)
+  RF    cv AUC 0.8387  test acc 0.8442 prec 0.6429 rec 0.6474 F1 0.6451 AUC 0.8559  (5.8s)
+  GB    cv AUC 0.8450  test acc 0.8553 prec 0.7013 rec 0.5896 F1 0.6406 AUC 0.8581  (59.5s)
+  SVM   cv AUC 0.8081  test acc 0.7767 prec 0.4927 rec 0.7172 F1 0.5841 AUC 0.8227  (76.3s)
+  XGB   cv AUC 0.8638  test acc 0.8578 prec 0.7275 rec 0.5592 F1 0.6324 AUC 0.8759  (2.8s)
+  LGBM  cv AUC 0.8674  test acc 0.8629 prec 0.7442 rec 0.5684 F1 0.6445 AUC 0.8837  (3.4s)
+  STACK test acc 0.8364 F1 0.6637 AUC 0.8811
+done laotse_corrected_seed3 in 1452s (total 5831s)
+[laotse/corrected/seed4] train 25932 test 6484 features 23 test default share 0.219
+  LR    cv AUC 0.8036  test acc 0.7539 prec 0.4599 rec 0.7207 F1 0.5615 AUC 0.8068  (0.7s)
+  DT    cv AUC 0.8155  test acc 0.7998 prec 0.5327 rec 0.6897 F1 0.6011 AUC 0.8284  (0.5s)
+  RF    cv AUC 0.8457  test acc 0.8396 prec 0.6298 rec 0.6467 F1 0.6381 AUC 0.8576  (13.0s)
+  GB    cv AUC 0.8631  test acc 0.8618 prec 0.7399 rec 0.5677 F1 0.6425 AUC 0.8715  (48.5s)
+  SVM   cv AUC 0.8119  test acc 0.7876 prec 0.5106 rec 0.6961 F1 0.5891 AUC 0.8185  (79.0s)
+  XGB   cv AUC 0.8705  test acc 0.8626 prec 0.7429 rec 0.5684 F1 0.6440 AUC 0.8811  (3.1s)
+  LGBM  cv AUC 0.8690  test acc 0.8603 prec 0.7375 rec 0.5606 F1 0.6370 AUC 0.8806  (3.0s)
+  STACK test acc 0.8353 F1 0.6546 AUC 0.8819
+done laotse_corrected_seed4 in 1545s (total 7377s)
+[laotse/improved/seed0] train 25932 test 6484 features 36 test default share 0.219
+  LR    cv AUC 0.8820  test acc 0.8575 prec 0.6602 rec 0.7179 F1 0.6878 AUC 0.8796  (0.6s)
+  DT    cv AUC 0.9142  test acc 0.9169 prec 0.9166 rec 0.6819 F1 0.7820 AUC 0.9063  (0.2s)
+  RF    cv AUC 0.9398  test acc 0.9317 prec 0.9510 rec 0.7250 F1 0.8227 AUC 0.9327  (16.2s)
+  GB    cv AUC 0.9424  test acc 0.9331 prec 0.9704 rec 0.7158 F1 0.8239 AUC 0.9385  (22.2s)
+  SVM   cv AUC 0.8999  test acc 0.9109 prec 0.8860 rec 0.6798 F1 0.7694 AUC 0.8973  (19.3s)
+  XGB   cv AUC 0.9506  test acc 0.9349 prec 0.9569 rec 0.7355 F1 0.8317 AUC 0.9485  (1.5s)
+  LGBM  cv AUC 0.9497  test acc 0.9331 prec 0.9339 rec 0.7468 F1 0.8299 AUC 0.9461  (1.2s)
+  STACK test acc 0.9351 F1 0.8335 AUC 0.9466
+done laotse_improved_seed0 in 632s (total 8010s)
+[laotse/improved/seed1] train 25932 test 6484 features 36 test default share 0.219
+  LR    cv AUC 0.8804  test acc 0.8637 prec 0.6814 rec 0.7073 F1 0.6941 AUC 0.8843  (0.6s)
+  DT    cv AUC 0.9090  test acc 0.9198 prec 0.8939 rec 0.7186 F1 0.7967 AUC 0.9190  (0.2s)
+  RF    cv AUC 0.9343  test acc 0.9365 prec 0.9754 rec 0.7278 F1 0.8336 AUC 0.9406  (7.9s)
+  GB    cv AUC 0.9461  test acc 0.9345 prec 0.9299 rec 0.7574 F1 0.8348 AUC 0.9538  (21.6s)
+  SVM   cv AUC 0.8981  test acc 0.9130 prec 0.8833 rec 0.6939 F1 0.7773 AUC 0.9032  (21.6s)
+  XGB   cv AUC 0.9491  test acc 0.9354 prec 0.9424 rec 0.7504 F1 0.8355 AUC 0.9538  (0.6s)
+  LGBM  cv AUC 0.9483  test acc 0.9374 prec 0.9634 rec 0.7419 F1 0.8382 AUC 0.9546  (0.8s)
+  STACK test acc 0.9378 F1 0.8399 AUC 0.9568
+done laotse_improved_seed1 in 700s (total 8710s)
+[laotse/improved/seed2] train 25932 test 6484 features 36 test default share 0.219
+  LR    cv AUC 0.8806  test acc 0.8607 prec 0.6691 rec 0.7186 F1 0.6930 AUC 0.8823  (0.7s)
+  DT    cv AUC 0.9131  test acc 0.9212 prec 0.9486 rec 0.6763 F1 0.7896 AUC 0.9118  (0.2s)
+  RF    cv AUC 0.9368  test acc 0.9309 prec 0.9516 rec 0.7207 F1 0.8202 AUC 0.9417  (16.2s)
+  GB    cv AUC 0.9417  test acc 0.9321 prec 0.9454 rec 0.7320 F1 0.8251 AUC 0.9447  (16.2s)
+  SVM   cv AUC 0.8992  test acc 0.9129 prec 0.9012 rec 0.6756 F1 0.7723 AUC 0.8928  (21.8s)
+  XGB   cv AUC 0.9482  test acc 0.9340 prec 0.9476 rec 0.7391 F1 0.8304 AUC 0.9561  (1.4s)
+  LGBM  cv AUC 0.9485  test acc 0.9363 prec 0.9657 rec 0.7348 F1 0.8346 AUC 0.9541  (1.7s)
+  STACK test acc 0.9366 F1 0.8362 AUC 0.9553
+done laotse_improved_seed2 in 611s (total 9321s)
+[laotse/improved/seed3] train 25932 test 6484 features 36 test default share 0.219
+  LR    cv AUC 0.8814  test acc 0.8617 prec 0.6704 rec 0.7228 F1 0.6956 AUC 0.8803  (0.8s)
+  DT    cv AUC 0.9143  test acc 0.9166 prec 0.9071 rec 0.6890 F1 0.7832 AUC 0.9154  (0.2s)
+  RF    cv AUC 0.9343  test acc 0.9311 prec 0.9483 rec 0.7243 F1 0.8213 AUC 0.9376  (6.4s)
+  GB    cv AUC 0.9419  test acc 0.9349 prec 0.9503 rec 0.7412 F1 0.8328 AUC 0.9383  (26.1s)
+  SVM   cv AUC 0.8968  test acc 0.9121 prec 0.8700 rec 0.7031 F1 0.7777 AUC 0.9091  (20.8s)
+  XGB   cv AUC 0.9497  test acc 0.9340 prec 0.9209 rec 0.7638 F1 0.8350 AUC 0.9517  (2.3s)
+  LGBM  cv AUC 0.9502  test acc 0.9389 prec 0.9604 rec 0.7518 F1 0.8434 AUC 0.9518  (1.6s)
+  STACK test acc 0.9368 F1 0.8423 AUC 0.9526
+done laotse_improved_seed3 in 638s (total 9959s)
+[laotse/improved/seed4] train 25932 test 6484 features 36 test default share 0.219
+  LR    cv AUC 0.8818  test acc 0.8592 prec 0.6667 rec 0.7123 F1 0.6887 AUC 0.8789  (0.5s)
+  DT    cv AUC 0.9132  test acc 0.9209 prec 0.9257 rec 0.6939 F1 0.7932 AUC 0.9129  (0.2s)
+  RF    cv AUC 0.9362  test acc 0.9324 prec 0.9676 rec 0.7151 F1 0.8224 AUC 0.9381  (7.6s)
+  GB    cv AUC 0.9480  test acc 0.9332 prec 0.9332 rec 0.7482 F1 0.8305 AUC 0.9479  (21.5s)
+  SVM   cv AUC 0.9001  test acc 0.9085 prec 0.8615 rec 0.6932 F1 0.7683 AUC 0.8982  (21.1s)
+  XGB   cv AUC 0.9504  test acc 0.9331 prec 0.9339 rec 0.7468 F1 0.8299 AUC 0.9518  (2.2s)
+  LGBM  cv AUC 0.9495  test acc 0.9318 prec 0.9236 rec 0.7504 F1 0.8280 AUC 0.9505  (2.1s)
+  STACK test acc 0.9303 F1 0.8279 AUC 0.9521
+done laotse_improved_seed4 in 718s (total 10677s)
+all runs finished

@@ -1,0 +1,29 @@
+{
+  "config": {
+    "kind": "run",
+    "slug": "credit-default-run-india-extra",
+    "name": "india-extra",
+    "args": [
+      "--jobs",
+      "india:improved",
+      "india:corrected:10000",
+      "--shap-rows",
+      "2000"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bootstrap": 1000,
+    "code": "160a2fe551e4"
+  },
+  "python": "Python 3.13.18",
+  "timings": {
+    "unit_tests": 40.98163151741028,
+    "runs": 6835.377867698669
+  },
+  "total_seconds": 6890.174772024155
+}

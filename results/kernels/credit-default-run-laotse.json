@@ -1,0 +1,27 @@
+{
+  "config": {
+    "kind": "run",
+    "slug": "credit-default-run-laotse",
+    "name": "laotse",
+    "args": [
+      "--jobs",
+      "laotse:corrected",
+      "laotse:improved"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bootstrap": 1000,
+    "code": "160a2fe551e4"
+  },
+  "python": "Python 3.13.18",
+  "timings": {
+    "unit_tests": 41.92192983627319,
+    "runs": 10679.963148832321
+  },
+  "total_seconds": 10737.533468008041
+}

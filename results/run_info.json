@@ -1,0 +1,176 @@
+{
+  "code": "160a2fe551e4",
+  "python": [
+    "Python 3.13.18"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "bootstrap": 1000,
+  "kernels": {
+    "credit-default-report": {
+      "config": {
+        "kind": "report",
+        "slug": "credit-default-report",
+        "name": "report",
+        "args": [],
+        "seeds": [],
+        "bootstrap": 1000,
+        "code": "160a2fe551e4"
+      },
+      "python": "Python 3.13.18",
+      "timings": {
+        "unit_tests": 36.77250599861145,
+        "eda": 2.9211888313293457,
+        "report": 128.37624144554138,
+        "figures": 16.825326204299927
+      },
+      "total_seconds": 195.39503049850464
+    },
+    "credit-default-run-india-extra": {
+      "config": {
+        "kind": "run",
+        "slug": "credit-default-run-india-extra",
+        "name": "india-extra",
+        "args": [
+          "--jobs",
+          "india:improved",
+          "india:corrected:10000",
+          "--shap-rows",
+          "2000"
+        ],
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "bootstrap": 1000,
+        "code": "160a2fe551e4"
+      },
+      "python": "Python 3.13.18",
+      "timings": {
+        "unit_tests": 40.98163151741028,
+        "runs": 6835.377867698669
+      },
+      "total_seconds": 6890.174772024155
+    },
+    "credit-default-run-india-literal": {
+      "config": {
+        "kind": "run",
+        "slug": "credit-default-run-india-literal",
+        "name": "india-literal",
+        "args": [
+          "--jobs",
+          "india:paper_literal"
+        ],
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "bootstrap": 1000,
+        "code": "160a2fe551e4"
+      },
+      "python": "Python 3.13.18",
+      "timings": {
+        "unit_tests": 37.757694482803345,
+        "runs": 10114.123806715012
+      },
+      "total_seconds": 10163.573004722595
+    },
+    "credit-default-run-india-paper": {
+      "config": {
+        "kind": "run",
+        "slug": "credit-default-run-india-paper",
+        "name": "india-paper",
+        "args": [
+          "--jobs",
+          "india:corrected",
+          "--curves",
+          "--shap-rows",
+          "2000"
+        ],
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "bootstrap": 1000,
+        "code": "160a2fe551e4"
+      },
+      "python": "Python 3.13.18",
+      "timings": {
+        "unit_tests": 40.36133050918579,
+        "runs": 10709.06444144249
+      },
+      "total_seconds": 10763.224121570587
+    },
+    "credit-default-run-laotse": {
+      "config": {
+        "kind": "run",
+        "slug": "credit-default-run-laotse",
+        "name": "laotse",
+        "args": [
+          "--jobs",
+          "laotse:corrected",
+          "laotse:improved"
+        ],
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "bootstrap": 1000,
+        "code": "160a2fe551e4"
+      },
+      "python": "Python 3.13.18",
+      "timings": {
+        "unit_tests": 41.92192983627319,
+        "runs": 10679.963148832321
+      },
+      "total_seconds": 10737.533468008041
+    },
+    "credit-default-run-others": {
+      "config": {
+        "kind": "run",
+        "slug": "credit-default-run-others",
+        "name": "others",
+        "args": [
+          "--jobs",
+          "loan2025:corrected",
+          "loan2025:improved",
+          "lendingclub:corrected",
+          "lendingclub:improved"
+        ],
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "bootstrap": 1000,
+        "code": "160a2fe551e4"
+      },
+      "python": "Python 3.13.18",
+      "timings": {
+        "unit_tests": 40.51188540458679,
+        "runs": 12221.289736509323
+      },
+      "total_seconds": 12275.745666503906
+    }
+  },
+  "total_kernel_seconds": 51025.64606332779
+}

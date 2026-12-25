@@ -1,0 +1,1186 @@
+[{"stream_name":"stdout","time":1.40306928,"data":"$ /usr/bin/python3 -m pip install -q uv\n"}
+,{"stream_name":"stdout","time":9.557100568,"data":"$ /usr/bin/python3 -m uv venv --python 3.13 /tmp/credit-venv\n"}
+,{"stream_name":"stderr","time":9.87082897,"data":"Using CPython 3.13.18 interpreter at: /usr/bin/python3\n"}
+,{"stream_name":"stderr","time":9.870854446,"data":"Creating virtual environment at: /tmp/credit-venv\n"}
+,{"stream_name":"stderr","time":9.875505089,"data":"Activate with: source /tmp/credit-venv/bin/activate\n"}
+,{"stream_name":"stdout","time":9.877068105,"data":"$ /usr/bin/python3 -m uv pip install --python /tmp/credit-venv/bin/python -r /tmp/credit-src/requirements.txt\n"}
+,{"stream_name":"stderr","time":10.014290848,"data":"warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.\n"}
+,{"stream_name":"stderr","time":10.119599859,"data":"Using Python 3.13.18 environment at: /tmp/credit-venv\n"}
+,{"stream_name":"stderr","time":10.498456048,"data":"Resolved 23 packages in 377ms\n"}
+,{"stream_name":"stderr","time":10.521875451,"data":"Downloading kiwisolver (1.4MiB)\n"}
+,{"stream_name":"stderr","time":10.525079294,"data":"Downloading pillow (6.8MiB)\n"}
+,{"stream_name":"stderr","time":10.535135649,"data":"Downloading fonttools (6.4MiB)\n"}
+,{"stream_name":"stderr","time":10.536078647,"data":"Downloading xgboost (54.9MiB)\n"}
+,{"stream_name":"stderr","time":10.536377272,"data":"Downloading matplotlib (8.2MiB)\n"}
+,{"stream_name":"stderr","time":10.53692371,"data":"Downloading numpy (15.3MiB)\n"}
+,{"stream_name":"stderr","time":10.537300877,"data":"Downloading pandas (11.7MiB)\n"}
+,{"stream_name":"stderr","time":10.537721406,"data":"Downloading lightgbm (3.4MiB)\n"}
+,{"stream_name":"stderr","time":10.538105177,"data":"Downloading scipy (34.0MiB)\n"}
+,{"stream_name":"stderr","time":10.53852409,"data":"Downloading nvidia-nccl-cu13 (197.0MiB)\n"}
+,{"stream_name":"stderr","time":10.538874578,"data":"Downloading scikit-learn (12.6MiB)\n"}
+,{"stream_name":"stderr","time":10.836151132,"data":" Downloaded kiwisolver\n"}
+,{"stream_name":"stderr","time":11.14598448,"data":" Downloaded lightgbm\n"}
+,{"stream_name":"stderr","time":11.510589482,"data":" Downloaded fonttools\n"}
+,{"stream_name":"stderr","time":11.524088633,"data":" Downloaded pillow\n"}
+,{"stream_name":"stderr","time":11.645805762,"data":" Downloaded matplotlib\n"}
+,{"stream_name":"stderr","time":11.902715336,"data":" Downloaded pandas\n"}
+,{"stream_name":"stderr","time":11.983487443,"data":" Downloaded scikit-learn\n"}
+,{"stream_name":"stderr","time":12.105427192,"data":" Downloaded numpy\n"}
+,{"stream_name":"stderr","time":12.676478274,"data":" Downloaded scipy\n"}
+,{"stream_name":"stderr","time":13.16362762,"data":" Downloaded xgboost\n"}
+,{"stream_name":"stderr","time":14.759476294,"data":" Downloaded nvidia-nccl-cu13\n"}
+,{"stream_name":"stderr","time":14.760103053,"data":"Prepared 23 packages in 4.26s\n"}
+,{"stream_name":"stderr","time":14.849175242,"data":"Installed 23 packages in 88ms\n"}
+,{"stream_name":"stderr","time":14.849222691,"data":" + cloudpickle==3.1.3\n"}
+,{"stream_name":"stderr","time":14.849229346,"data":" + contourpy==1.4.0\n"}
+,{"stream_name":"stderr","time":14.849258731,"data":" + cycler==0.12.1\n"}
+,{"stream_name":"stderr","time":14.849504782,"data":" + fonttools==4.69.1\n"}
+,{"stream_name":"stderr","time":14.849661137,"data":" + imbalanced-learn==0.14.2\n"}
+,{"stream_name":"stderr","time":14.849670287,"data":" + joblib==1.6.0\n"}
+,{"stream_name":"stderr","time":14.849675966,"data":" + kiwisolver==1.5.1\n"}
+,{"stream_name":"stderr","time":14.849798509,"data":" + lightgbm==4.6.0\n"}
+,{"stream_name":"stderr","time":14.849842649,"data":" + matplotlib==3.10.0\n"}
+,{"stream_name":"stderr","time":14.84985036,"data":" + numpy==2.1.3\n"}
+,{"stream_name":"stderr","time":14.849857964,"data":" + nvidia-nccl-cu13==2.32.7\n"}
+,{"stream_name":"stderr","time":14.849862569999999,"data":" + packaging==26.4\n"}
+,{"stream_name":"stderr","time":14.849866941,"data":" + pandas==2.3.3\n"}
+,{"stream_name":"stderr","time":14.849885812,"data":" + pillow==13.0.0\n"}
+,{"stream_name":"stderr","time":14.849892315,"data":" + pyparsing==3.3.4\n"}
+,{"stream_name":"stderr","time":14.849943642,"data":" + python-dateutil==4.0.0\n"}
+,{"stream_name":"stderr","time":14.850011704,"data":" + pytz==2026.6\n"}
+,{"stream_name":"stderr","time":14.850041031,"data":" + scikit-learn==1.6.1\n"}
+,{"stream_name":"stderr","time":14.850329168,"data":" + scipy==1.16.3\n"}
+,{"stream_name":"stderr","time":14.850374388,"data":" + sklearn-compat==0.1.7\n"}
+,{"stream_name":"stderr","time":14.850387074,"data":" + threadpoolctl==3.8.0\n"}
+,{"stream_name":"stderr","time":14.850445318,"data":" + tzdata==2026.6\n"}
+,{"stream_name":"stderr","time":14.850451972,"data":" + xgboost==3.4.1\n"}
+,{"stream_name":"stdout","time":14.862559661,"data":"$ /usr/bin/python3 -m uv pip check --python /tmp/credit-venv/bin/python\n"}
+,{"stream_name":"stderr","time":15.001156185,"data":"warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.\n"}
+,{"stream_name":"stderr","time":15.002056668,"data":"Using Python 3.13.18 environment at: /tmp/credit-venv\n"}
+,{"stream_name":"stderr","time":15.002904993,"data":"Checked 23 packages in 1ms\n"}
+,{"stream_name":"stderr","time":15.005534081,"data":"All installed packages are compatible\n"}
+,{"stream_name":"stdout","time":15.007723559,"data":"$ /tmp/credit-venv/bin/python -u test_credit.py\n"}
+,{"stream_name":"stderr","time":15.069009108,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":15.069055793,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":21.598845189,"data":"test_hash_mismatch_raises (__main__.Data.test_hash_mismatch_raises) ... ok\n"}
+,{"stream_name":"stderr","time":21.631607148,"data":"test_india_mapping (__main__.Data.test_india_mapping) ... ok\n"}
+,{"stream_name":"stderr","time":21.661526581,"data":"test_oracle_and_target_never_features (__main__.Data.test_oracle_and_target_never_features) ... ok\n"}
+,{"stream_name":"stderr","time":21.696912222999998,"data":"test_stratified_subsample (__main__.Data.test_stratified_subsample) ... ok\n"}
+,{"stream_name":"stderr","time":22.352002629,"data":"test_run_report_figures (__main__.EndToEnd.test_run_report_figures) ... /tmp/credit-venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n"}
+,{"stream_name":"stderr","time":22.352041591,"data":"  ParserElement.enablePackrat()\n"}
+,{"stream_name":"stderr","time":22.46203858,"data":"In /tmp/credit-venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'\n"}
+,{"stream_name":"stderr","time":22.462088037,"data":"In /tmp/credit-venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'\n"}
+,{"stream_name":"stderr","time":23.079149808,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":23.079203827,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":23.10144303,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":23.101521365,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":23.108440793,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":23.108478063,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":23.117977477,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":23.118047733,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":23.130824064,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":23.130861164,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":23.143065241,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":23.143133339,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":23.167741789,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":23.167776845,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":24.278819009,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.278861925,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":24.346577467,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.346614845,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":24.413089178,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.413134289,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":24.516740522,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.51678771,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":24.622047271,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.622118755,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":24.72692787,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.726973031,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":24.864554983,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.864593303,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":24.905028452,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":24.905068883,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":26.655199256,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":26.655245205,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":26.896538612,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":26.896575617,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":26.999333167,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":26.999390012,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":27.270414093,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":27.270451796,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":27.37941202,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":27.379455188,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":27.673466702,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":27.673509967,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":27.77200219,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":27.77204164,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.091316457,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":28.091404669,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":28.232770624,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.232807225,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.240968719,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.24101002,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.253523382,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.253558173,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.265075381,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.265112175,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.276762436,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.276795596,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.288664697,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.288694564,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.312833448,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.312867947,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":30.381383067,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":30.381431165,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":30.583066574,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":30.583103027,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":30.794322666,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":30.794380065,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":31.056793487,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":31.056863719,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":31.291915751,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":31.291962673,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":31.529051423,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":31.529091121,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":31.801708763,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":31.801759712,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":31.873514011,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":31.873547495,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":32.018048019,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":32.018086047,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":32.378633071,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":32.378674297,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":32.475053578,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":32.475093722,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":32.941962545,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":32.942004153,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":33.051674299,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":33.051713335,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":33.658653091,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":33.658692688,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":33.757016655,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":33.75707821,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":34.450444625,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":34.450496874,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":34.560779513,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":34.560818536,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":34.568398834,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":34.56845956,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":34.572072117,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":34.572083884,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":34.578039875,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":34.578071354,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":34.585138626,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":34.585164392,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":34.591194801,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":34.591217469,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":34.608414392,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":34.608435602,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":35.627383778,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":35.627429042,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":35.694569402,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":35.694613642,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":35.763542118,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":35.763609195,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":35.873584747,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":35.873624159,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":35.992260068,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":35.992304244,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.10087905,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":36.100918242,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.247060158,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":36.247103736,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.309616817,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":36.309651331,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":36.461894779,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":36.461935526,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":36.467316502,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":36.46737736,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":36.47312484,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":36.473142198,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":36.478216358,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":36.478260718,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":36.484099235,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":36.48411327,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":36.489927194,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":36.489966476,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":36.507264953,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":36.507296944,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":38.451062984000004,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":38.451105678,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":38.652697322,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":38.652740736,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":38.858572609,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":38.858611412,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":39.098588606,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":39.098628506,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":39.340060941,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":39.34012782,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":39.579081759,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":39.579122304,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":39.852611316,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":39.852689516,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":39.964519152,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":39.964555138,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.554119839,"data":"ok\n"}
+,{"stream_name":"stderr","time":50.677388035999996,"data":"test_corrected_preprocessing_never_sees_test_rows (__main__.Leakage.test_corrected_preprocessing_never_sees_test_rows) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":50.677429908,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.686459103,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":50.686551994,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.69437869,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":50.694415305,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.707450171,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":50.707512348,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.723688367,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":50.723723113,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.73908939,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":50.73912234,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.763191113,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":50.763244258,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.858471093,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":50.85850853,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":50.882729816,"data":"ok\n"}
+,{"stream_name":"stderr","time":51.08991186,"data":"test_learning_curve_full_fraction_repeats_the_run (__main__.Leakage.test_learning_curve_full_fraction_repeats_the_run) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":51.089960376,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":51.105626776,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":51.105693291,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":51.11593006,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":51.115954918,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":51.13271956,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":51.132798116,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":51.154996197,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":51.155058421,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":51.166884514,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":51.16692264,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":51.190783824,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":51.190842824,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":51.299189,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":51.299234575,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":52.788623557,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":52.788662506,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":52.917335637,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":52.91738467,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.049552227,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.049592432,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.181418929,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.181485964,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.209279471,"data":"ok\n"}
+,{"stream_name":"stderr","time":53.339200335,"data":"test_paper_literal_puts_synthetic_rows_in_test (__main__.Leakage.test_paper_literal_puts_synthetic_rows_in_test) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.339241367,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.3451583,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.345194846,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.351035528,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.351062026,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.357093284,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.357130473,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.365446325,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.365479908,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.3698614,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.369894055,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.386735917,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.386768366,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.403700236,"data":"ok\n"}
+,{"stream_name":"stderr","time":53.560112228,"data":"test_protocol_rules (__main__.Leakage.test_protocol_rules) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.560153599,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.572434651,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.57250346,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.58121684,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.581254581,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.593247993,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.593321736,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.606509317,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.606555578,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.618491762,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.618547867,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.642782216,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.642821256,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.772654673,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.772750133,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.94508736,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.945128503,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.950551045,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.950590194,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.955439233,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.955476027,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.960390828,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.960417396,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.96651457,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.966548122,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.972728446,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.972743829,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":53.990580861,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":53.990636762,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.058743551,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.058797165,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.066623411,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.066637881,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.071275623,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.071290403,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.075758319,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.075775972,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.102245438,"data":"ok\n"}
+,{"stream_name":"stderr","time":54.131955325,"data":"test_smote_only_sees_training_folds (__main__.Leakage.test_smote_only_sees_training_folds) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.131986952,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.138545693,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.138572628,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.145310913,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.145355644,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.151989209,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.15201686,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.158701415,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.158732268,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.165419002,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":54.165467252,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":54.179545986,"data":"ok\n"}
+,{"stream_name":"stderr","time":54.187651521,"data":"test_laotse_mapping (__main__.Mappings.test_laotse_mapping) ... ok\n"}
+,{"stream_name":"stderr","time":54.196817201,"data":"test_lendingclub_mapping (__main__.Mappings.test_lendingclub_mapping) ... ok\n"}
+,{"stream_name":"stderr","time":54.207809395,"data":"test_loan2025_target_is_inverted (__main__.Mappings.test_loan2025_target_is_inverted) ... ok\n"}
+,{"stream_name":"stderr","time":54.210121227,"data":"test_best_f1_threshold_groups_tied_scores (__main__.Metrics.test_best_f1_threshold_groups_tied_scores) ... ok\n"}
+,{"stream_name":"stderr","time":54.211412605,"data":"test_bootstrap_counts (__main__.Metrics.test_bootstrap_counts) ... ok\n"}
+,{"stream_name":"stderr","time":54.225997033,"data":"test_counts_and_threshold_tie (__main__.Metrics.test_counts_and_threshold_tie) ... ok\n"}
+,{"stream_name":"stderr","time":54.23330092,"data":"test_weighted_auc_matches_sklearn_with_ties_and_weights (__main__.Metrics.test_weighted_auc_matches_sklearn_with_ties_and_weights) ... ok\n"}
+,{"stream_name":"stderr","time":54.239073068,"data":"test_weighted_threshold_metrics_with_unit_weights (__main__.Metrics.test_weighted_threshold_metrics_with_unit_weights) ... ok\n"}
+,{"stream_name":"stderr","time":54.262256454,"data":"test_reweighting (__main__.Paper.test_reweighting) ... ok\n"}
+,{"stream_name":"stderr","time":54.262625974,"data":"test_table1 (__main__.Paper.test_table1) ... ok\n"}
+,{"stream_name":"stderr","time":54.358867154,"data":"test_domain_features_always_kept (__main__.Preprocessing.test_domain_features_always_kept) ... ok\n"}
+,{"stream_name":"stderr","time":54.421158479,"data":"test_engineered_features_present (__main__.Preprocessing.test_engineered_features_present) ... ok\n"}
+,{"stream_name":"stderr","time":54.539340527,"data":"test_output_is_finite_scaled_and_capped (__main__.Preprocessing.test_output_is_finite_scaled_and_capped) ... ok\n"}
+,{"stream_name":"stderr","time":54.673761198,"data":"test_statistics_come_from_training_rows_only (__main__.Preprocessing.test_statistics_come_from_training_rows_only) ... ok\n"}
+,{"stream_name":"stderr","time":54.751937161,"data":"test_unseen_category_and_missing_values (__main__.Preprocessing.test_unseen_category_and_missing_values) ... ok\n"}
+,{"stream_name":"stderr","time":54.776851938,"data":"test_contributions_add_up_to_the_margin (__main__.Shap.test_contributions_add_up_to_the_margin) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":54.776888629,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":54.854924076,"data":"ok\n"}
+,{"stream_name":"stderr","time":54.862105141,"data":"test_importance_counts_a_dropped_feature_as_zero (__main__.Shap.test_importance_counts_a_dropped_feature_as_zero) ... ok\n"}
+,{"stream_name":"stderr","time":54.862143232,"data":"\n"}
+,{"stream_name":"stderr","time":54.862148623,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":54.862152468,"data":"Ran 27 tests in 33.289s\n"}
+,{"stream_name":"stderr","time":54.862156303,"data":"\n"}
+,{"stream_name":"stderr","time":54.862160044,"data":"OK\n"}
+,{"stream_name":"stdout","time":55.369138354,"data":"== unit_tests done in 40s\n"}
+,{"stream_name":"stdout","time":55.369327491,"data":"$ /tmp/credit-venv/bin/python -u run.py --data /kaggle/input --out /kaggle/working/results --log-name india-paper --jobs india:corrected --curves --shap-rows 2000\n"}
+,{"stream_name":"stderr","time":55.429973765,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":55.430010173,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":82.115567913,"data":"[india/corrected/seed0] train 20000 test 5000 features 27 test default share 0.061\n"}
+,{"stream_name":"stderr","time":82.23252544,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":82.232579094,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":82.241521995,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":82.241558022,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":82.251829417,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":82.25187492,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":82.305675276,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":82.305715826,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":82.360877155,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":82.3609561,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":82.373507158,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":82.373545634,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":87.116926087,"data":"  LR    cv AUC 0.8054  test acc 0.7242 prec 0.1537 rec 0.7752 F1 0.2566 AUC 0.8104  (0.5s)\n"}
+,{"stream_name":"stdout","time":101.616073194,"data":"  DT    cv AUC 0.7610  test acc 0.7246 prec 0.1375 rec 0.6612 F1 0.2277 AUC 0.7676  (0.4s)\n"}
+,{"stream_name":"stdout","time":718.726700221,"data":"  RF    cv AUC 0.7775  test acc 0.7782 prec 0.1525 rec 0.5733 F1 0.2409 AUC 0.7820  (13.5s)\n"}
+,{"stream_name":"stdout","time":1245.601619934,"data":"  GB    cv AUC 0.7840  test acc 0.7884 prec 0.1626 rec 0.5896 F1 0.2549 AUC 0.7877  (27.8s)\n"}
+,{"stream_name":"stdout","time":1640.49304134,"data":"  SVM   cv AUC 0.7703  test acc 0.7206 prec 0.1405 rec 0.6938 F1 0.2337 AUC 0.7742  (68.9s)\n"}
+,{"stream_name":"stdout","time":1680.363006994,"data":"  XGB   cv AUC 0.7805  test acc 0.8014 prec 0.1644 rec 0.5472 F1 0.2528 AUC 0.7838  (0.5s)\n"}
+,{"stream_name":"stderr","time":1681.959035624,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1681.959079336,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1681.969818751,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1681.969874367,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1681.975088537,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1681.975122826,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1682.004576523,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1682.004630058,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1683.674629303,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1683.674691362,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1683.693077469,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1683.693110158,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1683.703126124,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1683.703181008,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1683.738709184,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1683.738746974,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1685.421472585,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1685.421824014,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1685.522522357,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1685.522568797,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1692.657551699,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1692.657593987,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1692.779649042,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1692.779691702,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1694.358775333,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1694.358856835,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1694.44688215,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1694.446920076,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1696.286756425,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1696.286800488,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1697.892451323,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1697.892550428,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1698.07309236,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1698.07313274,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1699.332154407,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1699.332197362,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1701.169658504,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1701.169701,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1701.944230837,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1701.944290276,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1702.582594063,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1702.582631404,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1703.783063714,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1703.78313053,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1705.574042789,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1705.574108929,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1705.848139571,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1705.84817925,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1706.658617269,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1706.658659107,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1706.990393067,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1706.990433318,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.719016896,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.719077037,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.837149154,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.837207702,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1708.740713822,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1708.740755192,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1709.116159749,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1709.116200429,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1710.56033515,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1710.560397472,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1710.728644371,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1710.728683272,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1711.670514082,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1711.670591467,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1712.030989127,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1712.031030414,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1713.576592287,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1713.576630646,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1716.883627668,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1716.883670209,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1717.90729405,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1717.907361995,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1718.123526361,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1718.123613302,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1719.690570804,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1719.690645422,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1721.447536592,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1721.447623954,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1721.813658419,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1721.813719885,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1723.201085849,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1723.201128852,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1723.481018094,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1723.481072246,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1724.617578678,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1724.617620222,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1725.194297522,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1725.194380595,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1728.111113813,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1728.111176417,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1728.595796767,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1728.595838975,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1729.430880733,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1729.430920115,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1730.039799177,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1730.039855118,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1730.440870733,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1730.440937028,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1731.361432901,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1731.361508776,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1731.966932892,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1731.966988714,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1732.218149136,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1732.218229671,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1733.109137558,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1733.109176861,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1733.127330028,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1733.12740864,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1734.454631111,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1734.454682627,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1734.778796211,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1734.77883645,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1735.481834531,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1735.481911512,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1735.605337878,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1735.605442215,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1736.567081864,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1736.567123947,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1737.537750497,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1737.537785865,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1738.6415726,"data":"  LGBM  cv AUC 0.7794  test acc 0.8692 prec 0.1896 rec 0.3453 F1 0.2448 AUC 0.7847  (0.7s)\n"}
+,{"stream_name":"stdout","time":1738.703863647,"data":"  STACK test acc 0.7136 F1 0.2503 AUC 0.8111\n"}
+,{"stream_name":"stdout","time":1738.729059736,"data":"  ORACLE (generator probability) test AUC 0.8857 F1 0.4435\n"}
+,{"stream_name":"stderr","time":1749.7068355,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1749.706918062,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1749.742486148,"data":"  learning curve 0.05 (1000 rows) done\n"}
+,{"stream_name":"stderr","time":1765.711098518,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1765.711163256,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1765.741079651,"data":"  learning curve 0.10 (2000 rows) done\n"}
+,{"stream_name":"stderr","time":1788.406114531,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1788.406163491,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1788.43525996,"data":"  learning curve 0.20 (4000 rows) done\n"}
+,{"stream_name":"stderr","time":1825.363413022,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1825.36346065,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1825.392642776,"data":"  learning curve 0.35 (7000 rows) done\n"}
+,{"stream_name":"stderr","time":1884.313557413,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1884.313778914,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1884.345485658,"data":"  learning curve 0.50 (10000 rows) done\n"}
+,{"stream_name":"stderr","time":1984.469798149,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1984.469912323,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1984.500098981,"data":"  learning curve 0.75 (15000 rows) done\n"}
+,{"stream_name":"stderr","time":2130.177780769,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2130.177887689,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2130.210491345,"data":"  learning curve 1.00 (20000 rows) done\n"}
+,{"stream_name":"stdout","time":2131.484751858,"data":"done india_corrected_seed0 in 2073s (total 2074s)\n"}
+,{"stream_name":"stdout","time":2158.568730518,"data":"[india/corrected/seed1] train 20000 test 5000 features 28 test default share 0.061\n"}
+,{"stream_name":"stderr","time":2158.667628982,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":2158.667665218,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":2158.667671323,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":2158.667676707,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":2158.667681688,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":2158.667686619,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":2158.679523965,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":2158.679561399,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":2163.771084982,"data":"  LR    cv AUC 0.8045  test acc 0.7224 prec 0.1483 rec 0.7427 F1 0.2473 AUC 0.8030  (0.7s)\n"}
+,{"stream_name":"stdout","time":2178.951545098,"data":"  DT    cv AUC 0.7529  test acc 0.7568 prec 0.1452 rec 0.6059 F1 0.2343 AUC 0.7562  (0.3s)\n"}
+,{"stream_name":"stdout","time":2989.672482031,"data":"  RF    cv AUC 0.7711  test acc 0.7804 prec 0.1611 rec 0.6124 F1 0.2551 AUC 0.7794  (13.3s)\n"}
+,{"stream_name":"stdout","time":3596.732683685,"data":"  GB    cv AUC 0.7790  test acc 0.7970 prec 0.1710 rec 0.5993 F1 0.2661 AUC 0.7876  (34.7s)\n"}
+,{"stream_name":"stdout","time":3981.353105604,"data":"  SVM   cv AUC 0.7694  test acc 0.7202 prec 0.1365 rec 0.6678 F1 0.2266 AUC 0.7693  (64.2s)\n"}
+,{"stream_name":"stdout","time":4038.129701965,"data":"  XGB   cv AUC 0.7753  test acc 0.9034 prec 0.2396 rec 0.2638 F1 0.2512 AUC 0.7903  (1.6s)\n"}
+,{"stream_name":"stderr","time":4040.80846002,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4040.808506336,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4040.824950943,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4040.825008779,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4040.877260955,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4040.877297091,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4040.909530607,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4040.909586773,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4043.773201684,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4043.773286509,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4047.679692296,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4047.679734165,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4047.841166022,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4047.841210513,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4047.858388411,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4047.858435959,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4050.450524009,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4050.450566418,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4054.85086403,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4054.850912283,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4058.693791017,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4058.693861384,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4058.952551437,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4058.952610737,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4061.617236887,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4061.61727791,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4063.641733614,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4063.641774119,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4065.595713044,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4065.595760794,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4066.289117943,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4066.289162315,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4067.857595525,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4067.857651805,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4069.477325003,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4069.477387427,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4070.094136491,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4070.094177762,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4070.388042849,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4070.38808428,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4070.550545677,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4070.550610825,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4072.764282514,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4072.764336272,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4072.897492716,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4072.897579355,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4073.047724582,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4073.047764007,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4073.168370304,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4073.168406855,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4075.513332555,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4075.513382226,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4075.688694838,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4075.688739491,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4075.877278682,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4075.87732077,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4075.888524893,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4075.888560459,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4078.176428731,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4078.176505688,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4082.334091116,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4082.334132631,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4082.537292958,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4082.537360997,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4082.661186037,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4082.661243751,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4084.641507908,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4084.641577555,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4087.905376528,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4087.905436053,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4088.093567836,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4088.093639905,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4088.812225041,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4088.8122641,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4090.040004415,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4090.040046068,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4093.078803816,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4093.0788878,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4093.161193279,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4093.161234454,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4094.309438183,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4094.309500336,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4095.50888548,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4095.508923556,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4098.511435295,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4098.511523602,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4098.542682751,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4098.542722941,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4098.963096044,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4098.963133624,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4099.645910278,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4099.645952859,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4102.203672404,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4102.203728812,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4102.22708861,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4102.227128347,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4102.368594591,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4102.368658236,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4103.281062464,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4103.281130064,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4105.375309568,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4105.375374127,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4105.450618135,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4105.450663931,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4105.586632971,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4105.586672803,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4106.466692168,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4106.466732713,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4107.858891449,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4107.858951522,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4108.028416549,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4108.028455269,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4108.510105674,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4108.510172081,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4108.930691802,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4108.93073575,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4109.796580555,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4109.796632606,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4109.809180689,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4109.809235591,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4111.662172876,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4111.662220734,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4118.561609696,"data":"  LGBM  cv AUC 0.7773  test acc 0.9324 prec 0.2687 rec 0.0586 F1 0.0963 AUC 0.7841  (1.6s)\n"}
+,{"stream_name":"stdout","time":4118.618235417,"data":"  STACK test acc 0.7150 F1 0.2440 AUC 0.8022\n"}
+,{"stream_name":"stdout","time":4118.643244696,"data":"  ORACLE (generator probability) test AUC 0.8842 F1 0.4238\n"}
+,{"stream_name":"stderr","time":4131.403603491,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4131.403779147,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4131.444864655,"data":"  learning curve 0.05 (1000 rows) done\n"}
+,{"stream_name":"stderr","time":4146.079998397,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4146.080068957,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4146.122556558,"data":"  learning curve 0.10 (2000 rows) done\n"}
+,{"stream_name":"stderr","time":4173.447969957,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4173.448017798,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4173.492526756,"data":"  learning curve 0.20 (4000 rows) done\n"}
+,{"stream_name":"stderr","time":4215.472514601,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4215.472562705,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4215.51643806,"data":"  learning curve 0.35 (7000 rows) done\n"}
+,{"stream_name":"stderr","time":4283.110064102,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4283.110112401,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4283.152818945,"data":"  learning curve 0.50 (10000 rows) done\n"}
+,{"stream_name":"stderr","time":4388.378816917,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4388.378864929,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4388.422945988,"data":"  learning curve 0.75 (15000 rows) done\n"}
+,{"stream_name":"stderr","time":4537.052566898,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4537.05262987,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4537.096967871,"data":"  learning curve 1.00 (20000 rows) done\n"}
+,{"stream_name":"stdout","time":4537.368471782,"data":"done india_corrected_seed1 in 2406s (total 4480s)\n"}
+,{"stream_name":"stdout","time":4566.498448508,"data":"[india/corrected/seed2] train 20000 test 5000 features 28 test default share 0.061\n"}
+,{"stream_name":"stderr","time":4566.59713311,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":4566.597170753,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":4566.597245415,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":4566.597253601,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":4566.602452599,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":4566.602484118,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":4566.60402311,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":4566.604045466,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":4571.524287933,"data":"  LR    cv AUC 0.8043  test acc 0.7318 prec 0.1521 rec 0.7362 F1 0.2521 AUC 0.8078  (1.1s)\n"}
+,{"stream_name":"stdout","time":4585.644783185,"data":"  DT    cv AUC 0.7579  test acc 0.6984 prec 0.1385 rec 0.7492 F1 0.2337 AUC 0.7646  (0.3s)\n"}
+,{"stream_name":"stdout","time":5157.18513502,"data":"  RF    cv AUC 0.7751  test acc 0.7910 prec 0.1577 rec 0.5537 F1 0.2455 AUC 0.7725  (13.4s)\n"}
+,{"stream_name":"stdout","time":5566.503272364,"data":"  GB    cv AUC 0.7859  test acc 0.7726 prec 0.1598 rec 0.6352 F1 0.2554 AUC 0.7802  (14.1s)\n"}
+,{"stream_name":"stdout","time":5952.942798986,"data":"  SVM   cv AUC 0.7636  test acc 0.7288 prec 0.1425 rec 0.6808 F1 0.2356 AUC 0.7771  (65.7s)\n"}
+,{"stream_name":"stdout","time":6014.750456481,"data":"  XGB   cv AUC 0.7790  test acc 0.8180 prec 0.1712 rec 0.5114 F1 0.2565 AUC 0.7683  (0.6s)\n"}
+,{"stream_name":"stderr","time":6017.799840415,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6017.799911314,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6017.85518246,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6017.855223302,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6017.863176024,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6017.863215167,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6017.902957558,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6017.902992255,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6021.042664338,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6021.042707669,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6021.441427489,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6021.441490304,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6021.504307117,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6021.504363489,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6021.528264193,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6021.528303104,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6023.446062263,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6023.446104871,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6023.527981991,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6023.528018691,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6024.511335429,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6024.511413301,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6024.899160026,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6024.899246789,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6025.343634488,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6025.343671151,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6025.390056358,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6025.390122387,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6026.402213724,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6026.402266647,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6030.345416244,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6030.345455794,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6030.435892508,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6030.435951387,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6030.479650381,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6030.479707748,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6031.551442039,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6031.551483714,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6036.023082645,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6036.023123427,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6036.144519923,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6036.144561674,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6036.329317903,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6036.329392805,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6037.267005615,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6037.267083185,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6041.856266443,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6041.856314535,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6041.974730034,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6041.974786128,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6042.659627035,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6042.659707553,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6043.285245338,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6043.285287863,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6047.973930112,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6047.973978557,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6048.090101682,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6048.090144559,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6048.944570518,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6048.944625641,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6055.252224827,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6055.252272843,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6060.063816681,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6060.063859015,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6060.214897653,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6060.214936998,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6061.164371804,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6061.164543257,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6064.80788422,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6064.807921552,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6064.854003024,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6064.854043791,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6065.58860909,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6065.58864762,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6067.721828821,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6067.721871794,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6067.78449271,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6067.784556167,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6068.645504393,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6068.645545034,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6068.746327641,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6068.74640527,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6069.695036058,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6069.695075687,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6070.367083931,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6070.367124975,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6070.696958497,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6070.696996636,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6070.812128592,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6070.812165389,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6075.537212815,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6075.537298038,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6076.025884241,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6076.025927607,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6076.348399713,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6076.34843736,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6076.513415608,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6076.513478786,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6081.673628349,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6081.673671544,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6082.272461536,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6082.272501982,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6082.41283329,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6082.412881497,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6082.480792083,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6082.480833896,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6087.892190258,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6087.89223549,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6088.385089623,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6088.385148409,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6091.587224156,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6091.587264943,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6091.975324533,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6091.975385525,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6096.304426908,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6096.304471069,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6097.174124514,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6097.174212513,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6099.060173424,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6099.060212988,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6100.425529082,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6100.425562785,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6101.42001918,"data":"  LGBM  cv AUC 0.7797  test acc 0.9200 prec 0.2754 rec 0.1857 F1 0.2218 AUC 0.7799  (0.7s)\n"}
+,{"stream_name":"stdout","time":6101.480921026,"data":"  STACK test acc 0.7280 F1 0.2527 AUC 0.8058\n"}
+,{"stream_name":"stdout","time":6101.506701793,"data":"  ORACLE (generator probability) test AUC 0.8813 F1 0.4477\n"}
+,{"stream_name":"stderr","time":6110.035412224,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6110.035454655,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6110.069536063,"data":"  learning curve 0.05 (1000 rows) done\n"}
+,{"stream_name":"stderr","time":6122.092431499,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6122.092476577,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6122.126500584,"data":"  learning curve 0.10 (2000 rows) done\n"}
+,{"stream_name":"stderr","time":6144.878232961,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6144.878279223,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6144.910481434,"data":"  learning curve 0.20 (4000 rows) done\n"}
+,{"stream_name":"stderr","time":6184.093824971,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6184.093896766,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6184.124074066,"data":"  learning curve 0.35 (7000 rows) done\n"}
+,{"stream_name":"stderr","time":6233.668652869,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6233.668696468,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6233.701450318,"data":"  learning curve 0.50 (10000 rows) done\n"}
+,{"stream_name":"stderr","time":6315.466690994,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6315.466771152,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6315.49660454,"data":"  learning curve 0.75 (15000 rows) done\n"}
+,{"stream_name":"stderr","time":6449.722253255,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6449.722312848,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6449.756503397,"data":"  learning curve 1.00 (20000 rows) done\n"}
+,{"stream_name":"stdout","time":6450.02315704,"data":"done india_corrected_seed2 in 1912s (total 6393s)\n"}
+,{"stream_name":"stdout","time":6480.790766703,"data":"[india/corrected/seed3] train 20000 test 5000 features 27 test default share 0.061\n"}
+,{"stream_name":"stderr","time":6480.890443775,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":6480.890482201,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":6480.891038496,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":6480.891063129,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":6480.895456281,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":6480.895490202,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":6480.89680301,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":6480.896825912,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":6486.015257944,"data":"  LR    cv AUC 0.8028  test acc 0.7240 prec 0.1496 rec 0.7459 F1 0.2492 AUC 0.8097  (0.8s)\n"}
+,{"stream_name":"stdout","time":6500.150518671,"data":"  DT    cv AUC 0.7571  test acc 0.6888 prec 0.1337 rec 0.7427 F1 0.2266 AUC 0.7568  (0.3s)\n"}
+,{"stream_name":"stdout","time":7037.723491257,"data":"  RF    cv AUC 0.7758  test acc 0.7750 prec 0.1557 rec 0.6026 F1 0.2475 AUC 0.7839  (13.2s)\n"}
+,{"stream_name":"stdout","time":7594.441459619,"data":"  GB    cv AUC 0.7801  test acc 0.7844 prec 0.1651 rec 0.6189 F1 0.2606 AUC 0.7893  (13.3s)\n"}
+,{"stream_name":"stdout","time":7972.075003691,"data":"  SVM   cv AUC 0.7709  test acc 0.7124 prec 0.1382 rec 0.7036 F1 0.2310 AUC 0.7731  (63.2s)\n"}
+,{"stream_name":"stdout","time":8023.318004784,"data":"  XGB   cv AUC 0.7770  test acc 0.8116 prec 0.1737 rec 0.5505 F1 0.2641 AUC 0.7885  (0.8s)\n"}
+,{"stream_name":"stderr","time":8027.934638357,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8027.93473074,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8027.950156058,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8027.950192689,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8028.037373762,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8028.037430953,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8028.10401324,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8028.104050612,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8031.216136109,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8031.216216922,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8031.309273072,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8031.309308898,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8031.377903751,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8031.377966085,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8033.212166913,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8033.212211346,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8034.272404714,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8034.272448036,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8034.446842891,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8034.446886785,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8034.981900069,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8034.981938825,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8036.988888321,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8036.988929969,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8037.861868677,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8037.861949418,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8038.073857294,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8038.073921616,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8038.652413536,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8038.652478951,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8039.591690544,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8039.591763494,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8040.479951084,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8040.48001572,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8040.635081715,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8040.635119806,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8041.307254081,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8041.307294414,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8042.28330174,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8042.283606022,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8048.079449927,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8048.079516785,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8048.387015741,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8048.387053414,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8048.888260384,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8048.888300816,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8049.939647111,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8049.939686855,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8056.392844616,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8056.392895404,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8058.939494521,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8058.939536388,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8059.832096827,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8059.832326329,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8060.783938796,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8060.783979301,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8063.557201081,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8063.557246006,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8064.570049685,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8064.570094682,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8066.726634066,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8066.726675159,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8067.23289253,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8067.232930501,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8067.831831477,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8067.83189475,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8070.00503833,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8070.005078338,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8070.116628635,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8070.116688657,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8073.535297838,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8073.535361043,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8073.71974147,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8073.719785795,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8075.835600771,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8075.835672099,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8076.406165238,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8076.406211964,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8079.609213525,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8079.609441657,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8084.185019619,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8084.185087602,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8086.454680863,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8086.454740604,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8086.911552927,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8086.911591896,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8090.170599412,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8090.170666048,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8094.034678552,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8094.034770401,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8094.535957132,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8094.535998278,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8095.242149927,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8095.242223623,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8097.600953199,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8097.600995674,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8098.904657389,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8098.904705846,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8101.063397776,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8101.063456361,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8101.203840777,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8101.203899398,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8101.860999747,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8101.861055507,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8102.096559334,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8102.096599308,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8103.897002877,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8103.897041333,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8104.017565184,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8104.017634538,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8104.276964675,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8104.276999622,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8104.607612727,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8104.607649931,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8105.384712942,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8105.384753012,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8105.712258671,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8105.712294816,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8105.932511296,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8105.93255058,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8107.209112602,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8107.209154472,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8110.282856732,"data":"  LGBM  cv AUC 0.7792  test acc 0.8818 prec 0.2078 rec 0.3290 F1 0.2547 AUC 0.7808  (1.0s)\n"}
+,{"stream_name":"stdout","time":8110.336089647,"data":"  STACK test acc 0.7092 F1 0.2451 AUC 0.8088\n"}
+,{"stream_name":"stdout","time":8110.360650058,"data":"  ORACLE (generator probability) test AUC 0.8873 F1 0.4561\n"}
+,{"stream_name":"stderr","time":8119.799017977,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8119.799061302,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8119.832714462,"data":"  learning curve 0.05 (1000 rows) done\n"}
+,{"stream_name":"stderr","time":8129.507428883,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8129.507474568,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8129.5411001,"data":"  learning curve 0.10 (2000 rows) done\n"}
+,{"stream_name":"stderr","time":8149.370259862,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8149.370305226,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8149.404734111,"data":"  learning curve 0.20 (4000 rows) done\n"}
+,{"stream_name":"stderr","time":8184.203730364,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8184.20377665,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8184.238370734,"data":"  learning curve 0.35 (7000 rows) done\n"}
+,{"stream_name":"stderr","time":8235.673114832,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8235.673162243,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8235.707677801,"data":"  learning curve 0.50 (10000 rows) done\n"}
+,{"stream_name":"stderr","time":8317.870458096,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8317.87050829,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8317.907465147,"data":"  learning curve 0.75 (15000 rows) done\n"}
+,{"stream_name":"stderr","time":8449.291214648,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8449.291274539,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8449.326629407,"data":"  learning curve 1.00 (20000 rows) done\n"}
+,{"stream_name":"stdout","time":8449.594196884,"data":"done india_corrected_seed3 in 1999s (total 8392s)\n"}
+,{"stream_name":"stdout","time":8480.624912361,"data":"[india/corrected/seed4] train 20000 test 5000 features 28 test default share 0.061\n"}
+,{"stream_name":"stderr","time":8480.723288599,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":8480.723361341,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":8480.727597708,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":8480.727629924,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":8480.731267128,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":8480.731295872,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":8480.758755595,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":8480.758813143,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":8486.01763593,"data":"  LR    cv AUC 0.8051  test acc 0.7250 prec 0.1473 rec 0.7264 F1 0.2449 AUC 0.8031  (1.1s)\n"}
+,{"stream_name":"stdout","time":8500.518180139,"data":"  DT    cv AUC 0.7553  test acc 0.7192 prec 0.1422 rec 0.7101 F1 0.2370 AUC 0.7535  (0.3s)\n"}
+,{"stream_name":"stdout","time":9107.551967673,"data":"  RF    cv AUC 0.7791  test acc 0.7854 prec 0.1537 rec 0.5537 F1 0.2406 AUC 0.7771  (13.1s)\n"}
+,{"stream_name":"stdout","time":9842.466579725,"data":"  GB    cv AUC 0.7779  test acc 0.8302 prec 0.1703 rec 0.4560 F1 0.2480 AUC 0.7845  (34.3s)\n"}
+,{"stream_name":"stdout","time":10226.717748522,"data":"  SVM   cv AUC 0.7718  test acc 0.7228 prec 0.1347 rec 0.6482 F1 0.2231 AUC 0.7642  (61.1s)\n"}
+,{"stream_name":"stdout","time":10283.534480652,"data":"  XGB   cv AUC 0.7820  test acc 0.7914 prec 0.1648 rec 0.5896 F1 0.2577 AUC 0.7866  (0.5s)\n"}
+,{"stream_name":"stderr","time":10293.940567656,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10293.940622571,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10294.032831062,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10294.03288415,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10294.061482831,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10294.06151885,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10294.118450678,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10294.118487268,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10302.148403392,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10302.148452344,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10302.473885272,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10302.473944858,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10302.629702755,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10302.629751876,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10305.040660757,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10305.040702406,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10306.238434423,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10306.238473206,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10308.985027147,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10308.985088553,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10309.6895658,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10309.689633703,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10309.867944444,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10309.867975055,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10310.27414317,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10310.274208795,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10312.140938939,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10312.140978147,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10312.270329324,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10312.270400342,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10312.60064708,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10312.600685124,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10313.019381361,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10313.019418749,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10314.072367463,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10314.07241422,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10314.218503906,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10314.218543921,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10314.498418615,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10314.498461787,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10315.424932334,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10315.424969923,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10316.551329676,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10316.551387453,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10316.705890063,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10316.705964882,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10316.89181762,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10316.891856153,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10317.837798402,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10317.837837697,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10318.332823456,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10318.332879186,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10318.568239026,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10318.568278051,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10318.761186557,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10318.761258564,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10319.651036433,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10319.65130058,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10320.206653057,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10320.206700789,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10323.626813055,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10323.62685109,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10323.979526013,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10323.979586576,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10324.868761977,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10324.868823095,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10325.303112978,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10325.303161147,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10328.809404347,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10328.809449837,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10330.412123532,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10330.412161495,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10331.657877033,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10331.657937158,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10332.128717891,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10332.128753106,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10335.375203113,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10335.375249389,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10337.233363004,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10337.233403748,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10341.154602048,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10341.154646177,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10341.728430908,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10341.728471559,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10344.472578912,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10344.472647153,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10345.128667993,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10345.12875051,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10346.723501948,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10346.723569706,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10346.734318312,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10346.734380049,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10347.868530817,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10347.868568277,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10348.876989532,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10348.877055538,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10349.526581706,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10349.526621813,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10350.857854636,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10350.857893727,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10354.374999163,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10354.375048779,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10355.568736348,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10355.568775091,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10356.238964159,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10356.239008692,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10358.007968896,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10358.008009768,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10361.178655366,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10361.178724778,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10361.202839241,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10361.202876145,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10362.048688544,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10362.048761971,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10363.348973324,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10363.349055345,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10365.697641989,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10365.69768247,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10365.707656047,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10365.70770644,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10366.830462337,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10366.833390334,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10367.741339989,"data":"  LGBM  cv AUC 0.7833  test acc 0.8696 prec 0.1958 rec 0.3616 F1 0.2540 AUC 0.7877  (0.7s)\n"}
+,{"stream_name":"stdout","time":10367.791746543,"data":"  STACK test acc 0.7106 F1 0.2412 AUC 0.8030\n"}
+,{"stream_name":"stdout","time":10367.816798832,"data":"  ORACLE (generator probability) test AUC 0.8836 F1 0.4499\n"}
+,{"stream_name":"stderr","time":10379.939516653,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10379.939555862,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10379.970701423,"data":"  learning curve 0.05 (1000 rows) done\n"}
+,{"stream_name":"stderr","time":10395.532510116,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10395.532551236,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10395.563026198,"data":"  learning curve 0.10 (2000 rows) done\n"}
+,{"stream_name":"stderr","time":10419.087183931,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10419.087238759,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10419.120428577,"data":"  learning curve 0.20 (4000 rows) done\n"}
+,{"stream_name":"stderr","time":10458.014037006,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10458.014102903,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10458.0445172,"data":"  learning curve 0.35 (7000 rows) done\n"}
+,{"stream_name":"stderr","time":10516.684121446,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10516.684177232,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10516.718455487,"data":"  learning curve 0.50 (10000 rows) done\n"}
+,{"stream_name":"stderr","time":10611.588560736,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10611.588610306,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10611.619580524,"data":"  learning curve 0.75 (15000 rows) done\n"}
+,{"stream_name":"stderr","time":10763.723028143,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10763.723081791,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10763.753585696,"data":"  learning curve 1.00 (20000 rows) done\n"}
+,{"stream_name":"stdout","time":10764.021725031,"data":"done india_corrected_seed4 in 2314s (total 10707s)\n"}
+,{"stream_name":"stdout","time":10764.02176,"data":"all runs finished\n"}
+,{"stream_name":"stdout","time":10764.433840702,"data":"== runs done in 10709s\n"}
+,{"stream_name":"stdout","time":10764.601676233,"data":"ALL DONE 10763s\n"}
+,{"stream_name":"stderr","time":10767.639068749,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10767.639110546,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10768.042548252,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10768.042581609,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10769.430123795,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10770.875488098,"data":"[NbConvertApp] Writing 343943 bytes to __results__.html\n"}
+]

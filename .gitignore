@@ -1,0 +1,13 @@
+# The datasets are not redistributed: download them into data/ (see README, Data).
+data/
+# Local environments and caches
+.venv/
+__pycache__/
+.ruff_cache/
+*.pyc
+.DS_Store
+# Model checkpoints and scratch output from local runs
+*.joblib
+*.pkl
+*.ubj
+rebuilt/

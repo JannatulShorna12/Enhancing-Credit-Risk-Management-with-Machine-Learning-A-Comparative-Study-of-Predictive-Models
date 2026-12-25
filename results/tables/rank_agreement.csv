@@ -1,0 +1,11 @@
+dataset,variant,spearman_auc,best_model_ours,best_model_paper
+india,corrected,0.321429,LR,LGBM
+india,corrected_n10000,0.250000,LR,LGBM
+india,paper_literal,0.892857,LGBM,LGBM
+india,improved,0.250000,LR,LGBM
+loan2025,corrected,-0.428571,LR,LGBM
+loan2025,improved,0.857143,XGB,LGBM
+laotse,corrected,0.857143,XGB,LGBM
+laotse,improved,0.857143,XGB,LGBM
+lendingclub,corrected,-0.214286,LR,LGBM
+lendingclub,improved,0.250000,RF,LGBM

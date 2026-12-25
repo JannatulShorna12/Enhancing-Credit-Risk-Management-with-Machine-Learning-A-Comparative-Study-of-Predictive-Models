@@ -1,0 +1,1271 @@
+{
+ "config": {
+  "dataset": "india",
+  "protocol": "improved",
+  "seed": 0,
+  "n_rows": null,
+  "quick": false,
+  "folds": 5,
+  "models": [
+   "LR",
+   "DT",
+   "RF",
+   "GB",
+   "SVM",
+   "XGB",
+   "LGBM"
+  ],
+  "smote": "none"
+ },
+ "data": {
+  "key": "india",
+  "kaggle": "mansiaggarwal88/india-personal-loan-default-risk-cibil-2026",
+  "file": "india_personal_loan_default_risk_2026.csv",
+  "sha256": "f98ebfeef6e60551561ea14e6df637ecea2925217cd0ccf8d9d8cd164e3ac0b7",
+  "rows_raw": 25000,
+  "duplicates_removed": 0,
+  "rows": 25000,
+  "default_share": 0.0614,
+  "licence": "CC0-1.0"
+ },
+ "split": {
+  "n_train": 20000,
+  "n_test": 5000,
+  "train_default_share": 0.0614,
+  "test_default_share": 0.0614,
+  "synthetic_test_rows": 0,
+  "test_rows_duplicating_train": 0,
+  "test_rows_sha256": "e97b91ec72126fc43ff4f679219cac840c7957889c0478540248d557823757d8"
+ },
+ "preprocessing": {
+  "numeric": [
+   "Age",
+   "Income",
+   "Credit_History_Length",
+   "Credit_Utilization",
+   "Debt_to_Income_Ratio",
+   "Loan_Amount",
+   "existing_loans_count",
+   "num_credit_inquiries_last_6m",
+   "late_payments_last_12m",
+   "loan_tenure_months",
+   "cibil_score",
+   "interest_rate_offered_pct"
+  ],
+  "categorical": [
+   "Gender",
+   "Repayment_Status",
+   "Loan_Purpose",
+   "marital_status",
+   "city_tier",
+   "employment_type",
+   "collateral_provided"
+  ],
+  "missing_share": {
+   "Age": 0.0,
+   "Income": 0.0,
+   "Credit_History_Length": 0.0152,
+   "Credit_Utilization": 0.0,
+   "Debt_to_Income_Ratio": 0.0204,
+   "Loan_Amount": 0.0,
+   "existing_loans_count": 0.0,
+   "num_credit_inquiries_last_6m": 0.01,
+   "late_payments_last_12m": 0.0,
+   "loan_tenure_months": 0.0,
+   "cibil_score": 0.0,
+   "interest_rate_offered_pct": 0.0,
+   "Gender": 0.0,
+   "Repayment_Status": 0.0,
+   "Loan_Purpose": 0.0,
+   "marital_status": 0.0,
+   "city_tier": 0.0,
+   "employment_type": 0.0,
+   "collateral_provided": 0.0
+  },
+  "iqr_outlier_share": {
+   "Age": 0.0032,
+   "Income": 0.0456,
+   "Credit_History_Length": 0.0488,
+   "Credit_Utilization": 0.0043,
+   "Debt_to_Income_Ratio": 0.005,
+   "Loan_Amount": 0.0446,
+   "existing_loans_count": 0.0008,
+   "num_credit_inquiries_last_6m": 0.0021,
+   "late_payments_last_12m": 0.006,
+   "loan_tenure_months": 0.0,
+   "cibil_score": 0.0077,
+   "interest_rate_offered_pct": 0.0013
+  },
+  "cap_low": {
+   "Age": 21.0,
+   "Income": 144000.0,
+   "Credit_History_Length": 0.5,
+   "Credit_Utilization": 0.0,
+   "Debt_to_Income_Ratio": 0.0,
+   "Loan_Amount": 32000.0,
+   "existing_loans_count": 0.0,
+   "num_credit_inquiries_last_6m": 0.0,
+   "late_payments_last_12m": 0.0,
+   "loan_tenure_months": 12.0,
+   "cibil_score": 462.0,
+   "interest_rate_offered_pct": 12.8
+  },
+  "cap_high": {
+   "Age": 56.0,
+   "Income": 2290824.0,
+   "Credit_History_Length": 18.2,
+   "Credit_Utilization": 0.89001,
+   "Debt_to_Income_Ratio": 0.435571,
+   "Loan_Amount": 530000.0,
+   "existing_loans_count": 4.0,
+   "num_credit_inquiries_last_6m": 5.0,
+   "late_payments_last_12m": 5.0,
+   "loan_tenure_months": 84.0,
+   "cibil_score": 754.0,
+   "interest_rate_offered_pct": 25.89
+  },
+  "filter_pvalues": {},
+  "rfe_ranking": {},
+  "selected": [
+   "Age",
+   "Income",
+   "Credit_History_Length",
+   "Credit_Utilization",
+   "Debt_to_Income_Ratio",
+   "Loan_Amount",
+   "existing_loans_count",
+   "num_credit_inquiries_last_6m",
+   "late_payments_last_12m",
+   "loan_tenure_months",
+   "cibil_score",
+   "interest_rate_offered_pct",
+   "Gender=Female",
+   "Gender=Male",
+   "Gender=Other",
+   "Repayment_Status",
+   "Loan_Purpose=Business Expansion",
+   "Loan_Purpose=Debt Consolidation",
+   "Loan_Purpose=Education",
+   "Loan_Purpose=Home Renovation",
+   "Loan_Purpose=Medical Emergency",
+   "Loan_Purpose=Personal Expense",
+   "Loan_Purpose=Vehicle Purchase",
+   "Loan_Purpose=Wedding",
+   "marital_status=Divorced",
+   "marital_status=Married",
+   "marital_status=Single",
+   "marital_status=Widowed",
+   "city_tier=Tier 1",
+   "city_tier=Tier 2",
+   "city_tier=Tier 3",
+   "employment_type=Business Owner",
+   "employment_type=Salaried - Government",
+   "employment_type=Salaried - PSU",
+   "employment_type=Salaried - Private",
+   "employment_type=Self-Employed Professional",
+   "collateral_provided"
+  ],
+  "engineered": [
+   "DTI_x_Utilization",
+   "log_Income",
+   "log_Income_sq",
+   "log_Utilization_to_Income",
+   "Credit_History_Length_sq",
+   "Credit_History_Band",
+   "log_Loan_Amount",
+   "Loan_Size=small",
+   "Loan_Size=medium",
+   "Loan_Size=large",
+   "Age_Group=young",
+   "Age_Group=middle-aged",
+   "Age_Group=senior"
+  ],
+  "n_features": 50
+ },
+ "models": {
+  "LR": {
+   "best_params": {
+    "C": 10.0
+   },
+   "cv_auc_mean": 0.8610846884547503,
+   "cv_auc_sd": 0.015010819724965194,
+   "candidates": [
+    {
+     "params": {
+      "C": 0.01
+     },
+     "cv_auc_mean": 0.8494657171087232,
+     "cv_auc_sd": 0.01780734832503383,
+     "fit_sec": 0.07883262634277344
+    },
+    {
+     "params": {
+      "C": 0.1
+     },
+     "cv_auc_mean": 0.8586458339230572,
+     "cv_auc_sd": 0.016423246642376557,
+     "fit_sec": 0.1354297637939453
+    },
+    {
+     "params": {
+      "C": 1.0
+     },
+     "cv_auc_mean": 0.8608951565201762,
+     "cv_auc_sd": 0.015394949846469557,
+     "fit_sec": 0.12607207298278808
+    },
+    {
+     "params": {
+      "C": 10.0
+     },
+     "cv_auc_mean": 0.8610846884547503,
+     "cv_auc_sd": 0.015010819724965194,
+     "fit_sec": 0.12596821784973145
+    }
+   ],
+   "fit_sec": 0.5710864067077637,
+   "test": {
+    "accuracy": 0.9156,
+    "precision": 0.34986945169712796,
+    "recall": 0.4364820846905538,
+    "f1": 0.3884057971014493,
+    "auc": 0.8624141159714621,
+    "pr_auc": 0.34966572893582026,
+    "balanced_accuracy": 0.6917121695560163,
+    "brier": 0.04738225896699879,
+    "threshold": 0.20409754382754855,
+    "tn": 4444,
+    "fp": 249,
+    "fn": 173,
+    "tp": 134
+   }
+  },
+  "DT": {
+   "best_params": {
+    "max_depth": 5,
+    "min_samples_leaf": 50
+   },
+   "cv_auc_mean": 0.8188045790359221,
+   "cv_auc_sd": 0.014377733169034816,
+   "candidates": [
+    {
+     "params": {
+      "max_depth": 3,
+      "min_samples_leaf": 1
+     },
+     "cv_auc_mean": 0.812022974978246,
+     "cv_auc_sd": 0.014375220406500811,
+     "fit_sec": 0.1610079288482666
+    },
+    {
+     "params": {
+      "max_depth": 3,
+      "min_samples_leaf": 20
+     },
+     "cv_auc_mean": 0.812022974978246,
+     "cv_auc_sd": 0.014375220406500811,
+     "fit_sec": 0.15565228462219238
+    },
+    {
+     "params": {
+      "max_depth": 3,
+      "min_samples_leaf": 50
+     },
+     "cv_auc_mean": 0.8120277577169073,
+     "cv_auc_sd": 0.01436737211590908,
+     "fit_sec": 0.14533143043518065
+    },
+    {
+     "params": {
+      "max_depth": 5,
+      "min_samples_leaf": 1
+     },
+     "cv_auc_mean": 0.8144560253253161,
+     "cv_auc_sd": 0.018977884404742778,
+     "fit_sec": 0.23284482955932617
+    },
+    {
+     "params": {
+      "max_depth": 5,
+      "min_samples_leaf": 20
+     },
+     "cv_auc_mean": 0.8152889147474504,
+     "cv_auc_sd": 0.01661143043794239,
+     "fit_sec": 0.23669905662536622
+    },
+    {
+     "params": {
+      "max_depth": 5,
+      "min_samples_leaf": 50
+     },
+     "cv_auc_mean": 0.8188045790359221,
+     "cv_auc_sd": 0.014377733169034816,
+     "fit_sec": 0.2367159366607666
+    },
+    {
+     "params": {
+      "max_depth": 8,
+      "min_samples_leaf": 1
+     },
+     "cv_auc_mean": 0.770975597858367,
+     "cv_auc_sd": 0.00908439937049423,
+     "fit_sec": 0.3647914886474609
+    },
+    {
+     "params": {
+      "max_depth": 8,
+      "min_samples_leaf": 20
+     },
+     "cv_auc_mean": 0.78663523167012,
+     "cv_auc_sd": 0.016825314395337982,
+     "fit_sec": 0.3520564079284668
+    },
+    {
+     "params": {
+      "max_depth": 8,
+      "min_samples_leaf": 50
+     },
+     "cv_auc_mean": 0.8097101426752374,
+     "cv_auc_sd": 0.011752453741953882,
+     "fit_sec": 0.3345984935760498
+    },
+    {
+     "params": {
+      "max_depth": 12,
+      "min_samples_leaf": 1
+     },
+     "cv_auc_mean": 0.6337524631588828,
+     "cv_auc_sd": 0.012847993550888576,
+     "fit_sec": 0.5145485401153564
+    },
+    {
+     "params": {
+      "max_depth": 12,
+      "min_samples_leaf": 20
+     },
+     "cv_auc_mean": 0.7415891364218588,
+     "cv_auc_sd": 0.02463208211116777,
+     "fit_sec": 0.4658971786499023
+    },
+    {
+     "params": {
+      "max_depth": 12,
+      "min_samples_leaf": 50
+     },
+     "cv_auc_mean": 0.793045230991093,
+     "cv_auc_sd": 0.020828432288080838,
+     "fit_sec": 0.4237500190734863
+    },
+    {
+     "params": {
+      "max_depth": null,
+      "min_samples_leaf": 1
+     },
+     "cv_auc_mean": 0.5966456570867236,
+     "cv_auc_sd": 0.009667356177124676,
+     "fit_sec": 0.6230298042297363
+    },
+    {
+     "params": {
+      "max_depth": null,
+      "min_samples_leaf": 20
+     },
+     "cv_auc_mean": 0.740989410959675,
+     "cv_auc_sd": 0.02040800179794406,
+     "fit_sec": 0.4931072235107422
+    },
+    {
+     "params": {
+      "max_depth": null,
+      "min_samples_leaf": 50
+     },
+     "cv_auc_mean": 0.7884407427790145,
+     "cv_auc_sd": 0.017965015970761364,
+     "fit_sec": 0.39809231758117675
+    }
+   ],
+   "fit_sec": 0.18081974983215332,
+   "test": {
+    "accuracy": 0.9056,
+    "precision": 0.3146067415730337,
+    "recall": 0.4560260586319218,
+    "f1": 0.3723404255319149,
+    "auc": 0.833491005732427,
+    "pr_auc": 0.26984390385861845,
+    "balanced_accuracy": 0.6955178236905614,
+    "brier": 0.05016666261393694,
+    "threshold": 0.18,
+    "tn": 4388,
+    "fp": 305,
+    "fn": 167,
+    "tp": 140
+   }
+  },
+  "RF": {
+   "best_params": {
+    "n_estimators": 200,
+    "min_samples_leaf": 5,
+    "max_features": "sqrt",
+    "max_depth": 10
+   },
+   "cv_auc_mean": 0.8485045289908172,
+   "cv_auc_sd": 0.013850578324386529,
+   "candidates": [
+    {
+     "params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 1,
+      "max_features": 0.5,
+      "max_depth": 20
+     },
+     "cv_auc_mean": 0.8322858706350365,
+     "cv_auc_sd": 0.01656699441872053,
+     "fit_sec": 80.38216071128845
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 3,
+      "max_features": 0.5,
+      "max_depth": 10
+     },
+     "cv_auc_mean": 0.8458514588678356,
+     "cv_auc_sd": 0.013835986108973103,
+     "fit_sec": 29.76555895805359
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt",
+      "max_depth": 10
+     },
+     "cv_auc_mean": 0.8485045289908172,
+     "cv_auc_sd": 0.013850578324386529,
+     "fit_sec": 9.414087438583374
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 1,
+      "max_features": 0.5,
+      "max_depth": 20
+     },
+     "cv_auc_mean": 0.8311328899750295,
+     "cv_auc_sd": 0.017754787722868412,
+     "fit_sec": 39.82837600708008
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 5,
+      "max_features": 0.5,
+      "max_depth": 10
+     },
+     "cv_auc_mean": 0.8458978745297099,
+     "cv_auc_sd": 0.01474173508155201,
+     "fit_sec": 29.33945174217224
+    },
+    {
+     "params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "max_depth": 10
+     },
+     "cv_auc_mean": 0.8482992142310943,
+     "cv_auc_sd": 0.014643862545409067,
+     "fit_sec": 19.144690990447998
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 5,
+      "max_features": 0.5,
+      "max_depth": null
+     },
+     "cv_auc_mean": 0.8393208991585256,
+     "cv_auc_sd": 0.01599341277426852,
+     "fit_sec": 36.53156480789185
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "max_depth": null
+     },
+     "cv_auc_mean": 0.8393998502071242,
+     "cv_auc_sd": 0.015220105543542813,
+     "fit_sec": 11.463024663925172
+    }
+   ],
+   "fit_sec": 2.9839606285095215,
+   "test": {
+    "accuracy": 0.912,
+    "precision": 0.3397590361445783,
+    "recall": 0.4592833876221498,
+    "f1": 0.3905817174515235,
+    "auc": 0.8613979792483226,
+    "pr_auc": 0.33886696673173267,
+    "balanced_accuracy": 0.7004492795771095,
+    "brier": 0.04798786085023107,
+    "threshold": 0.1726407855450216,
+    "tn": 4419,
+    "fp": 274,
+    "fn": 166,
+    "tp": 141
+   }
+  },
+  "GB": {
+   "best_params": {
+    "subsample": 0.8,
+    "n_estimators": 200,
+    "max_depth": 2,
+    "learning_rate": 0.1
+   },
+   "cv_auc_mean": 0.8558288272576622,
+   "cv_auc_sd": 0.015487304886096344,
+   "candidates": [
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 100,
+      "max_depth": 4,
+      "learning_rate": 0.1
+     },
+     "cv_auc_mean": 0.851344331745115,
+     "cv_auc_sd": 0.015535437303493604,
+     "fit_sec": 18.78343186378479
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.1
+     },
+     "cv_auc_mean": 0.8558288272576622,
+     "cv_auc_sd": 0.015487304886096344,
+     "fit_sec": 15.731999111175536
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 300,
+      "max_depth": 4,
+      "learning_rate": 0.05
+     },
+     "cv_auc_mean": 0.8507621433733089,
+     "cv_auc_sd": 0.015556594884074383,
+     "fit_sec": 44.99924902915954
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 100,
+      "max_depth": 4,
+      "learning_rate": 0.1
+     },
+     "cv_auc_mean": 0.8497289196923798,
+     "cv_auc_sd": 0.015480631548042132,
+     "fit_sec": 15.155805730819703
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.1
+     },
+     "cv_auc_mean": 0.8552987424499019,
+     "cv_auc_sd": 0.015473282230929787,
+     "fit_sec": 23.53716425895691
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.05
+     },
+     "cv_auc_mean": 0.8518619244692506,
+     "cv_auc_sd": 0.016634777245194934,
+     "fit_sec": 36.619650745391844
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05
+     },
+     "cv_auc_mean": 0.8549898188967798,
+     "cv_auc_sd": 0.015775023003452918,
+     "fit_sec": 34.160846376419066
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.05
+     },
+     "cv_auc_mean": 0.8547191610018501,
+     "cv_auc_sd": 0.01576558616454516,
+     "fit_sec": 14.880254077911378
+    }
+   ],
+   "fit_sec": 11.821921825408936,
+   "test": {
+    "accuracy": 0.9252,
+    "precision": 0.3848797250859107,
+    "recall": 0.36482084690553745,
+    "f1": 0.37458193979933113,
+    "auc": 0.865411858121216,
+    "pr_auc": 0.34933121018185764,
+    "balanced_accuracy": 0.6633394667086818,
+    "brier": 0.04768162884350486,
+    "threshold": 0.22303225619483022,
+    "tn": 4514,
+    "fp": 179,
+    "fn": 195,
+    "tp": 112
+   }
+  },
+  "SVM": {
+   "best_params": {
+    "C": 8.0,
+    "gamma": "scale"
+   },
+   "cv_auc_mean": 0.7822696520328634,
+   "cv_auc_sd": 0.02152935492830124,
+   "candidates": [
+    {
+     "params": {
+      "C": 0.5,
+      "gamma": "scale"
+     },
+     "cv_auc_mean": 0.7796890581226776,
+     "cv_auc_sd": 0.01872545070370283,
+     "fit_sec": 9.664592504501343
+    },
+    {
+     "params": {
+      "C": 2.0,
+      "gamma": "scale"
+     },
+     "cv_auc_mean": 0.779733770907759,
+     "cv_auc_sd": 0.018729409227775835,
+     "fit_sec": 9.823715448379517
+    },
+    {
+     "params": {
+      "C": 8.0,
+      "gamma": "scale"
+     },
+     "cv_auc_mean": 0.7822696520328634,
+     "cv_auc_sd": 0.02152935492830124,
+     "fit_sec": 10.006658458709717
+    }
+   ],
+   "fit_sec": 9.966854095458984,
+   "test": {
+    "accuracy": 0.8984,
+    "precision": 0.2646370023419204,
+    "recall": 0.36807817589576547,
+    "f1": 0.3079019073569482,
+    "auc": 0.7452842302382577,
+    "pr_auc": 0.24048881477967088,
+    "balanced_accuracy": 0.6505850074023894,
+    "brier": 0.0754665753064133,
+    "threshold": 0.333094950557152,
+    "tn": 4379,
+    "fp": 314,
+    "fn": 194,
+    "tp": 113
+   }
+  },
+  "XGB": {
+   "best_params": {
+    "subsample": 1.0,
+    "n_estimators": 200,
+    "min_child_weight": 1,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.8
+   },
+   "cv_auc_mean": 0.8566206394545537,
+   "cv_auc_sd": 0.015899619318689006,
+   "candidates": [
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 200,
+      "min_child_weight": 5,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8483911874309248,
+     "cv_auc_sd": 0.017546825513366657,
+     "fit_sec": 1.0870775699615478
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 200,
+      "min_child_weight": 1,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8566206394545537,
+     "cv_auc_sd": 0.015899619318689006,
+     "fit_sec": 0.9108477592468261
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 800,
+      "min_child_weight": 1,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8249428032117363,
+     "cv_auc_sd": 0.01885594130185187,
+     "fit_sec": 3.7395707607269286
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 200,
+      "min_child_weight": 1,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8465028883745098,
+     "cv_auc_sd": 0.01678823258607949,
+     "fit_sec": 1.8684149265289307
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 400,
+      "min_child_weight": 5,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8534724945525631,
+     "cv_auc_sd": 0.018062047280757457,
+     "fit_sec": 1.7409359455108642
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 400,
+      "min_child_weight": 1,
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8445121149499556,
+     "cv_auc_sd": 0.020295054282344984,
+     "fit_sec": 1.5360689163208008
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "min_child_weight": 1,
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8338628522502312,
+     "cv_auc_sd": 0.017739018105995794,
+     "fit_sec": 1.8315648078918456
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "min_child_weight": 5,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8528595691160937,
+     "cv_auc_sd": 0.016160921730086077,
+     "fit_sec": 1.8139045238494873
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 800,
+      "min_child_weight": 1,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8524427938249458,
+     "cv_auc_sd": 0.018535291090059143,
+     "fit_sec": 2.9940868854522704
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 800,
+      "min_child_weight": 5,
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8332989456869772,
+     "cv_auc_sd": 0.02115019081619881,
+     "fit_sec": 2.888004684448242
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "n_estimators": 200,
+      "min_child_weight": 5,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8552445390134542,
+     "cv_auc_sd": 0.01773805813526829,
+     "fit_sec": 1.0678943157196046
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "n_estimators": 400,
+      "min_child_weight": 1,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8523792307525893,
+     "cv_auc_sd": 0.018228041298956894,
+     "fit_sec": 1.6378795146942138
+    }
+   ],
+   "fit_sec": 0.3652186393737793,
+   "test": {
+    "accuracy": 0.916,
+    "precision": 0.3477088948787062,
+    "recall": 0.4201954397394137,
+    "f1": 0.38053097345132747,
+    "auc": 0.8656936556004472,
+    "pr_auc": 0.3548793841799858,
+    "balanced_accuracy": 0.6843146386849636,
+    "brier": 0.04720604035440399,
+    "threshold": 0.1961033195257187,
+    "tn": 4451,
+    "fp": 242,
+    "fn": 178,
+    "tp": 129
+   },
+   "shap_mean_abs": {
+    "Age": 0.013283,
+    "Income": 0.093447,
+    "Credit_History_Length": 0.082487,
+    "Credit_Utilization": 0.04509,
+    "Debt_to_Income_Ratio": 0.279063,
+    "Loan_Amount": 0.153883,
+    "existing_loans_count": 0.003049,
+    "num_credit_inquiries_last_6m": 0.12277,
+    "late_payments_last_12m": 0.298747,
+    "loan_tenure_months": 0.028086,
+    "cibil_score": 0.889882,
+    "interest_rate_offered_pct": 0.096096,
+    "Gender=Female": 0.000457,
+    "Gender=Male": 0.004907,
+    "Gender=Other": 0.001316,
+    "Repayment_Status": 0.019766,
+    "Loan_Purpose=Business Expansion": 0.00059,
+    "Loan_Purpose=Debt Consolidation": 0.000119,
+    "Loan_Purpose=Education": 0.002975,
+    "Loan_Purpose=Home Renovation": 0.001585,
+    "Loan_Purpose=Medical Emergency": 0.000737,
+    "Loan_Purpose=Personal Expense": 0.005323,
+    "Loan_Purpose=Vehicle Purchase": 0.000862,
+    "Loan_Purpose=Wedding": 0.003085,
+    "marital_status=Divorced": 0.003463,
+    "marital_status=Married": 0.000223,
+    "marital_status=Single": 0.0,
+    "marital_status=Widowed": 0.0,
+    "city_tier=Tier 1": 0.002478,
+    "city_tier=Tier 2": 0.016843,
+    "city_tier=Tier 3": 0.0,
+    "employment_type=Business Owner": 0.062845,
+    "employment_type=Salaried - Government": 0.0,
+    "employment_type=Salaried - PSU": 0.002841,
+    "employment_type=Salaried - Private": 0.002517,
+    "employment_type=Self-Employed Professional": 0.0,
+    "collateral_provided": 0.200529,
+    "DTI_x_Utilization": 0.159278,
+    "log_Income": 0.01847,
+    "log_Income_sq": 0.005169,
+    "log_Utilization_to_Income": 0.045663,
+    "Credit_History_Length_sq": 0.003619,
+    "Credit_History_Band": 0.0,
+    "log_Loan_Amount": 0.021387,
+    "Loan_Size=small": 0.000998,
+    "Loan_Size=medium": 0.00129,
+    "Loan_Size=large": 0.0,
+    "Age_Group=young": 0.0,
+    "Age_Group=middle-aged": 0.002872,
+    "Age_Group=senior": 0.0
+   }
+  },
+  "LGBM": {
+   "best_params": {
+    "subsample_freq": 1,
+    "subsample": 1.0,
+    "num_leaves": 15,
+    "n_estimators": 200,
+    "min_child_samples": 50,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.8
+   },
+   "cv_auc_mean": 0.8520411691013445,
+   "cv_auc_sd": 0.01630113875080401,
+   "candidates": [
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 200,
+      "min_child_samples": 50,
+      "learning_rate": 0.1,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8441781131046115,
+     "cv_auc_sd": 0.017474000487479227,
+     "fit_sec": 1.089972972869873
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 200,
+      "min_child_samples": 20,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8510594142308088,
+     "cv_auc_sd": 0.017022274489703015,
+     "fit_sec": 1.0374260902404786
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 1.0,
+      "num_leaves": 63,
+      "n_estimators": 800,
+      "min_child_samples": 20,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8153267910806278,
+     "cv_auc_sd": 0.01678625384752992,
+     "fit_sec": 7.475473022460937
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 400,
+      "min_child_samples": 50,
+      "learning_rate": 0.05,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8477245849899451,
+     "cv_auc_sd": 0.016524546320767806,
+     "fit_sec": 2.1099130153656005
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 0.8,
+      "num_leaves": 31,
+      "n_estimators": 400,
+      "min_child_samples": 20,
+      "learning_rate": 0.05,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8454084508074675,
+     "cv_auc_sd": 0.017343998864366446,
+     "fit_sec": 3.1160996913909913
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 1.0,
+      "num_leaves": 31,
+      "n_estimators": 200,
+      "min_child_samples": 20,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8390246829216469,
+     "cv_auc_sd": 0.01857099981549411,
+     "fit_sec": 1.3093872547149659
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 0.8,
+      "num_leaves": 15,
+      "n_estimators": 400,
+      "min_child_samples": 50,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8351124174471855,
+     "cv_auc_sd": 0.01963741439966029,
+     "fit_sec": 2.022136163711548
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 0.8,
+      "num_leaves": 15,
+      "n_estimators": 800,
+      "min_child_samples": 50,
+      "learning_rate": 0.03,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.8483669545362478,
+     "cv_auc_sd": 0.017506833441357814,
+     "fit_sec": 4.534987068176269
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 1.0,
+      "num_leaves": 63,
+      "n_estimators": 200,
+      "min_child_samples": 20,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8490964210179834,
+     "cv_auc_sd": 0.016187671009530967,
+     "fit_sec": 2.0672101974487305
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 1.0,
+      "num_leaves": 63,
+      "n_estimators": 400,
+      "min_child_samples": 20,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8229414337855527,
+     "cv_auc_sd": 0.015266068129143474,
+     "fit_sec": 3.7062687397003176
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 200,
+      "min_child_samples": 50,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.8
+     },
+     "cv_auc_mean": 0.8520411691013445,
+     "cv_auc_sd": 0.01630113875080401,
+     "fit_sec": 1.0906731128692626
+    },
+    {
+     "params": {
+      "subsample_freq": 1,
+      "subsample": 0.8,
+      "num_leaves": 31,
+      "n_estimators": 200,
+      "min_child_samples": 20,
+      "learning_rate": 0.05,
+      "colsample_bytree": 1.0
+     },
+     "cv_auc_mean": 0.849707012718157,
+     "cv_auc_sd": 0.017028775414928362,
+     "fit_sec": 1.4430808544158935
+    }
+   ],
+   "fit_sec": 0.4563558101654053,
+   "test": {
+    "accuracy": 0.9222,
+    "precision": 0.37267080745341613,
+    "recall": 0.39087947882736157,
+    "f1": 0.3815580286168522,
+    "auc": 0.858354427656132,
+    "pr_auc": 0.3396099125664557,
+    "balanced_accuracy": 0.6739183245404654,
+    "brier": 0.04784648503393742,
+    "threshold": 0.2184995435281555,
+    "tn": 4491,
+    "fp": 202,
+    "fn": 187,
+    "tp": 120
+   },
+   "shap_mean_abs": {
+    "Age": 0.03686,
+    "Income": 0.081727,
+    "Credit_History_Length": 0.064448,
+    "Credit_Utilization": 0.064531,
+    "Debt_to_Income_Ratio": 0.24601,
+    "Loan_Amount": 0.12813,
+    "existing_loans_count": 0.016255,
+    "num_credit_inquiries_last_6m": 0.115723,
+    "late_payments_last_12m": 0.249012,
+    "loan_tenure_months": 0.037133,
+    "cibil_score": 0.745874,
+    "interest_rate_offered_pct": 0.154557,
+    "Gender=Female": 0.005932,
+    "Gender=Male": 0.011432,
+    "Gender=Other": 0.004783,
+    "Repayment_Status": 0.052504,
+    "Loan_Purpose=Business Expansion": 0.007185,
+    "Loan_Purpose=Debt Consolidation": 0.005796,
+    "Loan_Purpose=Education": 0.004025,
+    "Loan_Purpose=Home Renovation": 0.00518,
+    "Loan_Purpose=Medical Emergency": 0.004173,
+    "Loan_Purpose=Personal Expense": 0.007552,
+    "Loan_Purpose=Vehicle Purchase": 0.0,
+    "Loan_Purpose=Wedding": 0.00975,
+    "marital_status=Divorced": 0.007683,
+    "marital_status=Married": 0.004137,
+    "marital_status=Single": 0.005723,
+    "marital_status=Widowed": 0.000385,
+    "city_tier=Tier 1": 0.004567,
+    "city_tier=Tier 2": 0.017041,
+    "city_tier=Tier 3": 0.003683,
+    "employment_type=Business Owner": 0.064594,
+    "employment_type=Salaried - Government": 0.001325,
+    "employment_type=Salaried - PSU": 0.007405,
+    "employment_type=Salaried - Private": 0.007882,
+    "employment_type=Self-Employed Professional": 0.001011,
+    "collateral_provided": 0.217212,
+    "DTI_x_Utilization": 0.196923,
+    "log_Income": 0.025066,
+    "log_Income_sq": 0.004809,
+    "log_Utilization_to_Income": 0.049435,
+    "Credit_History_Length_sq": 0.016592,
+    "Credit_History_Band": 0.0,
+    "log_Loan_Amount": 0.03043,
+    "Loan_Size=small": 0.000899,
+    "Loan_Size=medium": 0.00382,
+    "Loan_Size=large": 0.001081,
+    "Age_Group=young": 0.002291,
+    "Age_Group=middle-aged": 0.007966,
+    "Age_Group=senior": 0.0
+   }
+  },
+  "STACK": {
+   "weights": {
+    "LR": 4.044935922132336,
+    "DT": 0.09731221817871454,
+    "RF": 2.9555678248446666,
+    "GB": -0.9044851482730771,
+    "SVM": 1.376732182193702,
+    "XGB": 1.8826729008631007,
+    "LGBM": 0.19952327849614176
+   },
+   "intercept": -3.9669589028893997,
+   "test": {
+    "accuracy": 0.9146,
+    "precision": 0.344559585492228,
+    "recall": 0.43322475570032576,
+    "f1": 0.3838383838383838,
+    "auc": 0.8588951178933765,
+    "pr_auc": 0.34947029948459807,
+    "balanced_accuracy": 0.6896573384297495,
+    "brier": 0.04872798017197984,
+    "threshold": 0.12704093731027113,
+    "tn": 4440,
+    "fp": 253,
+    "fn": 174,
+    "tp": 133
+   }
+  }
+ },
+ "baseline_majority": {
+  "accuracy": 0.9386,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "auc": 0.5,
+  "pr_auc": 0.0614,
+  "balanced_accuracy": 0.5,
+  "brier": 0.0614,
+  "threshold": 0.5,
+  "tn": 4693,
+  "fp": 0,
+  "fn": 307,
+  "tp": 0
+ },
+ "oracle": {
+  "threshold_half": {
+   "accuracy": 0.9432,
+   "precision": 0.6263736263736264,
+   "recall": 0.18566775244299674,
+   "f1": 0.2864321608040201,
+   "auc": 0.8857196698110917,
+   "pr_auc": 0.40964682429330396,
+   "balanced_accuracy": 0.5892114598566998,
+   "brier": 0.044922478642,
+   "threshold": 0.5,
+   "tn": 4659,
+   "fp": 34,
+   "fn": 250,
+   "tp": 57
+  },
+  "threshold_from_train": {
+   "accuracy": 0.9252,
+   "precision": 0.40821917808219177,
+   "recall": 0.48534201954397393,
+   "f1": 0.44345238095238093,
+   "auc": 0.8857196698110917,
+   "pr_auc": 0.40964682429330396,
+   "balanced_accuracy": 0.7196580116897369,
+   "brier": 0.044922478642,
+   "threshold": 0.22010000000000002,
+   "tn": 4477,
+   "fp": 216,
+   "fn": 158,
+   "tp": 149
+  }
+ },
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "imblearn": "0.14.2",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "joblib": "1.6.0",
+  "matplotlib": "3.10.0",
+  "pythonhashseed": "0",
+  "code": "160a2fe551e4"
+ },
+ "runtime_sec": 740.319842338562,
+ "tag": "india_improved_seed0"
+}

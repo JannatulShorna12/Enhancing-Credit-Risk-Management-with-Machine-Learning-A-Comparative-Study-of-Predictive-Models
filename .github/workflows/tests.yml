@@ -1,0 +1,68 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Unit tests (fabricated data, no download needed)
+        run: python test_credit.py
+
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Rebuild every table from the stored runs and compare
+        run: |
+          mkdir -p rebuilt
+          cp -r results rebuilt/results
+          rm rebuilt/results/tables/*.csv
+          cp results/tables/eda_*.csv rebuilt/results/tables/
+          python report.py --results rebuilt/results --bootstrap "$(python -c 'import json; print(json.load(open("results/run_info.json"))["bootstrap"])')"
+          python - <<'PY'
+          import pathlib, pandas as pd, numpy as np
+          bad = []
+          for stored in sorted(pathlib.Path("results/tables").glob("*.csv")):
+              a, b = pd.read_csv(stored), pd.read_csv(pathlib.Path("rebuilt/results/tables") / stored.name)
+              num = a.select_dtypes("number").columns
+              same = a.shape == b.shape and a.drop(columns=num).equals(b.drop(columns=num)) and \
+                  np.allclose(a[num].to_numpy(float), b[num].to_numpy(float), atol=1e-9, equal_nan=True)
+              print(("ok  " if same else "DIFF"), stored.name)
+              bad += [] if same else [stored.name]
+          raise SystemExit(f"tables differ: {bad}" if bad else 0)
+          PY
+      - name: Rebuild every figure from the stored results
+        run: |
+          python figures.py --results results --out rebuilt/figures
+          echo "$(ls rebuilt/figures/*.png | wc -l) figures rebuilt, $(ls figures/*.png | wc -l) in the repository"
+          test "$(ls rebuilt/figures/*.png | wc -l)" -eq "$(ls figures/*.png | wc -l)"
+
+  notebook:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install pinned dependencies and Jupyter
+        run: python -m pip install -r requirements.txt nbconvert ipykernel
+      - name: Execute the notebook against the stored results
+        run: jupyter nbconvert --to notebook --execute notebooks/reproduce_paper.ipynb --output-dir /tmp/nb

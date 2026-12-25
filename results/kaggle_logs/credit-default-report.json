@@ -1,0 +1,382 @@
+[{"stream_name":"stdout","time":0.857259143,"data":"$ /usr/bin/python3 -m pip install -q uv\n"}
+,{"stream_name":"stdout","time":6.21372147,"data":"$ /usr/bin/python3 -m uv venv --python 3.13 /tmp/credit-venv\n"}
+,{"stream_name":"stderr","time":6.494401219,"data":"Using CPython 3.13.18 interpreter at: /usr/bin/python3\n"}
+,{"stream_name":"stderr","time":6.494495239,"data":"Creating virtual environment at: /tmp/credit-venv\n"}
+,{"stream_name":"stderr","time":6.497385934,"data":"Activate with: source /tmp/credit-venv/bin/activate\n"}
+,{"stream_name":"stdout","time":6.498667791,"data":"$ /usr/bin/python3 -m uv pip install --python /tmp/credit-venv/bin/python -r /tmp/credit-src/requirements.txt\n"}
+,{"stream_name":"stderr","time":6.622339092,"data":"warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.\n"}
+,{"stream_name":"stderr","time":6.720266767,"data":"Using Python 3.13.18 environment at: /tmp/credit-venv\n"}
+,{"stream_name":"stderr","time":6.971614128,"data":"Resolved 23 packages in 250ms\n"}
+,{"stream_name":"stderr","time":6.988593603,"data":"Downloading kiwisolver (1.4MiB)\n"}
+,{"stream_name":"stderr","time":6.989303652,"data":"Downloading pillow (6.8MiB)\n"}
+,{"stream_name":"stderr","time":6.990593167,"data":"Downloading numpy (15.3MiB)\n"}
+,{"stream_name":"stderr","time":6.991183896,"data":"Downloading scikit-learn (12.6MiB)\n"}
+,{"stream_name":"stderr","time":6.991649558,"data":"Downloading pandas (11.7MiB)\n"}
+,{"stream_name":"stderr","time":6.993049669,"data":"Downloading lightgbm (3.4MiB)\n"}
+,{"stream_name":"stderr","time":6.993705294,"data":"Downloading fonttools (6.4MiB)\n"}
+,{"stream_name":"stderr","time":6.994310812,"data":"Downloading matplotlib (8.2MiB)\n"}
+,{"stream_name":"stderr","time":6.995552202,"data":"Downloading scipy (34.0MiB)\n"}
+,{"stream_name":"stderr","time":6.996315742,"data":"Downloading nvidia-nccl-cu13 (197.0MiB)\n"}
+,{"stream_name":"stderr","time":7.007965429,"data":"Downloading xgboost (54.9MiB)\n"}
+,{"stream_name":"stderr","time":7.265099113,"data":" Downloaded kiwisolver\n"}
+,{"stream_name":"stderr","time":7.472774492,"data":" Downloaded lightgbm\n"}
+,{"stream_name":"stderr","time":7.765006388,"data":" Downloaded fonttools\n"}
+,{"stream_name":"stderr","time":7.76793447,"data":" Downloaded pillow\n"}
+,{"stream_name":"stderr","time":8.03714819,"data":" Downloaded matplotlib\n"}
+,{"stream_name":"stderr","time":8.169071867,"data":" Downloaded pandas\n"}
+,{"stream_name":"stderr","time":8.221542403,"data":" Downloaded scikit-learn\n"}
+,{"stream_name":"stderr","time":8.26884151,"data":" Downloaded numpy\n"}
+,{"stream_name":"stderr","time":8.861014388,"data":" Downloaded scipy\n"}
+,{"stream_name":"stderr","time":9.31106953,"data":" Downloaded xgboost\n"}
+,{"stream_name":"stderr","time":11.002136754,"data":" Downloaded nvidia-nccl-cu13\n"}
+,{"stream_name":"stderr","time":11.002724354,"data":"Prepared 23 packages in 4.03s\n"}
+,{"stream_name":"stderr","time":11.078411535,"data":"Installed 23 packages in 75ms\n"}
+,{"stream_name":"stderr","time":11.0784396,"data":" + cloudpickle==3.1.3\n"}
+,{"stream_name":"stderr","time":11.07845015,"data":" + contourpy==1.4.0\n"}
+,{"stream_name":"stderr","time":11.07849008,"data":" + cycler==0.12.1\n"}
+,{"stream_name":"stderr","time":11.078540142,"data":" + fonttools==4.69.1\n"}
+,{"stream_name":"stderr","time":11.07862171,"data":" + imbalanced-learn==0.14.2\n"}
+,{"stream_name":"stderr","time":11.078657254,"data":" + joblib==1.6.0\n"}
+,{"stream_name":"stderr","time":11.078699635,"data":" + kiwisolver==1.5.1\n"}
+,{"stream_name":"stderr","time":11.07874812,"data":" + lightgbm==4.6.0\n"}
+,{"stream_name":"stderr","time":11.078799669,"data":" + matplotlib==3.10.0\n"}
+,{"stream_name":"stderr","time":11.078877975,"data":" + numpy==2.1.3\n"}
+,{"stream_name":"stderr","time":11.078991508,"data":" + nvidia-nccl-cu13==2.32.7\n"}
+,{"stream_name":"stderr","time":11.07905449,"data":" + packaging==26.4\n"}
+,{"stream_name":"stderr","time":11.079131017,"data":" + pandas==2.3.3\n"}
+,{"stream_name":"stderr","time":11.079141179,"data":" + pillow==13.0.0\n"}
+,{"stream_name":"stderr","time":11.079153757,"data":" + pyparsing==3.3.4\n"}
+,{"stream_name":"stderr","time":11.079224516,"data":" + python-dateutil==4.0.0\n"}
+,{"stream_name":"stderr","time":11.079232054,"data":" + pytz==2026.6\n"}
+,{"stream_name":"stderr","time":11.079304834,"data":" + scikit-learn==1.6.1\n"}
+,{"stream_name":"stderr","time":11.079334494,"data":" + scipy==1.16.3\n"}
+,{"stream_name":"stderr","time":11.079384434,"data":" + sklearn-compat==0.1.7\n"}
+,{"stream_name":"stderr","time":11.079487531,"data":" + threadpoolctl==3.8.0\n"}
+,{"stream_name":"stderr","time":11.079494259,"data":" + tzdata==2026.6\n"}
+,{"stream_name":"stderr","time":11.079572849,"data":" + xgboost==3.4.1\n"}
+,{"stream_name":"stdout","time":11.086279569,"data":"$ /usr/bin/python3 -m uv pip check --python /tmp/credit-venv/bin/python\n"}
+,{"stream_name":"stderr","time":11.208604822,"data":"warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.\n"}
+,{"stream_name":"stderr","time":11.209194175,"data":"Using Python 3.13.18 environment at: /tmp/credit-venv\n"}
+,{"stream_name":"stderr","time":11.209814829,"data":"Checked 23 packages in 0.81ms\n"}
+,{"stream_name":"stderr","time":11.21201316,"data":"All installed packages are compatible\n"}
+,{"stream_name":"stdout","time":11.21351389,"data":"$ /tmp/credit-venv/bin/python -u test_credit.py\n"}
+,{"stream_name":"stderr","time":11.26974977,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":11.269784471,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":17.211008798,"data":"test_hash_mismatch_raises (__main__.Data.test_hash_mismatch_raises) ... ok\n"}
+,{"stream_name":"stderr","time":17.240515904,"data":"test_india_mapping (__main__.Data.test_india_mapping) ... ok\n"}
+,{"stream_name":"stderr","time":17.267423719,"data":"test_oracle_and_target_never_features (__main__.Data.test_oracle_and_target_never_features) ... ok\n"}
+,{"stream_name":"stderr","time":17.298448659,"data":"test_stratified_subsample (__main__.Data.test_stratified_subsample) ... ok\n"}
+,{"stream_name":"stderr","time":17.692173183,"data":"test_run_report_figures (__main__.EndToEnd.test_run_report_figures) ... /tmp/credit-venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n"}
+,{"stream_name":"stderr","time":17.692205823,"data":"  ParserElement.enablePackrat()\n"}
+,{"stream_name":"stderr","time":17.792947447,"data":"In /tmp/credit-venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'\n"}
+,{"stream_name":"stderr","time":17.792973485,"data":"In /tmp/credit-venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'\n"}
+,{"stream_name":"stderr","time":18.356334325,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":18.356383931,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":18.368120924,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":18.368156932,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":18.375345324,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":18.37537241,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":18.38890102,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":18.388952899,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":18.397837914,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":18.397881816,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":18.405994675,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":18.406024933,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":18.428938437,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":18.428971025,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":19.403394505,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":19.403433813,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":19.462060509,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":19.462099158,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":19.522192117,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":19.522239344,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":19.613378173,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":19.613417873,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":19.708261273,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":19.708316169,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":19.79971415,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":19.799750967,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":19.919703972,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":19.919762809,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":19.958933842,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":19.958972973,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":21.454892705,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":21.454935111,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":21.656300697,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":21.656340434,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":21.766469727,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":21.766502175,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.016185843,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":22.016223968,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":22.107880836,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.107916912,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.386387897,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":22.386418071,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":22.475437533,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.475476249,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.761000322,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":22.761057589,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":22.902353666,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.902392189,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.909746543,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.909779433,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.916839933,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.916877697,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.92379379,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.923820727,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.934201636,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.934229208,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.941534411,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.941562726,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":22.963428797,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":22.963465304,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":24.810525644,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.810563676,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":24.989880745,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":24.989921466,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":25.168648898,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":25.168689122,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":25.368697953,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":25.368775125,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":25.576262445,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":25.576301161,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":25.783832663,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":25.783885767,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":26.073978002,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":26.074017424,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":26.141954044,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":26.141986094,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":26.271821755,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":26.271874676,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":26.62452419,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":26.62456709,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":26.723941843,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":26.723978844,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":27.200053383,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":27.200089491,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":27.295602156,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":27.295636157,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":27.882354873,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":27.88239113,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":27.974320181,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":27.974374111,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.626519542,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":28.626559207,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":28.731538425,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.731571854,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.736935912,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.736969069,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.741083935,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.741096052,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.745956148,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.745970518,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.750987312,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.75101507,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.756134291,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.756160905,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":28.772724455,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":28.77274791,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":29.736230343,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":29.736269815,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":29.796120867,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":29.796156529,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":29.855479936000002,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":29.855538814,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":29.947784365,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":29.947821304,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":30.045044648,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":30.0450843,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":30.138789535,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":30.138829286,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":30.26526061,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":30.265298686,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":30.322935931,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":30.322969631,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":30.460603746,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":30.460637325,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":30.464991723,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":30.465023833,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":30.469577206,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":30.469602552,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":30.474064514,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":30.47409127,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":30.479086196,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":30.479113352,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":30.484159398,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":30.484206082,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":30.500150423,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":30.500181381,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":32.319723011,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":32.319768662,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":32.501614947,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":32.501654207,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":32.697090767,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":32.697130424,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":32.90183723,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":32.901928398,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":33.112176775,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":33.112214154,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":33.320528929,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":33.320566287,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":33.570035212,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":33.570069787,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":33.678242278,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":33.678275253,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.697909357,"data":"ok\n"}
+,{"stream_name":"stderr","time":43.815584685,"data":"test_corrected_preprocessing_never_sees_test_rows (__main__.Leakage.test_corrected_preprocessing_never_sees_test_rows) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":43.815625431,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.82493498,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":43.82502479,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.829808095,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":43.829841023,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.83700743,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":43.837072416,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.848570991,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":43.84860786,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.859647939,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":43.859710546,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.882185,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":43.882221573,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.973999258,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":43.974063744,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":43.998987625,"data":"ok\n"}
+,{"stream_name":"stderr","time":44.139425454,"data":"test_learning_curve_full_fraction_repeats_the_run (__main__.Leakage.test_learning_curve_full_fraction_repeats_the_run) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":44.139460252,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":44.146801969,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":44.146821849,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":44.154621706,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":44.154642941,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":44.164831507,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":44.164878379,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":44.176830147,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":44.176880914,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":44.184678286,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":44.184705472,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":44.20719096,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":44.207219343,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":44.29849906,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":44.298536318000004,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":45.661882244,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":45.661918022,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":45.788515902,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":45.788554881,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":45.916645602,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":45.916713111,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.043007076,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.043044307,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.072975967,"data":"ok\n"}
+,{"stream_name":"stderr","time":46.196351642,"data":"test_paper_literal_puts_synthetic_rows_in_test (__main__.Leakage.test_paper_literal_puts_synthetic_rows_in_test) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.196389706,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.202922362,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.202989608,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.205282236,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.205307806,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.209733647,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.20975974,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.214760229,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.214786311,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.219701422,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.219727477,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.236048515,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.236084219,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.252254693,"data":"ok\n"}
+,{"stream_name":"stderr","time":46.397102444,"data":"test_protocol_rules (__main__.Leakage.test_protocol_rules) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.397136695,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.406767159,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.406784645,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.413751528,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.413784034,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.420646956,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.42067406,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.432751136,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.432780542,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.443868424,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.443901666,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.467282068,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.467315315,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.560747986,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.56078644,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.724599316,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.72464046,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.728972489,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.72900302,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.733220286,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.73323384,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.737419587,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.737429785,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.742433202,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.742443791,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.74747966,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.747490257,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.763767159,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.763798763,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.827249929,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.827275674,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.834656598,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.834669622,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.839120104,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.839130431,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.843369485,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.843379289,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.868523833,"data":"ok\n"}
+,{"stream_name":"stderr","time":46.896613007,"data":"test_smote_only_sees_training_folds (__main__.Leakage.test_smote_only_sees_training_folds) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.896636457,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.902896421,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.902909125,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.90906404,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.909077994,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.915126783,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.915140129,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.921150655,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.92116465,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.927118365,"data":"/tmp/credit-venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stderr","time":46.927143525,"data":"  opt_res = optimize.minimize(\n"}
+,{"stream_name":"stderr","time":46.939842755,"data":"ok\n"}
+,{"stream_name":"stderr","time":46.947263761,"data":"test_laotse_mapping (__main__.Mappings.test_laotse_mapping) ... ok\n"}
+,{"stream_name":"stderr","time":46.955942713,"data":"test_lendingclub_mapping (__main__.Mappings.test_lendingclub_mapping) ... ok\n"}
+,{"stream_name":"stderr","time":46.966338994,"data":"test_loan2025_target_is_inverted (__main__.Mappings.test_loan2025_target_is_inverted) ... ok\n"}
+,{"stream_name":"stderr","time":46.968440127,"data":"test_best_f1_threshold_groups_tied_scores (__main__.Metrics.test_best_f1_threshold_groups_tied_scores) ... ok\n"}
+,{"stream_name":"stderr","time":46.969619881,"data":"test_bootstrap_counts (__main__.Metrics.test_bootstrap_counts) ... ok\n"}
+,{"stream_name":"stderr","time":46.983753985,"data":"test_counts_and_threshold_tie (__main__.Metrics.test_counts_and_threshold_tie) ... ok\n"}
+,{"stream_name":"stderr","time":46.99070599,"data":"test_weighted_auc_matches_sklearn_with_ties_and_weights (__main__.Metrics.test_weighted_auc_matches_sklearn_with_ties_and_weights) ... ok\n"}
+,{"stream_name":"stderr","time":46.995940169,"data":"test_weighted_threshold_metrics_with_unit_weights (__main__.Metrics.test_weighted_threshold_metrics_with_unit_weights) ... ok\n"}
+,{"stream_name":"stderr","time":47.017406735,"data":"test_reweighting (__main__.Paper.test_reweighting) ... ok\n"}
+,{"stream_name":"stderr","time":47.017662643,"data":"test_table1 (__main__.Paper.test_table1) ... ok\n"}
+,{"stream_name":"stderr","time":47.105065023,"data":"test_domain_features_always_kept (__main__.Preprocessing.test_domain_features_always_kept) ... ok\n"}
+,{"stream_name":"stderr","time":47.161736207,"data":"test_engineered_features_present (__main__.Preprocessing.test_engineered_features_present) ... ok\n"}
+,{"stream_name":"stderr","time":47.268699504,"data":"test_output_is_finite_scaled_and_capped (__main__.Preprocessing.test_output_is_finite_scaled_and_capped) ... ok\n"}
+,{"stream_name":"stderr","time":47.392653633,"data":"test_statistics_come_from_training_rows_only (__main__.Preprocessing.test_statistics_come_from_training_rows_only) ... ok\n"}
+,{"stream_name":"stderr","time":47.470091951,"data":"test_unseen_category_and_missing_values (__main__.Preprocessing.test_unseen_category_and_missing_values) ... ok\n"}
+,{"stream_name":"stderr","time":47.495415856,"data":"test_contributions_add_up_to_the_margin (__main__.Shap.test_contributions_add_up_to_the_margin) ... /tmp/credit-venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":47.495447667,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":47.551161981999996,"data":"ok\n"}
+,{"stream_name":"stderr","time":47.557959983,"data":"test_importance_counts_a_dropped_feature_as_zero (__main__.Shap.test_importance_counts_a_dropped_feature_as_zero) ... ok\n"}
+,{"stream_name":"stderr","time":47.557988365,"data":"\n"}
+,{"stream_name":"stderr","time":47.557991836,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":47.557994987,"data":"Ran 27 tests in 30.371s\n"}
+,{"stream_name":"stderr","time":47.557997704,"data":"\n"}
+,{"stream_name":"stderr","time":47.558000146,"data":"OK\n"}
+,{"stream_name":"stdout","time":47.986118164,"data":"== unit_tests done in 37s\n"}
+,{"stream_name":"stdout","time":47.986171513,"data":"$ /tmp/credit-venv/bin/python -u eda.py --data /kaggle/input --out /kaggle/working/results/tables\n"}
+,{"stream_name":"stderr","time":48.042974764,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":48.043005839,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":50.82465657,"data":"india: 25000 rows, default share 0.061, tables in /kaggle/working/results/tables\n"}
+,{"stream_name":"stdout","time":50.907447083,"data":"== eda done in 3s\n"}
+,{"stream_name":"stdout","time":50.907482828,"data":"$ /tmp/credit-venv/bin/python -u report.py --results /kaggle/working/results --bootstrap 1000 --inputs /kaggle/input\n"}
+,{"stream_name":"stderr","time":50.963932554,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":50.963967261,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":179.06963828599999,"data":"wrote 21 tables from 50 runs to /kaggle/working/results/tables\n"}
+,{"stream_name":"stdout","time":179.283818154,"data":"== report done in 128s\n"}
+,{"stream_name":"stdout","time":179.28391576,"data":"$ /tmp/credit-venv/bin/python -u figures.py --results /kaggle/working/results --out /kaggle/working/figures\n"}
+,{"stream_name":"stderr","time":179.343213402,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":179.343251389,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":195.643367182,"data":"wrote 24 figures to /kaggle/working/figures\n"}
+,{"stream_name":"stdout","time":196.109379343,"data":"== figures done in 17s\n"}
+,{"stream_name":"stdout","time":196.238973702,"data":"ALL DONE 195s\n"}
+,{"stream_name":"stderr","time":198.786114544,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":198.786155733,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":199.068348162,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":199.068378362,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":200.053205219,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":201.155583913,"data":"[NbConvertApp] Writing 343387 bytes to __results__.html\n"}
+]

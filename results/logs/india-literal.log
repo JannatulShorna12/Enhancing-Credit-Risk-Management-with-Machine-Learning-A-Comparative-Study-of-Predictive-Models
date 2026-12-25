@@ -1,0 +1,51 @@
+[india/paper_literal/seed0] train 37544 test 9386 features 28 test default share 0.500
+  LR    cv AUC 0.8298  test acc 0.7546 prec 0.7392 rec 0.7869 F1 0.7623 AUC 0.8262  (0.7s)
+  DT    cv AUC 0.9307  test acc 0.8599 prec 0.8738 rec 0.8413 F1 0.8572 AUC 0.9373  (0.9s)
+  RF    cv AUC 0.9797  test acc 0.9289 prec 0.9108 rec 0.9510 F1 0.9305 AUC 0.9820  (48.8s)
+  GB    cv AUC 0.9767  test acc 0.9147 prec 0.9201 rec 0.9082 F1 0.9141 AUC 0.9753  (82.9s)
+  SVM   cv AUC 0.9143  test acc 0.8378 prec 0.7924 rec 0.9156 F1 0.8495 AUC 0.9130  (73.9s)
+  XGB   cv AUC 0.9873  test acc 0.9587 prec 0.9801 rec 0.9363 F1 0.9577 AUC 0.9874  (0.9s)
+  LGBM  cv AUC 0.9913  test acc 0.9673 prec 0.9876 rec 0.9465 F1 0.9666 AUC 0.9918  (4.1s)
+  STACK test acc 0.9710 F1 0.9707 AUC 0.9932
+done india_paper_literal_seed0 in 1972s (total 1973s)
+[india/paper_literal/seed1] train 37544 test 9386 features 28 test default share 0.500
+  LR    cv AUC 0.8305  test acc 0.7512 prec 0.7395 rec 0.7756 F1 0.7572 AUC 0.8262  (0.8s)
+  DT    cv AUC 0.9316  test acc 0.8608 prec 0.8721 rec 0.8455 F1 0.8586 AUC 0.9417  (0.9s)
+  RF    cv AUC 0.9794  test acc 0.9297 prec 0.9172 rec 0.9446 F1 0.9307 AUC 0.9836  (23.6s)
+  GB    cv AUC 0.9849  test acc 0.9528 prec 0.9856 rec 0.9190 F1 0.9512 AUC 0.9833  (83.6s)
+  SVM   cv AUC 0.9134  test acc 0.8436 prec 0.7963 rec 0.9235 F1 0.8552 AUC 0.9174  (75.8s)
+  XGB   cv AUC 0.9874  test acc 0.9579 prec 0.9886 rec 0.9265 F1 0.9566 AUC 0.9865  (1.6s)
+  LGBM  cv AUC 0.9899  test acc 0.9645 prec 0.9905 rec 0.9380 F1 0.9636 AUC 0.9897  (4.7s)
+  STACK test acc 0.9684 F1 0.9678 AUC 0.9935
+done india_paper_literal_seed1 in 2171s (total 4145s)
+[india/paper_literal/seed2] train 37544 test 9386 features 28 test default share 0.500
+  LR    cv AUC 0.8276  test acc 0.7656 prec 0.7494 rec 0.7980 F1 0.7730 AUC 0.8366  (0.8s)
+  DT    cv AUC 0.9272  test acc 0.8529 prec 0.8594 rec 0.8438 F1 0.8515 AUC 0.9350  (0.9s)
+  RF    cv AUC 0.9813  test acc 0.9394 prec 0.9231 rec 0.9587 F1 0.9405 AUC 0.9875  (10.5s)
+  GB    cv AUC 0.9805  test acc 0.9433 prec 0.9660 rec 0.9190 F1 0.9419 AUC 0.9826  (64.2s)
+  SVM   cv AUC 0.9135  test acc 0.8509 prec 0.8051 rec 0.9261 F1 0.8614 AUC 0.9261  (78.9s)
+  XGB   cv AUC 0.9887  test acc 0.9641 prec 0.9894 rec 0.9382 F1 0.9631 AUC 0.9889  (3.0s)
+  LGBM  cv AUC 0.9910  test acc 0.9684 prec 0.9902 rec 0.9461 F1 0.9676 AUC 0.9919  (3.9s)
+  STACK test acc 0.9751 F1 0.9748 AUC 0.9956
+done india_paper_literal_seed2 in 1784s (total 5929s)
+[india/paper_literal/seed3] train 37544 test 9386 features 28 test default share 0.500
+  LR    cv AUC 0.8312  test acc 0.7613 prec 0.7453 rec 0.7942 F1 0.7689 AUC 0.8301  (1.1s)
+  DT    cv AUC 0.9300  test acc 0.8523 prec 0.8557 rec 0.8476 F1 0.8516 AUC 0.9336  (0.9s)
+  RF    cv AUC 0.9679  test acc 0.9088 prec 0.8842 rec 0.9408 F1 0.9116 AUC 0.9737  (19.5s)
+  GB    cv AUC 0.9778  test acc 0.9184 prec 0.9294 rec 0.9056 F1 0.9173 AUC 0.9770  (103.3s)
+  SVM   cv AUC 0.9138  test acc 0.8408 prec 0.7960 rec 0.9165 F1 0.8520 AUC 0.9186  (78.8s)
+  XGB   cv AUC 0.9871  test acc 0.9605 prec 0.9863 rec 0.9339 F1 0.9594 AUC 0.9881  (2.8s)
+  LGBM  cv AUC 0.9899  test acc 0.9662 prec 0.9882 rec 0.9437 F1 0.9654 AUC 0.9907  (4.7s)
+  STACK test acc 0.9691 F1 0.9687 AUC 0.9936
+done india_paper_literal_seed3 in 2005s (total 7935s)
+[india/paper_literal/seed4] train 37544 test 9386 features 28 test default share 0.500
+  LR    cv AUC 0.8314  test acc 0.7554 prec 0.7392 rec 0.7893 F1 0.7634 AUC 0.8241  (0.8s)
+  DT    cv AUC 0.9316  test acc 0.8485 prec 0.8586 rec 0.8344 F1 0.8463 AUC 0.9299  (0.9s)
+  RF    cv AUC 0.9687  test acc 0.9116 prec 0.9037 rec 0.9214 F1 0.9124 AUC 0.9732  (22.8s)
+  GB    cv AUC 0.9848  test acc 0.9515 prec 0.9796 rec 0.9222 F1 0.9501 AUC 0.9851  (86.4s)
+  SVM   cv AUC 0.9140  test acc 0.8403 prec 0.7949 rec 0.9173 F1 0.8517 AUC 0.9178  (81.1s)
+  XGB   cv AUC 0.9879  test acc 0.9599 prec 0.9858 rec 0.9333 F1 0.9588 AUC 0.9883  (2.8s)
+  LGBM  cv AUC 0.9900  test acc 0.9628 prec 0.9848 rec 0.9401 F1 0.9620 AUC 0.9907  (4.1s)
+  STACK test acc 0.9639 F1 0.9633 AUC 0.9927
+done india_paper_literal_seed4 in 2176s (total 10111s)
+all runs finished

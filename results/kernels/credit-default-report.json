@@ -1,0 +1,19 @@
+{
+  "config": {
+    "kind": "report",
+    "slug": "credit-default-report",
+    "name": "report",
+    "args": [],
+    "seeds": [],
+    "bootstrap": 1000,
+    "code": "160a2fe551e4"
+  },
+  "python": "Python 3.13.18",
+  "timings": {
+    "unit_tests": 36.77250599861145,
+    "eda": 2.9211888313293457,
+    "report": 128.37624144554138,
+    "figures": 16.825326204299927
+  },
+  "total_seconds": 195.39503049850464
+}

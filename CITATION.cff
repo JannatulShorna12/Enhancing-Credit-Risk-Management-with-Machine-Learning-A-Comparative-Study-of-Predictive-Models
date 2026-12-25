@@ -1,0 +1,109 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Enhancing Credit Risk Management with Machine Learning: A Comparative Study of Predictive Models for Credit Default Prediction"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/JannatulShorna12/Enhancing-Credit-Risk-Management-with-Machine-Learning-A-Comparative-Study-of-Predictive-Models"
+abstract: >-
+  Code, results and figures for an independent reproduction of the paper "Enhancing Credit Risk
+  Management with Machine Learning: A Comparative Study of Predictive Models for Credit Default
+  Prediction" (The American Journal of Applied Sciences, 2025). The paper's preprocessing, feature
+  selection and feature engineering, its seven classifiers (logistic regression, decision tree,
+  random forest, gradient boosting, SVM, XGBoost, LightGBM) and a stacking ensemble are run for five
+  seeds on the public, synthetic Kaggle dataset "Personal Loan Default Risk & Credit Score (CIBIL)",
+  which carries all nine of the paper's predictor attributes (two through proxies), and on three
+  further public loan datasets, one of them real (LendingClub 2007-2010). The repository recreates
+  Table 1 and Chart 1, compares the paper-literal protocol (SMOTE before the split) with a corrected,
+  leak-free protocol, adds an improved model as new work, and rebuilds every table and figure from
+  the stored runs.
+keywords:
+  - credit risk
+  - credit default prediction
+  - machine learning
+  - LightGBM
+  - XGBoost
+  - SMOTE
+  - data leakage
+  - reproducibility
+authors:
+  - family-names: Shorna
+    given-names: Jannatul Ferdous
+    affiliation: Florida Atlantic University
+preferred-citation:
+  type: article
+  title: "Enhancing Credit Risk Management with Machine Learning: A Comparative Study of Predictive Models for Credit Default Prediction"
+  authors:
+    - family-names: Nguyen
+      given-names: Quoc Giang
+      affiliation: IEEE Professional Community, IEEE, USA
+    - family-names: Nguyen
+      given-names: Linh Hoang
+      affiliation: FPT Americas, USA
+    - family-names: Hosen
+      given-names: Md Monir
+      affiliation: St. Francis College, USA
+    - family-names: Rasel
+      given-names: Mohammad
+      affiliation: International American University, Los Angeles, California, USA
+    - family-names: Shorna
+      given-names: Jannatul Ferdous
+      affiliation: Florida Atlantic University, Boca Raton, Florida, USA
+    - family-names: Mia
+      given-names: Md Sakib
+      affiliation: Trine University, USA
+    - family-names: Khan
+      given-names: Sajidul Islam
+      affiliation: Trine University, USA
+  journal: "The American Journal of Applied Sciences"
+  issn: "2689-0992"
+  publisher:
+    name: The USA Journals
+  volume: 7
+  issue: 1
+  start: 21
+  end: 30
+  year: 2025
+  date-published: 2025-01-30
+  license: CC-BY-4.0
+  keywords:
+    - machine learning
+    - credit risk management
+    - predictive analytics
+    - XGBoost
+    - LightGBM
+    - decision trees
+    - logistic regression
+    - model evaluation
+    - accuracy
+    - predictive power
+    - data preprocessing
+    - feature selection
+    - overfitting
+    - interpretability
+  doi: "10.37547/tajas/Volume07Issue01-04"
+  url: "https://doi.org/10.37547/tajas/Volume07Issue01-04"
+references:
+  - type: data
+    title: "Personal Loan Default Risk & Credit Score (CIBIL)"
+    authors:
+      - name: "mansiaggarwal88 (Kaggle)"
+    url: "https://www.kaggle.com/datasets/mansiaggarwal88/india-personal-loan-default-risk-cibil-2026"
+    license: CC0-1.0
+  - type: data
+    title: "Loan Prediction Dataset 2025"
+    authors:
+      - name: "nabihazahid (Kaggle)"
+    url: "https://www.kaggle.com/datasets/nabihazahid/loan-prediction-dataset-2025"
+    license: Apache-2.0
+  - type: data
+    title: "Credit Risk Dataset"
+    authors:
+      - name: "laotse (Kaggle)"
+    url: "https://www.kaggle.com/datasets/laotse/credit-risk-dataset"
+    license: CC0-1.0
+  - type: data
+    title: "Loan Data (LendingClub 2007-2010)"
+    authors:
+      - name: "itssuru (Kaggle)"
+    url: "https://www.kaggle.com/datasets/itssuru/loan-data"
